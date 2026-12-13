@@ -1,0 +1,202 @@
+client_id,client,industry,emirate,recency_days,frequency,monetary_aed,R,F,M,segment
+C0002,Emerald Suites (sample),Hospitality,Abu Dhabi,47.0,18.0,517150.0,4.0,5.0,5.0,Champions
+C0003,Silverline Resorts (sample),Hospitality,Dubai,95.0,2.0,10650.0,4.0,2.0,2.0,New / Promising
+C0006,Saffron Restaurant (sample),F&B,Sharjah,405.0,1.0,38800.0,1.0,1.0,3.0,Hibernating / Lost
+C0008,Cedar Shopping Centre (sample),Malls,Abu Dhabi,245.0,1.0,8150.0,2.0,1.0,1.0,Hibernating / Lost
+C0009,Amber Boutique (sample),Retail,Dubai,202.0,1.0,26900.0,3.0,1.0,3.0,Needs Attention
+C0010,Saffron Resorts (sample),Hospitality,Dubai,140.0,1.0,4550.0,3.0,1.0,1.0,Needs Attention
+C0014,Majestic Restaurant (sample),F&B,Abu Dhabi,273.0,1.0,13300.0,2.0,1.0,2.0,Hibernating / Lost
+C0015,Azure Medical Centre (sample),Healthcare,Dubai,649.0,1.0,11200.0,1.0,1.0,2.0,Hibernating / Lost
+C0016,Coral Finance (sample),Banking,Abu Dhabi,5.0,76.0,1792700.0,5.0,5.0,5.0,Champions
+C0018,Crescent Resorts (sample),Hospitality,Dubai,713.0,1.0,53700.0,1.0,1.0,4.0,Hibernating / Lost
+C0019,Al Noor Properties (sample),Offices,Dubai,40.0,2.0,18200.0,4.0,2.0,2.0,New / Promising
+C0023,Amber Shopping Centre (sample),Malls,Dubai,53.0,4.0,93850.0,4.0,4.0,4.0,Champions
+C0025,Nakheel View Trading (sample),Retail,Dubai,295.0,7.0,43300.0,2.0,5.0,3.0,"At Risk (high value, lapsing)"
+C0026,Azure Holdings (sample),Offices,Dubai,252.0,2.0,24850.0,2.0,3.0,2.0,"At Risk (high value, lapsing)"
+C0028,Sandstone Suites (sample),Hospitality,Dubai,339.0,1.0,10550.0,2.0,1.0,2.0,Hibernating / Lost
+C0029,Silverline Boutique (sample),Retail,Dubai,182.0,2.0,23000.0,3.0,3.0,2.0,Needs Attention
+C0030,Azure Bakery (sample),F&B,Dubai,697.0,1.0,1900.0,1.0,1.0,1.0,Hibernating / Lost
+C0033,Pearl Shopping Centre (sample),Malls,Abu Dhabi,25.0,2.0,35200.0,5.0,3.0,3.0,Needs Attention
+C0034,Pearl School (sample),Education,Sharjah,214.0,1.0,21900.0,3.0,1.0,2.0,Needs Attention
+C0037,Emerald Boutique (sample),Retail,Dubai,591.0,1.0,4350.0,1.0,1.0,1.0,Hibernating / Lost
+C0038,Al Noor Bakery (sample),F&B,Dubai,35.0,15.0,230500.0,5.0,5.0,5.0,Champions
+C0039,Coral Suites (sample),Hospitality,Dubai,206.0,1.0,17100.0,3.0,1.0,2.0,Needs Attention
+C0040,Nakheel View Bakery (sample),F&B,Dubai,116.0,2.0,7200.0,3.0,3.0,1.0,Needs Attention
+C0041,Oasis Mall (sample),Malls,Abu Dhabi,302.0,1.0,12900.0,2.0,1.0,2.0,Hibernating / Lost
+C0042,Sandstone Bakery (sample),F&B,Dubai,730.0,1.0,14650.0,1.0,1.0,2.0,Hibernating / Lost
+C0043,Skyline Boutique (sample),Retail,Dubai,727.0,1.0,12950.0,1.0,1.0,2.0,Hibernating / Lost
+C0044,Emerald Mall (sample),Malls,Dubai,346.0,3.0,55100.0,2.0,3.0,4.0,"At Risk (high value, lapsing)"
+C0045,Oasis Holdings (sample),Offices,Dubai,282.0,1.0,18350.0,2.0,1.0,2.0,Hibernating / Lost
+C0051,Marina Hotel (sample),Hospitality,Dubai,43.0,5.0,81150.0,4.0,4.0,4.0,Champions
+C0052,Pearl Resorts (sample),Hospitality,Abu Dhabi,57.0,11.0,412600.0,4.0,5.0,5.0,Champions
+C0053,Bluewave Shopping Centre (sample),Malls,Abu Dhabi,183.0,6.0,157900.0,3.0,4.0,4.0,Loyal Clients
+C0055,Desert Rose Boutique (sample),Retail,Abu Dhabi,61.0,2.0,55050.0,4.0,3.0,4.0,Needs Attention
+C0056,Creekside Stores (sample),Retail,Dubai,88.0,2.0,36050.0,4.0,3.0,3.0,Needs Attention
+C0057,Bluewave Bank (sample),Banking,Dubai,87.0,1.0,5300.0,4.0,1.0,1.0,New / Promising
+C0058,Marina Transport (sample),Transportation,Sharjah,6.0,8.0,201550.0,5.0,5.0,5.0,Champions
+C0062,Creekside Exchange (sample),Banking,Dubai,538.0,1.0,21300.0,1.0,1.0,2.0,Hibernating / Lost
+C0063,Creekside Shopping Centre (sample),Malls,Abu Dhabi,12.0,1.0,156950.0,5.0,1.0,4.0,New / Promising
+C0065,Dune Properties (sample),Offices,Dubai,53.0,1.0,4500.0,4.0,1.0,1.0,New / Promising
+C0067,Azure Institute (sample),Education,Dubai,41.0,2.0,20800.0,4.0,3.0,2.0,Needs Attention
+C0068,Cedar Hospital (sample),Healthcare,Sharjah,48.0,1.0,11900.0,4.0,1.0,2.0,New / Promising
+C0069,Amber Mall (sample),Malls,Dubai,326.0,1.0,208550.0,2.0,1.0,5.0,Hibernating / Lost
+C0070,Pearl Trading (sample),Retail,Dubai,208.0,3.0,51250.0,3.0,3.0,3.0,Needs Attention
+C0071,Palm Suites (sample),Hospitality,Dubai,41.0,9.0,342450.0,4.0,5.0,5.0,Champions
+C0072,Silverline Suites (sample),Hospitality,Sharjah,44.0,11.0,130950.0,4.0,5.0,4.0,Champions
+C0073,Dune Bakery (sample),F&B,Abu Dhabi,150.0,3.0,10250.0,3.0,3.0,2.0,Needs Attention
+C0075,Falcon Bank (sample),Banking,Dubai,439.0,1.0,31600.0,1.0,1.0,3.0,Hibernating / Lost
+C0076,Skyline Trading (sample),Retail,Dubai,622.0,2.0,59450.0,1.0,3.0,4.0,"At Risk (high value, lapsing)"
+C0078,Majestic Clinic (sample),Healthcare,Dubai,4.0,10.0,164700.0,5.0,5.0,4.0,Champions
+C0083,Sandstone Institute (sample),Education,Abu Dhabi,167.0,3.0,34000.0,3.0,3.0,3.0,Needs Attention
+C0084,Cedar Boutique (sample),Retail,Dubai,1.0,76.0,1095250.0,5.0,5.0,5.0,Champions
+C0085,Desert Rose Shopping Centre (sample),Malls,Abu Dhabi,324.0,3.0,75900.0,2.0,3.0,4.0,"At Risk (high value, lapsing)"
+C0086,Azure Restaurant (sample),F&B,Abu Dhabi,138.0,1.0,7750.0,3.0,1.0,1.0,Needs Attention
+C0087,Majestic Hotel (sample),Hospitality,Dubai,321.0,3.0,39550.0,2.0,3.0,3.0,"At Risk (high value, lapsing)"
+C0088,Nakheel View Stores (sample),Retail,Abu Dhabi,325.0,1.0,3100.0,2.0,1.0,1.0,Hibernating / Lost
+C0089,Silverline Holdings (sample),Offices,Dubai,295.0,1.0,7900.0,2.0,1.0,1.0,Hibernating / Lost
+C0090,Palm Shopping Centre (sample),Malls,Dubai,161.0,1.0,7300.0,3.0,1.0,1.0,Needs Attention
+C0091,Marina Restaurant (sample),F&B,Sharjah,11.0,8.0,54500.0,5.0,5.0,4.0,Champions
+C0092,Desert Rose Medical Centre (sample),Healthcare,Sharjah,309.0,1.0,14050.0,2.0,1.0,2.0,Hibernating / Lost
+C0093,Zenith Logistics (sample),Transportation,Sharjah,92.0,22.0,671400.0,4.0,5.0,5.0,Champions
+C0094,Emerald Cafe (sample),F&B,Dubai,46.0,3.0,6700.0,4.0,4.0,1.0,Loyal Clients
+C0097,Al Noor Transport (sample),Transportation,Abu Dhabi,205.0,1.0,8600.0,3.0,1.0,1.0,Needs Attention
+C0098,Bluewave Properties (sample),Offices,Dubai,170.0,1.0,5200.0,3.0,1.0,1.0,Needs Attention
+C0099,Silverline Cafe (sample),F&B,Sharjah,267.0,3.0,11100.0,2.0,4.0,2.0,"At Risk (high value, lapsing)"
+C0102,Creekside Bakery (sample),F&B,Abu Dhabi,126.0,2.0,5350.0,3.0,3.0,1.0,Needs Attention
+C0105,Silverline Shopping Centre (sample),Malls,Dubai,168.0,5.0,183250.0,3.0,4.0,5.0,Loyal Clients
+C0108,Horizon Mall (sample),Malls,Dubai,163.0,3.0,38250.0,3.0,4.0,3.0,Loyal Clients
+C0109,Bluewave Finance (sample),Banking,Dubai,125.0,18.0,839500.0,3.0,5.0,5.0,Loyal Clients
+C0114,Sandstone Boutique (sample),Retail,Dubai,100.0,2.0,9950.0,3.0,3.0,1.0,Needs Attention
+C0115,Dune Institute (sample),Education,Abu Dhabi,95.0,2.0,7550.0,4.0,3.0,1.0,Needs Attention
+C0116,Falcon Stores (sample),Retail,Dubai,597.0,1.0,7100.0,1.0,1.0,1.0,Hibernating / Lost
+C0117,Emerald Finance (sample),Banking,Dubai,36.0,6.0,168700.0,5.0,4.0,5.0,Champions
+C0118,Desert Rose Holdings (sample),Offices,Dubai,203.0,2.0,11450.0,3.0,3.0,2.0,Needs Attention
+C0119,Falcon Cafe (sample),F&B,Sharjah,713.0,1.0,7350.0,1.0,1.0,1.0,Hibernating / Lost
+C0120,Gulf Hotel (sample),Hospitality,Sharjah,239.0,1.0,3400.0,2.0,1.0,1.0,Hibernating / Lost
+C0121,Dune Boutique (sample),Retail,Dubai,143.0,1.0,6500.0,3.0,1.0,1.0,Needs Attention
+C0122,Amber Cafe (sample),F&B,Sharjah,31.0,21.0,292850.0,5.0,5.0,5.0,Champions
+C0123,Saffron Trading (sample),Retail,Abu Dhabi,308.0,2.0,36200.0,2.0,3.0,3.0,"At Risk (high value, lapsing)"
+C0124,Azure Stores (sample),Retail,Sharjah,73.0,9.0,147550.0,4.0,5.0,4.0,Champions
+C0125,Majestic Stores (sample),Retail,Abu Dhabi,261.0,3.0,19200.0,2.0,4.0,2.0,"At Risk (high value, lapsing)"
+C0127,Saffron Mall (sample),Malls,Sharjah,30.0,3.0,104100.0,5.0,4.0,4.0,Champions
+C0128,Coral Logistics (sample),Transportation,Dubai,446.0,1.0,6600.0,1.0,1.0,1.0,Hibernating / Lost
+C0130,Marina Mall (sample),Malls,Dubai,209.0,3.0,134150.0,3.0,4.0,4.0,Loyal Clients
+C0131,Al Noor Clinic (sample),Healthcare,Dubai,4.0,15.0,209500.0,5.0,5.0,5.0,Champions
+C0133,Amber Academy (sample),Education,Sharjah,182.0,2.0,18300.0,3.0,3.0,2.0,Needs Attention
+C0134,Saffron Bakery (sample),F&B,Dubai,58.0,21.0,169300.0,4.0,5.0,5.0,Champions
+C0135,Desert Rose Institute (sample),Education,Dubai,527.0,1.0,32550.0,1.0,1.0,3.0,Hibernating / Lost
+C0136,Horizon Bank (sample),Banking,Dubai,670.0,1.0,37550.0,1.0,1.0,3.0,Hibernating / Lost
+C0137,Skyline Suites (sample),Hospitality,Dubai,655.0,1.0,27800.0,1.0,1.0,3.0,Hibernating / Lost
+C0138,Dune School (sample),Education,Dubai,340.0,3.0,8750.0,2.0,4.0,1.0,"At Risk (high value, lapsing)"
+C0139,Saffron Exchange (sample),Banking,Abu Dhabi,420.0,1.0,176150.0,1.0,1.0,5.0,Hibernating / Lost
+C0140,Coral Bakery (sample),F&B,Abu Dhabi,12.0,31.0,315900.0,5.0,5.0,5.0,Champions
+C0142,Desert Rose Logistics (sample),Transportation,Abu Dhabi,250.0,2.0,56300.0,2.0,3.0,4.0,"At Risk (high value, lapsing)"
+C0143,Al Noor Trading (sample),Retail,Dubai,3.0,26.0,592700.0,5.0,5.0,5.0,Champions
+C0144,Bluewave Hospital (sample),Healthcare,Dubai,428.0,1.0,10400.0,1.0,1.0,2.0,Hibernating / Lost
+C0145,Gulf Stores (sample),Retail,Dubai,118.0,10.0,250650.0,3.0,5.0,5.0,Loyal Clients
+C0146,Nakheel View Suites (sample),Hospitality,Abu Dhabi,76.0,1.0,5900.0,4.0,1.0,1.0,New / Promising
+C0147,Sandstone Properties (sample),Offices,Dubai,136.0,2.0,33300.0,3.0,3.0,3.0,Needs Attention
+C0148,Cedar Resorts (sample),Hospitality,Sharjah,8.0,8.0,196050.0,5.0,5.0,5.0,Champions
+C0149,Zenith Shopping Centre (sample),Malls,Dubai,28.0,6.0,163600.0,5.0,4.0,4.0,Champions
+C0150,Saffron Boutique (sample),Retail,Dubai,223.0,3.0,52350.0,3.0,4.0,4.0,Loyal Clients
+C0151,Coral Resorts (sample),Hospitality,Abu Dhabi,276.0,3.0,81600.0,2.0,4.0,4.0,"At Risk (high value, lapsing)"
+C0153,Marina Institute (sample),Education,Abu Dhabi,2.0,9.0,227450.0,5.0,5.0,5.0,Champions
+C0156,Creekside Fleet Services (sample),Transportation,Dubai,512.0,1.0,18500.0,1.0,2.0,2.0,Hibernating / Lost
+C0157,Horizon Properties (sample),Offices,Dubai,25.0,17.0,432850.0,5.0,5.0,5.0,Champions
+C0158,Skyline Academy (sample),Education,Dubai,607.0,1.0,27750.0,1.0,2.0,3.0,Hibernating / Lost
+C0164,Desert Rose Trading (sample),Retail,Sharjah,266.0,1.0,27800.0,2.0,2.0,3.0,Hibernating / Lost
+C0169,Emerald Stores (sample),Retail,Sharjah,535.0,1.0,3750.0,1.0,2.0,1.0,Hibernating / Lost
+C0170,Dune Trading (sample),Retail,Dubai,271.0,1.0,22500.0,2.0,2.0,2.0,Hibernating / Lost
+C0172,Skyline Mall (sample),Malls,Dubai,171.0,5.0,99000.0,3.0,4.0,4.0,Loyal Clients
+C0175,Emerald Consultancy (sample),Offices,Dubai,2.0,24.0,414400.0,5.0,5.0,5.0,Champions
+C0176,Pearl Properties (sample),Offices,Sharjah,237.0,3.0,87050.0,2.0,4.0,4.0,"At Risk (high value, lapsing)"
+C0177,Amber Institute (sample),Education,Dubai,62.0,4.0,26600.0,4.0,4.0,3.0,Loyal Clients
+C0178,Horizon Trading (sample),Retail,Dubai,149.0,16.0,198600.0,3.0,5.0,5.0,Loyal Clients
+C0179,Pearl Bakery (sample),F&B,Dubai,118.0,16.0,267750.0,3.0,5.0,5.0,Loyal Clients
+C0180,Oasis School (sample),Education,Dubai,349.0,1.0,16300.0,2.0,2.0,2.0,Hibernating / Lost
+C0182,Horizon School (sample),Education,Sharjah,533.0,1.0,4900.0,1.0,2.0,1.0,Hibernating / Lost
+C0186,Emerald Academy (sample),Education,Abu Dhabi,308.0,1.0,46200.0,2.0,2.0,3.0,Hibernating / Lost
+C0188,Coral Consultancy (sample),Offices,Abu Dhabi,9.0,2.0,86750.0,5.0,3.0,4.0,Needs Attention
+C0189,Falcon Logistics (sample),Transportation,Dubai,1.0,355.0,8646950.0,5.0,5.0,5.0,Champions
+C0190,Falcon Properties (sample),Offices,Dubai,45.0,7.0,252250.0,4.0,5.0,5.0,Champions
+C0191,Palm Hospital (sample),Healthcare,Abu Dhabi,8.0,3.0,24050.0,5.0,4.0,2.0,Loyal Clients
+C0195,Skyline Consultancy (sample),Offices,Dubai,304.0,5.0,45200.0,2.0,4.0,3.0,"At Risk (high value, lapsing)"
+C0196,Horizon Academy (sample),Education,Abu Dhabi,33.0,23.0,315050.0,5.0,5.0,5.0,Champions
+C0197,Gulf Clinic (sample),Healthcare,Dubai,603.0,1.0,4400.0,1.0,2.0,1.0,Hibernating / Lost
+C0198,Crescent Hotel (sample),Hospitality,Abu Dhabi,234.0,1.0,11500.0,2.0,2.0,2.0,Hibernating / Lost
+C0199,Cedar Logistics (sample),Transportation,Dubai,9.0,33.0,491700.0,5.0,5.0,5.0,Champions
+C0200,Crescent Properties (sample),Offices,Dubai,544.0,1.0,13600.0,1.0,2.0,2.0,Hibernating / Lost
+C0202,Oasis Hotel (sample),Hospitality,Dubai,426.0,3.0,201100.0,1.0,4.0,5.0,"At Risk (high value, lapsing)"
+C0203,Majestic Holdings (sample),Offices,Sharjah,466.0,1.0,17250.0,1.0,2.0,2.0,Hibernating / Lost
+C0204,Dune Logistics (sample),Transportation,Dubai,8.0,1.0,10800.0,5.0,2.0,2.0,New / Promising
+C0208,Skyline Shopping Centre (sample),Malls,Dubai,66.0,5.0,158400.0,4.0,4.0,4.0,Champions
+C0210,Gulf Boutique (sample),Retail,Dubai,702.0,1.0,30600.0,1.0,2.0,3.0,Hibernating / Lost
+C0214,Horizon Medical Centre (sample),Healthcare,Dubai,2.0,1.0,112100.0,5.0,2.0,4.0,New / Promising
+C0215,Marina Suites (sample),Hospitality,Dubai,262.0,4.0,190100.0,2.0,4.0,5.0,"At Risk (high value, lapsing)"
+C0216,Horizon Shopping Centre (sample),Malls,Dubai,31.0,2.0,40000.0,5.0,3.0,3.0,Needs Attention
+C0219,Saffron Consultancy (sample),Offices,Dubai,512.0,1.0,29550.0,1.0,2.0,3.0,Hibernating / Lost
+C0220,Skyline Bakery (sample),F&B,Dubai,261.0,2.0,50550.0,2.0,3.0,3.0,"At Risk (high value, lapsing)"
+C0221,Pearl Boutique (sample),Retail,Dubai,30.0,24.0,304050.0,5.0,5.0,5.0,Champions
+C0224,Emerald Trading (sample),Retail,Abu Dhabi,1.0,4.0,46100.0,5.0,4.0,3.0,Loyal Clients
+C0225,Sandstone Transport (sample),Transportation,Abu Dhabi,51.0,1.0,5350.0,4.0,2.0,1.0,New / Promising
+C0226,Saffron Transport (sample),Transportation,Abu Dhabi,51.0,3.0,88250.0,4.0,4.0,4.0,Champions
+C0227,Marina Boutique (sample),Retail,Dubai,73.0,1.0,26550.0,4.0,2.0,3.0,New / Promising
+C0228,Falcon Clinic (sample),Healthcare,Dubai,565.0,1.0,10050.0,1.0,2.0,1.0,Hibernating / Lost
+C0233,Emerald Institute (sample),Education,Sharjah,51.0,1.0,8000.0,4.0,2.0,1.0,New / Promising
+C0235,Emerald Resorts (sample),Hospitality,Sharjah,105.0,2.0,29700.0,3.0,3.0,3.0,Needs Attention
+C0236,Marina Hospital (sample),Healthcare,Sharjah,45.0,3.0,80600.0,4.0,4.0,4.0,Champions
+C0237,Saffron Academy (sample),Education,Abu Dhabi,256.0,4.0,62450.0,2.0,4.0,4.0,"At Risk (high value, lapsing)"
+C0238,Zenith Stores (sample),Retail,Sharjah,13.0,3.0,16050.0,5.0,4.0,2.0,Loyal Clients
+C0239,Al Noor Fleet Services (sample),Transportation,Abu Dhabi,594.0,1.0,12150.0,1.0,2.0,2.0,Hibernating / Lost
+C0240,Skyline Medical Centre (sample),Healthcare,Dubai,205.0,1.0,5600.0,3.0,2.0,1.0,Needs Attention
+C0241,Coral Shopping Centre (sample),Malls,Sharjah,78.0,5.0,321700.0,4.0,4.0,5.0,Champions
+C0242,Al Noor Resorts (sample),Hospitality,Abu Dhabi,1.0,3.0,29000.0,5.0,4.0,3.0,Loyal Clients
+C0244,Pearl Logistics (sample),Transportation,Dubai,706.0,1.0,5500.0,1.0,2.0,1.0,Hibernating / Lost
+C0246,Dune Suites (sample),Hospitality,Dubai,43.0,7.0,315450.0,4.0,5.0,5.0,Champions
+C0248,Pearl Hospital (sample),Healthcare,Abu Dhabi,111.0,3.0,144950.0,3.0,4.0,4.0,Loyal Clients
+C0249,Crescent Logistics (sample),Transportation,Dubai,162.0,2.0,17400.0,3.0,3.0,2.0,Needs Attention
+C0251,Amber Bakery (sample),F&B,Dubai,521.0,1.0,7050.0,1.0,2.0,1.0,Hibernating / Lost
+C0252,Oasis Hospital (sample),Healthcare,Dubai,37.0,7.0,99000.0,5.0,5.0,4.0,Champions
+C0253,Bluewave Stores (sample),Retail,Dubai,33.0,3.0,8950.0,5.0,4.0,1.0,Loyal Clients
+C0254,Crescent Cafe (sample),F&B,Dubai,8.0,54.0,637600.0,5.0,5.0,5.0,Champions
+C0256,Crescent Stores (sample),Retail,Dubai,36.0,2.0,23850.0,5.0,3.0,2.0,Needs Attention
+C0258,Gulf Shopping Centre (sample),Malls,Dubai,318.0,2.0,70000.0,2.0,3.0,4.0,"At Risk (high value, lapsing)"
+C0259,Marina Finance (sample),Banking,Dubai,358.0,1.0,28850.0,2.0,2.0,3.0,Hibernating / Lost
+C0260,Nakheel View Fleet Services (sample),Transportation,Dubai,535.0,1.0,2950.0,1.0,2.0,1.0,Hibernating / Lost
+C0261,Nakheel View Bank (sample),Banking,Abu Dhabi,82.0,3.0,46150.0,4.0,4.0,3.0,Loyal Clients
+C0264,Cedar Trading (sample),Retail,Dubai,509.0,1.0,9950.0,1.0,2.0,1.0,Hibernating / Lost
+C0266,Majestic Bank (sample),Banking,Sharjah,505.0,1.0,7200.0,1.0,2.0,1.0,Hibernating / Lost
+C0267,Crescent Boutique (sample),Retail,Dubai,451.0,3.0,35300.0,1.0,4.0,3.0,"At Risk (high value, lapsing)"
+C0268,Nakheel View Boutique (sample),Retail,Dubai,42.0,32.0,437400.0,4.0,5.0,5.0,Champions
+C0270,Zenith Bank (sample),Banking,Sharjah,421.0,1.0,27200.0,1.0,2.0,3.0,Hibernating / Lost
+C0271,Sandstone Logistics (sample),Transportation,Dubai,376.0,2.0,181950.0,2.0,3.0,5.0,"At Risk (high value, lapsing)"
+C0272,Palm Transport (sample),Transportation,Abu Dhabi,538.0,1.0,37350.0,1.0,2.0,3.0,Hibernating / Lost
+C0273,Crescent Transport (sample),Transportation,Dubai,229.0,2.0,20800.0,2.0,3.0,2.0,"At Risk (high value, lapsing)"
+C0275,Dune Academy (sample),Education,Dubai,42.0,1.0,66750.0,4.0,2.0,4.0,New / Promising
+C0276,Horizon Exchange (sample),Banking,Sharjah,115.0,2.0,31300.0,3.0,3.0,3.0,Needs Attention
+C0277,Falcon Boutique (sample),Retail,Abu Dhabi,174.0,3.0,54950.0,3.0,4.0,4.0,Loyal Clients
+C0278,Crescent Finance (sample),Banking,Dubai,74.0,1.0,46700.0,4.0,2.0,3.0,New / Promising
+C0281,Creekside Bank (sample),Banking,Sharjah,381.0,1.0,56400.0,2.0,2.0,4.0,Hibernating / Lost
+C0285,Nakheel View Cafe (sample),F&B,Sharjah,76.0,3.0,51300.0,4.0,4.0,4.0,Champions
+C0286,Gulf School (sample),Education,Dubai,66.0,22.0,365500.0,4.0,5.0,5.0,Champions
+C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,6.0,79.0,1735050.0,5.0,5.0,5.0,Champions
+C0288,Creekside Institute (sample),Education,Dubai,109.0,1.0,8300.0,3.0,2.0,1.0,Needs Attention
+C0290,Cedar Stores (sample),Retail,Dubai,413.0,2.0,7500.0,1.0,3.0,1.0,"At Risk (high value, lapsing)"
+C0291,Zenith Hospital (sample),Healthcare,Dubai,30.0,2.0,20950.0,5.0,3.0,2.0,Needs Attention
+C0293,Nakheel View Clinic (sample),Healthcare,Dubai,171.0,2.0,53500.0,3.0,3.0,4.0,Needs Attention
+C0294,Dune Resorts (sample),Hospitality,Sharjah,98.0,3.0,94500.0,4.0,4.0,4.0,Champions
+C0295,Oasis Resorts (sample),Hospitality,Sharjah,393.0,2.0,72650.0,2.0,3.0,4.0,"At Risk (high value, lapsing)"
+C0298,Bluewave Consultancy (sample),Offices,Dubai,9.0,6.0,82000.0,5.0,4.0,4.0,Champions
+C0299,Majestic Trading (sample),Retail,Dubai,212.0,1.0,7000.0,3.0,2.0,1.0,Needs Attention
+C0300,Skyline Fleet Services (sample),Transportation,Sharjah,721.0,1.0,7300.0,1.0,2.0,1.0,Hibernating / Lost
+C0301,Pearl Restaurant (sample),F&B,Dubai,231.0,2.0,43650.0,2.0,3.0,3.0,"At Risk (high value, lapsing)"
+C0302,Zenith Fleet Services (sample),Transportation,Dubai,77.0,2.0,24800.0,4.0,3.0,2.0,Needs Attention
+C0303,Palm Trading (sample),Retail,Dubai,24.0,3.0,51150.0,5.0,4.0,3.0,Loyal Clients
+C0305,Silverline Logistics (sample),Transportation,Dubai,87.0,7.0,139950.0,4.0,5.0,4.0,Champions
+C0307,Coral Academy (sample),Education,Dubai,4.0,3.0,39450.0,5.0,4.0,3.0,Loyal Clients
+C0311,Emerald Medical Centre (sample),Healthcare,Dubai,219.0,1.0,31350.0,3.0,2.0,3.0,Needs Attention
+C0312,Nakheel View Medical Centre (sample),Healthcare,Dubai,46.0,13.0,232850.0,4.0,5.0,5.0,Champions
+C0314,Marina Exchange (sample),Banking,Abu Dhabi,369.0,2.0,26250.0,2.0,3.0,3.0,"At Risk (high value, lapsing)"
+C0315,Skyline Stores (sample),Retail,Dubai,5.0,7.0,78750.0,5.0,5.0,4.0,Champions
+C0317,Oasis Bakery (sample),F&B,Dubai,178.0,2.0,15450.0,3.0,3.0,2.0,Needs Attention
+C0320,Desert Rose Cafe (sample),F&B,Dubai,302.0,1.0,10700.0,2.0,2.0,2.0,Hibernating / Lost

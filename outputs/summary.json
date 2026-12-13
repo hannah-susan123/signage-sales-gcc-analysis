@@ -1,0 +1,87 @@
+{
+ "revenue_aed": 31116900,
+ "orders": 1500,
+ "top_product": "Exhibition Stands",
+ "top_industry": "Transportation",
+ "repeat_client_rate": 60.7,
+ "repeat_revenue": 85.7,
+ "segments": [
+  {
+   "segment": "Champions",
+   "clients": 47,
+   "revenue_share_%": 77.6
+  },
+  {
+   "segment": "Loyal Clients",
+   "clients": 22,
+   "revenue_share_%": 8.7
+  },
+  {
+   "segment": "At Risk (high value, lapsing)",
+   "clients": 26,
+   "revenue_share_%": 5.2
+  },
+  {
+   "segment": "Hibernating / Lost",
+   "clients": 54,
+   "revenue_share_%": 4.2
+  },
+  {
+   "segment": "Needs Attention",
+   "clients": 38,
+   "revenue_share_%": 2.8
+  },
+  {
+   "segment": "New / Promising",
+   "clients": 14,
+   "revenue_share_%": 1.6
+  }
+ ],
+ "conversion": [
+  {
+   "lead_source": "Referral",
+   "conversion_%": 42.3
+  },
+  {
+   "lead_source": "Exhibition",
+   "conversion_%": 20.0
+  },
+  {
+   "lead_source": "Website",
+   "conversion_%": 13.4
+  },
+  {
+   "lead_source": "LinkedIn",
+   "conversion_%": 11.3
+  },
+  {
+   "lead_source": "Google Ads",
+   "conversion_%": 8.8
+  },
+  {
+   "lead_source": "Cold Call",
+   "conversion_%": 5.5
+  }
+ ],
+ "gcc_rank": {
+  "Saudi Arabia": 92.8,
+  "Qatar": 19.8,
+  "Bahrain": 13.0,
+  "Kuwait": 11.6,
+  "Oman": 3.5
+ },
+ "emirate": [
+  {
+   "emirate": "Dubai",
+   "share_%": 68.3
+  },
+  {
+   "emirate": "Abu Dhabi",
+   "share_%": 16.9
+  },
+  {
+   "emirate": "Sharjah",
+   "share_%": 14.8
+  }
+ ]
+}

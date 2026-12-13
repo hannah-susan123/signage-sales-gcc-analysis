@@ -1,0 +1,1501 @@
+order_id,order_date,client_id,client,industry,emirate,product_type,order_value_aed,lead_source,sales_rep,repeat_client
+SO-00001,2024-12-01,C0042,Sandstone Bakery (sample),F&B,Dubai,3D Signs,14650,LinkedIn,Rep A - Aisha,No
+SO-00002,2024-12-01,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Wayfinding,30650,Google Ads,Rep D - Daniel,No
+SO-00003,2024-12-03,C0175,Emerald Consultancy (sample),Offices,Dubai,3D Signs,11500,Referral,Rep A - Aisha,No
+SO-00004,2024-12-04,C0043,Skyline Boutique (sample),Retail,Dubai,Lightboxes,12950,LinkedIn,Rep E - Fatima,No
+SO-00005,2024-12-04,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,114450,Referral,Rep B - Omar,No
+SO-00006,2024-12-04,C0125,Majestic Stores (sample),Retail,Abu Dhabi,Lightboxes,8850,LinkedIn,Rep A - Aisha,No
+SO-00007,2024-12-07,C0221,Pearl Boutique (sample),Retail,Dubai,Vehicle Graphics,3650,LinkedIn,Rep A - Aisha,No
+SO-00008,2024-12-07,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,20050,Repeat/Account,Rep B - Omar,Yes
+SO-00009,2024-12-09,C0179,Pearl Bakery (sample),F&B,Dubai,3D Signs,9350,Referral,Rep B - Omar,No
+SO-00010,2024-12-09,C0084,Cedar Boutique (sample),Retail,Dubai,3D Signs,19450,Website,Rep D - Daniel,No
+SO-00011,2024-12-10,C0145,Gulf Stores (sample),Retail,Dubai,Lightboxes,8700,Cold Call,Rep A - Aisha,No
+SO-00012,2024-12-10,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Lightboxes,4700,Repeat/Account,Rep D - Daniel,Yes
+SO-00013,2024-12-10,C0143,Al Noor Trading (sample),Retail,Dubai,Exhibition Stands,49050,Website,Rep C - Priya,No
+SO-00014,2024-12-10,C0300,Skyline Fleet Services (sample),Transportation,Sharjah,Large-Format Graphics,7300,Website,Rep D - Daniel,No
+SO-00015,2024-12-10,C0016,Coral Finance (sample),Banking,Abu Dhabi,Exhibition Stands,36850,Website,Rep D - Daniel,No
+SO-00016,2024-12-12,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,10200,Repeat/Account,Rep B - Omar,Yes
+SO-00017,2024-12-12,C0025,Nakheel View Trading (sample),Retail,Dubai,Large-Format Graphics,2100,Referral,Rep D - Daniel,No
+SO-00018,2024-12-13,C0084,Cedar Boutique (sample),Retail,Dubai,Vehicle Graphics,1650,Repeat/Account,Rep D - Daniel,Yes
+SO-00019,2024-12-13,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Large-Format Graphics,4900,Google Ads,Rep D - Daniel,Yes
+SO-00020,2024-12-14,C0196,Horizon Academy (sample),Education,Abu Dhabi,Exhibition Stands,91000,Cold Call,Rep D - Daniel,No
+SO-00021,2024-12-14,C0140,Coral Bakery (sample),F&B,Abu Dhabi,3D Signs,8950,Referral,Rep B - Omar,No
+SO-00022,2024-12-15,C0124,Azure Stores (sample),Retail,Sharjah,3D Signs,10650,Exhibition,Rep B - Omar,No
+SO-00023,2024-12-15,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,3750,Repeat/Account,Rep B - Omar,Yes
+SO-00024,2024-12-17,C0143,Al Noor Trading (sample),Retail,Dubai,Vehicle Graphics,6200,Repeat/Account,Rep C - Priya,Yes
+SO-00025,2024-12-18,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,31450,Repeat/Account,Rep B - Omar,Yes
+SO-00026,2024-12-18,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,15600,Repeat/Account,Rep B - Omar,Yes
+SO-00027,2024-12-18,C0119,Falcon Cafe (sample),F&B,Sharjah,Wayfinding,7350,Referral,Rep B - Omar,No
+SO-00028,2024-12-18,C0018,Crescent Resorts (sample),Hospitality,Dubai,3D Signs,53700,Referral,Rep E - Fatima,No
+SO-00029,2024-12-20,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Wayfinding,33750,Repeat/Account,Rep D - Daniel,Yes
+SO-00030,2024-12-20,C0131,Al Noor Clinic (sample),Healthcare,Dubai,3D Signs,9550,Referral,Rep A - Aisha,No
+SO-00031,2024-12-20,C0038,Al Noor Bakery (sample),F&B,Dubai,Lightboxes,6200,Website,Rep C - Priya,No
+SO-00032,2024-12-21,C0196,Horizon Academy (sample),Education,Abu Dhabi,Exhibition Stands,22850,Cold Call,Rep D - Daniel,Yes
+SO-00033,2024-12-21,C0175,Emerald Consultancy (sample),Offices,Dubai,Exhibition Stands,52700,Repeat/Account,Rep A - Aisha,Yes
+SO-00034,2024-12-21,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Lightboxes,10850,Repeat/Account,Rep D - Daniel,Yes
+SO-00035,2024-12-22,C0149,Zenith Shopping Centre (sample),Malls,Dubai,Lightboxes,11950,Google Ads,Rep D - Daniel,No
+SO-00036,2024-12-23,C0131,Al Noor Clinic (sample),Healthcare,Dubai,Large-Format Graphics,13350,Referral,Rep A - Aisha,Yes
+SO-00037,2024-12-25,C0084,Cedar Boutique (sample),Retail,Dubai,3D Signs,14100,Repeat/Account,Rep D - Daniel,Yes
+SO-00038,2024-12-25,C0244,Pearl Logistics (sample),Transportation,Dubai,Large-Format Graphics,5500,Website,Rep E - Fatima,No
+SO-00039,2024-12-25,C0016,Coral Finance (sample),Banking,Abu Dhabi,3D Signs,13500,Repeat/Account,Rep D - Daniel,Yes
+SO-00040,2024-12-26,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,8650,Repeat/Account,Rep B - Omar,Yes
+SO-00041,2024-12-26,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,103300,Repeat/Account,Rep B - Omar,Yes
+SO-00042,2024-12-26,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,11900,Repeat/Account,Rep B - Omar,Yes
+SO-00043,2024-12-26,C0190,Falcon Properties (sample),Offices,Dubai,Digital Signs,44050,Website,Rep E - Fatima,No
+SO-00044,2024-12-27,C0285,Nakheel View Cafe (sample),F&B,Sharjah,3D Signs,15200,Referral,Rep A - Aisha,No
+SO-00045,2024-12-27,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,7150,Referral,Rep B - Omar,Yes
+SO-00046,2024-12-27,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,51300,Referral,Rep B - Omar,Yes
+SO-00047,2024-12-28,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Large-Format Graphics,8100,Repeat/Account,Rep D - Daniel,Yes
+SO-00048,2024-12-28,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,42850,Repeat/Account,Rep B - Omar,Yes
+SO-00049,2024-12-28,C0072,Silverline Suites (sample),Hospitality,Sharjah,Vehicle Graphics,8350,Referral,Rep E - Fatima,No
+SO-00050,2024-12-29,C0210,Gulf Boutique (sample),Retail,Dubai,Wayfinding,30600,Referral,Rep A - Aisha,No
+SO-00051,2024-12-30,C0190,Falcon Properties (sample),Offices,Dubai,Digital Signs,58000,Website,Rep E - Fatima,Yes
+SO-00052,2024-12-30,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,31100,Referral,Rep B - Omar,Yes
+SO-00053,2024-12-31,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,10600,Repeat/Account,Rep B - Omar,Yes
+SO-00054,2025-01-01,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,18500,Repeat/Account,Rep B - Omar,Yes
+SO-00055,2025-01-01,C0134,Saffron Bakery (sample),F&B,Dubai,Lightboxes,2200,LinkedIn,Rep D - Daniel,No
+SO-00056,2025-01-01,C0016,Coral Finance (sample),Banking,Abu Dhabi,Exhibition Stands,129150,Repeat/Account,Rep D - Daniel,Yes
+SO-00057,2025-01-01,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,7300,Repeat/Account,Rep B - Omar,Yes
+SO-00058,2025-01-01,C0038,Al Noor Bakery (sample),F&B,Dubai,Wayfinding,18900,Website,Rep C - Priya,Yes
+SO-00059,2025-01-02,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,1500,Repeat/Account,Rep B - Omar,Yes
+SO-00060,2025-01-03,C0030,Azure Bakery (sample),F&B,Dubai,Large-Format Graphics,1900,Website,Rep A - Aisha,No
+SO-00061,2025-01-03,C0002,Emerald Suites (sample),Hospitality,Abu Dhabi,Large-Format Graphics,8050,Referral,Rep A - Aisha,No
+SO-00062,2025-01-04,C0016,Coral Finance (sample),Banking,Abu Dhabi,Lightboxes,12800,Repeat/Account,Rep D - Daniel,Yes
+SO-00063,2025-01-04,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,4150,Referral,Rep B - Omar,Yes
+SO-00064,2025-01-05,C0190,Falcon Properties (sample),Offices,Dubai,Large-Format Graphics,4950,Repeat/Account,Rep E - Fatima,Yes
+SO-00065,2025-01-05,C0312,Nakheel View Medical Centre (sample),Healthcare,Dubai,Vehicle Graphics,2350,Google Ads,Rep C - Priya,No
+SO-00066,2025-01-06,C0016,Coral Finance (sample),Banking,Abu Dhabi,Vehicle Graphics,15750,Website,Rep D - Daniel,Yes
+SO-00067,2025-01-06,C0002,Emerald Suites (sample),Hospitality,Abu Dhabi,Lightboxes,11550,Referral,Rep A - Aisha,Yes
+SO-00068,2025-01-07,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,6000,Referral,Rep B - Omar,Yes
+SO-00069,2025-01-07,C0179,Pearl Bakery (sample),F&B,Dubai,Large-Format Graphics,4550,Repeat/Account,Rep B - Omar,Yes
+SO-00070,2025-01-08,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,2400,Referral,Rep B - Omar,Yes
+SO-00071,2025-01-09,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Large-Format Graphics,3700,Google Ads,Rep D - Daniel,Yes
+SO-00072,2025-01-10,C0254,Crescent Cafe (sample),F&B,Dubai,Large-Format Graphics,4900,Exhibition,Rep D - Daniel,No
+SO-00073,2025-01-10,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,6300,Repeat/Account,Rep B - Omar,Yes
+SO-00074,2025-01-10,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,6450,Repeat/Account,Rep B - Omar,Yes
+SO-00075,2025-01-10,C0070,Pearl Trading (sample),Retail,Dubai,Exhibition Stands,26150,Exhibition,Rep E - Fatima,No
+SO-00076,2025-01-11,C0157,Horizon Properties (sample),Offices,Dubai,Exhibition Stands,58200,Cold Call,Rep C - Priya,No
+SO-00077,2025-01-11,C0002,Emerald Suites (sample),Hospitality,Abu Dhabi,Digital Signs,98050,Repeat/Account,Rep A - Aisha,Yes
+SO-00078,2025-01-12,C0189,Falcon Logistics (sample),Transportation,Dubai,Exhibition Stands,88800,Repeat/Account,Rep B - Omar,Yes
+SO-00079,2025-01-12,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Vehicle Graphics,1650,Google Ads,Rep D - Daniel,Yes
+SO-00080,2025-01-13,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Vehicle Graphics,2000,Repeat/Account,Rep D - Daniel,Yes
+SO-00081,2025-01-13,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,4100,Referral,Rep B - Omar,Yes
+SO-00082,2025-01-14,C0052,Pearl Resorts (sample),Hospitality,Abu Dhabi,Lightboxes,12100,Website,Rep B - Omar,No
+SO-00083,2025-01-15,C0052,Pearl Resorts (sample),Hospitality,Abu Dhabi,3D Signs,18550,Repeat/Account,Rep B - Omar,Yes
+SO-00084,2025-01-15,C0016,Coral Finance (sample),Banking,Abu Dhabi,3D Signs,10550,Repeat/Account,Rep D - Daniel,Yes
+SO-00085,2025-01-16,C0196,Horizon Academy (sample),Education,Abu Dhabi,Vehicle Graphics,7150,Repeat/Account,Rep D - Daniel,Yes
+SO-00086,2025-01-16,C0084,Cedar Boutique (sample),Retail,Dubai,Lightboxes,6350,Repeat/Account,Rep D - Daniel,Yes
+SO-00087,2025-01-17,C0276,Horizon Exchange (sample),Banking,Sharjah,Lightboxes,6100,Website,Rep D - Daniel,No
+SO-00088,2025-01-18,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,63450,Referral,Rep B - Omar,Yes
+SO-00089,2025-01-18,C0268,Nakheel View Boutique (sample),Retail,Dubai,Large-Format Graphics,1900,Cold Call,Rep E - Fatima,No
+SO-00090,2025-01-18,C0131,Al Noor Clinic (sample),Healthcare,Dubai,Vehicle Graphics,1950,Referral,Rep A - Aisha,Yes
+SO-00091,2025-01-20,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,12350,Repeat/Account,Rep B - Omar,Yes
+SO-00092,2025-01-21,C0286,Gulf School (sample),Education,Dubai,3D Signs,24600,LinkedIn,Rep C - Priya,No
+SO-00093,2025-01-21,C0268,Nakheel View Boutique (sample),Retail,Dubai,Large-Format Graphics,6600,Repeat/Account,Rep E - Fatima,Yes
+SO-00094,2025-01-22,C0221,Pearl Boutique (sample),Retail,Dubai,3D Signs,7400,Repeat/Account,Rep A - Aisha,Yes
+SO-00095,2025-01-22,C0140,Coral Bakery (sample),F&B,Abu Dhabi,Lightboxes,11950,Repeat/Account,Rep B - Omar,Yes
+SO-00096,2025-01-22,C0215,Marina Suites (sample),Hospitality,Dubai,3D Signs,20600,LinkedIn,Rep B - Omar,No
+SO-00097,2025-01-23,C0172,Skyline Mall (sample),Malls,Dubai,Vehicle Graphics,9100,LinkedIn,Rep B - Omar,No
+SO-00098,2025-01-23,C0157,Horizon Properties (sample),Offices,Dubai,Large-Format Graphics,4500,Repeat/Account,Rep C - Priya,Yes
+SO-00099,2025-01-23,C0248,Pearl Hospital (sample),Healthcare,Abu Dhabi,Lightboxes,11900,Referral,Rep E - Fatima,No
+SO-00100,2025-01-24,C0016,Coral Finance (sample),Banking,Abu Dhabi,Wayfinding,42600,Repeat/Account,Rep D - Daniel,Yes
+SO-00101,2025-01-24,C0131,Al Noor Clinic (sample),Healthcare,Dubai,3D Signs,18100,Repeat/Account,Rep A - Aisha,Yes
+SO-00102,2025-01-24,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,3D Signs,15150,Repeat/Account,Rep D - Daniel,Yes
+SO-00103,2025-01-25,C0084,Cedar Boutique (sample),Retail,Dubai,Lightboxes,8900,Repeat/Account,Rep D - Daniel,Yes
+SO-00104,2025-01-26,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,70800,Repeat/Account,Rep B - Omar,Yes
+SO-00105,2025-01-26,C0148,Cedar Resorts (sample),Hospitality,Sharjah,3D Signs,30300,Google Ads,Rep B - Omar,No
+SO-00106,2025-01-26,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,17350,Referral,Rep B - Omar,Yes
+SO-00107,2025-01-26,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,6050,Repeat/Account,Rep B - Omar,Yes
+SO-00108,2025-01-26,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,52250,Referral,Rep B - Omar,Yes
+SO-00109,2025-01-27,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,4400,Repeat/Account,Rep B - Omar,Yes
+SO-00110,2025-01-28,C0254,Crescent Cafe (sample),F&B,Dubai,3D Signs,18000,Repeat/Account,Rep D - Daniel,Yes
+SO-00111,2025-01-28,C0124,Azure Stores (sample),Retail,Sharjah,3D Signs,19800,Repeat/Account,Rep B - Omar,Yes
+SO-00112,2025-01-29,C0016,Coral Finance (sample),Banking,Abu Dhabi,Vehicle Graphics,2800,Repeat/Account,Rep D - Daniel,Yes
+SO-00113,2025-01-29,C0109,Bluewave Finance (sample),Banking,Dubai,Exhibition Stands,124650,Referral,Rep A - Aisha,No
+SO-00114,2025-01-30,C0136,Horizon Bank (sample),Banking,Dubai,3D Signs,37550,Referral,Rep D - Daniel,No
+SO-00115,2025-01-31,C0084,Cedar Boutique (sample),Retail,Dubai,Large-Format Graphics,4300,Repeat/Account,Rep D - Daniel,Yes
+SO-00116,2025-01-31,C0093,Zenith Logistics (sample),Transportation,Sharjah,Wayfinding,33250,Exhibition,Rep B - Omar,No
+SO-00117,2025-02-01,C0109,Bluewave Finance (sample),Banking,Dubai,Large-Format Graphics,23850,Repeat/Account,Rep A - Aisha,Yes
+SO-00118,2025-02-01,C0153,Marina Institute (sample),Education,Abu Dhabi,Large-Format Graphics,13450,Cold Call,Rep C - Priya,No
+SO-00119,2025-02-02,C0133,Amber Academy (sample),Education,Sharjah,Lightboxes,5350,LinkedIn,Rep D - Daniel,No
+SO-00120,2025-02-02,C0140,Coral Bakery (sample),F&B,Abu Dhabi,Large-Format Graphics,4200,Repeat/Account,Rep B - Omar,Yes
+SO-00121,2025-02-03,C0208,Skyline Shopping Centre (sample),Malls,Dubai,3D Signs,21050,Website,Rep B - Omar,No
+SO-00122,2025-02-04,C0084,Cedar Boutique (sample),Retail,Dubai,3D Signs,54450,Website,Rep D - Daniel,Yes
+SO-00123,2025-02-06,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,16850,Repeat/Account,Rep B - Omar,Yes
+SO-00124,2025-02-07,C0040,Nakheel View Bakery (sample),F&B,Dubai,Large-Format Graphics,3250,Website,Rep D - Daniel,No
+SO-00125,2025-02-08,C0134,Saffron Bakery (sample),F&B,Dubai,3D Signs,8350,Repeat/Account,Rep D - Daniel,Yes
+SO-00126,2025-02-09,C0273,Crescent Transport (sample),Transportation,Dubai,Lightboxes,17350,Exhibition,Rep C - Priya,No
+SO-00127,2025-02-10,C0016,Coral Finance (sample),Banking,Abu Dhabi,3D Signs,21800,Repeat/Account,Rep D - Daniel,Yes
+SO-00128,2025-02-10,C0179,Pearl Bakery (sample),F&B,Dubai,Vehicle Graphics,4300,Referral,Rep B - Omar,Yes
+SO-00129,2025-02-10,C0312,Nakheel View Medical Centre (sample),Healthcare,Dubai,Vehicle Graphics,2400,Google Ads,Rep C - Priya,Yes
+SO-00130,2025-02-10,C0202,Oasis Hotel (sample),Hospitality,Dubai,Exhibition Stands,150150,Website,Rep A - Aisha,No
+SO-00131,2025-02-10,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,3250,Repeat/Account,Rep B - Omar,Yes
+SO-00132,2025-02-11,C0254,Crescent Cafe (sample),F&B,Dubai,Vehicle Graphics,1150,Repeat/Account,Rep D - Daniel,Yes
+SO-00133,2025-02-11,C0196,Horizon Academy (sample),Education,Abu Dhabi,Vehicle Graphics,2250,Cold Call,Rep D - Daniel,Yes
+SO-00134,2025-02-11,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,5300,Referral,Rep B - Omar,Yes
+SO-00135,2025-02-12,C0118,Desert Rose Holdings (sample),Offices,Dubai,Vehicle Graphics,4150,Website,Rep A - Aisha,No
+SO-00136,2025-02-12,C0093,Zenith Logistics (sample),Transportation,Sharjah,3D Signs,26150,Repeat/Account,Rep B - Omar,Yes
+SO-00137,2025-02-14,C0038,Al Noor Bakery (sample),F&B,Dubai,Vehicle Graphics,2400,Website,Rep C - Priya,Yes
+SO-00138,2025-02-14,C0137,Skyline Suites (sample),Hospitality,Dubai,3D Signs,27800,Cold Call,Rep A - Aisha,No
+SO-00139,2025-02-14,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,2600,Repeat/Account,Rep B - Omar,Yes
+SO-00140,2025-02-14,C0122,Amber Cafe (sample),F&B,Sharjah,Lightboxes,7200,Referral,Rep B - Omar,No
+SO-00141,2025-02-14,C0312,Nakheel View Medical Centre (sample),Healthcare,Dubai,Lightboxes,26650,Repeat/Account,Rep C - Priya,Yes
+SO-00142,2025-02-15,C0016,Coral Finance (sample),Banking,Abu Dhabi,Vehicle Graphics,5850,Repeat/Account,Rep D - Daniel,Yes
+SO-00143,2025-02-15,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,39400,Referral,Rep B - Omar,Yes
+SO-00144,2025-02-15,C0189,Falcon Logistics (sample),Transportation,Dubai,Exhibition Stands,91100,Repeat/Account,Rep B - Omar,Yes
+SO-00145,2025-02-16,C0196,Horizon Academy (sample),Education,Abu Dhabi,3D Signs,13750,Cold Call,Rep D - Daniel,Yes
+SO-00146,2025-02-17,C0038,Al Noor Bakery (sample),F&B,Dubai,Exhibition Stands,23300,Repeat/Account,Rep C - Priya,Yes
+SO-00147,2025-02-17,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,15300,Repeat/Account,Rep B - Omar,Yes
+SO-00148,2025-02-18,C0143,Al Noor Trading (sample),Retail,Dubai,Vehicle Graphics,2100,Repeat/Account,Rep C - Priya,Yes
+SO-00149,2025-02-18,C0016,Coral Finance (sample),Banking,Abu Dhabi,3D Signs,35000,Repeat/Account,Rep D - Daniel,Yes
+SO-00150,2025-02-18,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,6950,Repeat/Account,Rep B - Omar,Yes
+SO-00151,2025-02-20,C0015,Azure Medical Centre (sample),Healthcare,Dubai,3D Signs,11200,Referral,Rep B - Omar,No
+SO-00152,2025-02-20,C0016,Coral Finance (sample),Banking,Abu Dhabi,3D Signs,29400,Repeat/Account,Rep D - Daniel,Yes
+SO-00153,2025-02-21,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Vehicle Graphics,6600,Repeat/Account,Rep D - Daniel,Yes
+SO-00154,2025-02-21,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,30600,Repeat/Account,Rep B - Omar,Yes
+SO-00155,2025-02-21,C0178,Horizon Trading (sample),Retail,Dubai,Lightboxes,10600,LinkedIn,Rep A - Aisha,No
+SO-00156,2025-02-21,C0221,Pearl Boutique (sample),Retail,Dubai,Digital Signs,26300,Repeat/Account,Rep A - Aisha,Yes
+SO-00157,2025-02-23,C0199,Cedar Logistics (sample),Transportation,Dubai,Large-Format Graphics,5100,Website,Rep C - Priya,No
+SO-00158,2025-02-23,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Digital Signs,59450,Repeat/Account,Rep D - Daniel,Yes
+SO-00159,2025-02-24,C0175,Emerald Consultancy (sample),Offices,Dubai,Large-Format Graphics,8100,Repeat/Account,Rep A - Aisha,Yes
+SO-00160,2025-02-24,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,15250,Repeat/Account,Rep B - Omar,Yes
+SO-00161,2025-02-26,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,38350,Repeat/Account,Rep B - Omar,Yes
+SO-00162,2025-02-26,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Large-Format Graphics,2750,Google Ads,Rep D - Daniel,Yes
+SO-00163,2025-02-27,C0105,Silverline Shopping Centre (sample),Malls,Dubai,Lightboxes,21850,Referral,Rep D - Daniel,No
+SO-00164,2025-02-28,C0149,Zenith Shopping Centre (sample),Malls,Dubai,Lightboxes,27400,Repeat/Account,Rep D - Daniel,Yes
+SO-00165,2025-02-28,C0249,Crescent Logistics (sample),Transportation,Dubai,Large-Format Graphics,9950,Referral,Rep A - Aisha,No
+SO-00166,2025-02-28,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,29150,Repeat/Account,Rep B - Omar,Yes
+SO-00167,2025-02-28,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Lightboxes,11600,Repeat/Account,Rep D - Daniel,Yes
+SO-00168,2025-03-02,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,2400,Repeat/Account,Rep B - Omar,Yes
+SO-00169,2025-03-02,C0053,Bluewave Shopping Centre (sample),Malls,Abu Dhabi,3D Signs,14750,Website,Rep A - Aisha,No
+SO-00170,2025-03-05,C0002,Emerald Suites (sample),Hospitality,Abu Dhabi,Wayfinding,24800,Repeat/Account,Rep A - Aisha,Yes
+SO-00171,2025-03-06,C0199,Cedar Logistics (sample),Transportation,Dubai,Wayfinding,44650,Repeat/Account,Rep C - Priya,Yes
+SO-00172,2025-03-06,C0302,Zenith Fleet Services (sample),Transportation,Dubai,3D Signs,8650,LinkedIn,Rep E - Fatima,No
+SO-00173,2025-03-07,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Lightboxes,7550,Repeat/Account,Rep D - Daniel,Yes
+SO-00174,2025-03-08,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,11350,Repeat/Account,Rep B - Omar,Yes
+SO-00175,2025-03-09,C0138,Dune School (sample),Education,Dubai,Large-Format Graphics,4150,Referral,Rep D - Daniel,No
+SO-00176,2025-03-09,C0076,Skyline Trading (sample),Retail,Dubai,Exhibition Stands,35900,Cold Call,Rep E - Fatima,No
+SO-00177,2025-03-09,C0150,Saffron Boutique (sample),Retail,Dubai,Digital Signs,22450,Google Ads,Rep B - Omar,No
+SO-00178,2025-03-09,C0189,Falcon Logistics (sample),Transportation,Dubai,Exhibition Stands,61050,Repeat/Account,Rep B - Omar,Yes
+SO-00179,2025-03-10,C0268,Nakheel View Boutique (sample),Retail,Dubai,Lightboxes,6400,Repeat/Account,Rep E - Fatima,Yes
+SO-00180,2025-03-12,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,7500,Repeat/Account,Rep B - Omar,Yes
+SO-00181,2025-03-13,C0093,Zenith Logistics (sample),Transportation,Sharjah,Exhibition Stands,234050,Exhibition,Rep B - Omar,Yes
+SO-00182,2025-03-13,C0091,Marina Restaurant (sample),F&B,Sharjah,Large-Format Graphics,3850,LinkedIn,Rep B - Omar,No
+SO-00183,2025-03-13,C0072,Silverline Suites (sample),Hospitality,Sharjah,Wayfinding,29600,Repeat/Account,Rep E - Fatima,Yes
+SO-00184,2025-03-13,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,59750,Repeat/Account,Rep B - Omar,Yes
+SO-00185,2025-03-14,C0143,Al Noor Trading (sample),Retail,Dubai,Digital Signs,151600,Repeat/Account,Rep C - Priya,Yes
+SO-00186,2025-03-15,C0025,Nakheel View Trading (sample),Retail,Dubai,3D Signs,9550,Repeat/Account,Rep D - Daniel,Yes
+SO-00187,2025-03-16,C0084,Cedar Boutique (sample),Retail,Dubai,Wayfinding,7150,Repeat/Account,Rep D - Daniel,Yes
+SO-00188,2025-03-16,C0268,Nakheel View Boutique (sample),Retail,Dubai,Lightboxes,8950,Cold Call,Rep E - Fatima,Yes
+SO-00189,2025-03-17,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Vehicle Graphics,9850,Repeat/Account,Rep D - Daniel,Yes
+SO-00190,2025-03-17,C0312,Nakheel View Medical Centre (sample),Healthcare,Dubai,Wayfinding,62450,Repeat/Account,Rep C - Priya,Yes
+SO-00191,2025-03-19,C0140,Coral Bakery (sample),F&B,Abu Dhabi,3D Signs,6150,Repeat/Account,Rep B - Omar,Yes
+SO-00192,2025-03-19,C0143,Al Noor Trading (sample),Retail,Dubai,3D Signs,17950,Repeat/Account,Rep C - Priya,Yes
+SO-00193,2025-03-19,C0076,Skyline Trading (sample),Retail,Dubai,Wayfinding,23550,Repeat/Account,Rep E - Fatima,Yes
+SO-00194,2025-03-20,C0084,Cedar Boutique (sample),Retail,Dubai,3D Signs,28400,Repeat/Account,Rep D - Daniel,Yes
+SO-00195,2025-03-22,C0072,Silverline Suites (sample),Hospitality,Sharjah,Large-Format Graphics,5700,Repeat/Account,Rep E - Fatima,Yes
+SO-00196,2025-03-23,C0179,Pearl Bakery (sample),F&B,Dubai,Large-Format Graphics,1500,Repeat/Account,Rep B - Omar,Yes
+SO-00197,2025-03-23,C0025,Nakheel View Trading (sample),Retail,Dubai,Lightboxes,3000,Referral,Rep D - Daniel,Yes
+SO-00198,2025-03-23,C0315,Skyline Stores (sample),Retail,Dubai,Wayfinding,23850,Referral,Rep B - Omar,No
+SO-00199,2025-03-24,C0140,Coral Bakery (sample),F&B,Abu Dhabi,Lightboxes,4750,Repeat/Account,Rep B - Omar,Yes
+SO-00200,2025-03-24,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,6050,Referral,Rep B - Omar,Yes
+SO-00201,2025-03-26,C0145,Gulf Stores (sample),Retail,Dubai,Exhibition Stands,181900,Repeat/Account,Rep A - Aisha,Yes
+SO-00202,2025-03-26,C0084,Cedar Boutique (sample),Retail,Dubai,Large-Format Graphics,3850,Repeat/Account,Rep D - Daniel,Yes
+SO-00203,2025-03-27,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,13400,Referral,Rep B - Omar,Yes
+SO-00204,2025-03-27,C0016,Coral Finance (sample),Banking,Abu Dhabi,Large-Format Graphics,11100,Repeat/Account,Rep D - Daniel,Yes
+SO-00205,2025-03-28,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,9900,Repeat/Account,Rep B - Omar,Yes
+SO-00206,2025-03-28,C0084,Cedar Boutique (sample),Retail,Dubai,Lightboxes,10900,Website,Rep D - Daniel,Yes
+SO-00207,2025-03-28,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Digital Signs,47100,Repeat/Account,Rep D - Daniel,Yes
+SO-00208,2025-03-29,C0286,Gulf School (sample),Education,Dubai,Large-Format Graphics,9950,Repeat/Account,Rep C - Priya,Yes
+SO-00209,2025-03-29,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,24100,Repeat/Account,Rep B - Omar,Yes
+SO-00210,2025-03-30,C0254,Crescent Cafe (sample),F&B,Dubai,Lightboxes,11100,Repeat/Account,Rep D - Daniel,Yes
+SO-00211,2025-04-01,C0221,Pearl Boutique (sample),Retail,Dubai,3D Signs,9650,Repeat/Account,Rep A - Aisha,Yes
+SO-00212,2025-04-01,C0122,Amber Cafe (sample),F&B,Sharjah,Lightboxes,5500,Referral,Rep B - Omar,Yes
+SO-00213,2025-04-01,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Digital Signs,29700,Repeat/Account,Rep D - Daniel,Yes
+SO-00214,2025-04-02,C0254,Crescent Cafe (sample),F&B,Dubai,Exhibition Stands,47850,Exhibition,Rep D - Daniel,Yes
+SO-00215,2025-04-03,C0158,Skyline Academy (sample),Education,Dubai,Exhibition Stands,27750,Exhibition,Rep D - Daniel,No
+SO-00216,2025-04-03,C0084,Cedar Boutique (sample),Retail,Dubai,Large-Format Graphics,1850,Website,Rep D - Daniel,Yes
+SO-00217,2025-04-04,C0127,Saffron Mall (sample),Malls,Sharjah,Vehicle Graphics,4450,Referral,Rep E - Fatima,No
+SO-00218,2025-04-04,C0157,Horizon Properties (sample),Offices,Dubai,Digital Signs,56900,Repeat/Account,Rep C - Priya,Yes
+SO-00219,2025-04-04,C0016,Coral Finance (sample),Banking,Abu Dhabi,Large-Format Graphics,6350,Repeat/Account,Rep D - Daniel,Yes
+SO-00220,2025-04-04,C0084,Cedar Boutique (sample),Retail,Dubai,Large-Format Graphics,2350,Repeat/Account,Rep D - Daniel,Yes
+SO-00221,2025-04-04,C0199,Cedar Logistics (sample),Transportation,Dubai,Lightboxes,12600,Website,Rep C - Priya,Yes
+SO-00222,2025-04-05,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,70200,Repeat/Account,Rep B - Omar,Yes
+SO-00223,2025-04-05,C0051,Marina Hotel (sample),Hospitality,Dubai,Vehicle Graphics,3650,Referral,Rep A - Aisha,No
+SO-00224,2025-04-06,C0093,Zenith Logistics (sample),Transportation,Sharjah,Lightboxes,12550,Repeat/Account,Rep B - Omar,Yes
+SO-00225,2025-04-07,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,25200,Repeat/Account,Rep B - Omar,Yes
+SO-00226,2025-04-07,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,13200,Repeat/Account,Rep B - Omar,Yes
+SO-00227,2025-04-07,C0197,Gulf Clinic (sample),Healthcare,Dubai,Vehicle Graphics,4400,Cold Call,Rep C - Priya,No
+SO-00228,2025-04-07,C0140,Coral Bakery (sample),F&B,Abu Dhabi,Exhibition Stands,30150,Repeat/Account,Rep B - Omar,Yes
+SO-00229,2025-04-07,C0221,Pearl Boutique (sample),Retail,Dubai,Lightboxes,3400,LinkedIn,Rep A - Aisha,Yes
+SO-00230,2025-04-08,C0140,Coral Bakery (sample),F&B,Abu Dhabi,Large-Format Graphics,2300,Referral,Rep B - Omar,Yes
+SO-00231,2025-04-08,C0277,Falcon Boutique (sample),Retail,Abu Dhabi,Lightboxes,3650,Referral,Rep B - Omar,No
+SO-00232,2025-04-09,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,4450,Referral,Rep B - Omar,Yes
+SO-00233,2025-04-09,C0202,Oasis Hotel (sample),Hospitality,Dubai,Digital Signs,37300,Repeat/Account,Rep A - Aisha,Yes
+SO-00234,2025-04-12,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,21250,Referral,Rep B - Omar,Yes
+SO-00235,2025-04-12,C0196,Horizon Academy (sample),Education,Abu Dhabi,Vehicle Graphics,2900,Repeat/Account,Rep D - Daniel,Yes
+SO-00236,2025-04-12,C0016,Coral Finance (sample),Banking,Abu Dhabi,Lightboxes,20550,Repeat/Account,Rep D - Daniel,Yes
+SO-00237,2025-04-13,C0016,Coral Finance (sample),Banking,Abu Dhabi,Vehicle Graphics,7650,Repeat/Account,Rep D - Daniel,Yes
+SO-00238,2025-04-13,C0116,Falcon Stores (sample),Retail,Dubai,Large-Format Graphics,7100,Website,Rep C - Priya,No
+SO-00239,2025-04-13,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,24700,Repeat/Account,Rep B - Omar,Yes
+SO-00240,2025-04-14,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,23850,Repeat/Account,Rep B - Omar,Yes
+SO-00241,2025-04-14,C0267,Crescent Boutique (sample),Retail,Dubai,Lightboxes,6850,Referral,Rep B - Omar,No
+SO-00242,2025-04-16,C0016,Coral Finance (sample),Banking,Abu Dhabi,Large-Format Graphics,7050,Repeat/Account,Rep D - Daniel,Yes
+SO-00243,2025-04-16,C0290,Cedar Stores (sample),Retail,Dubai,Vehicle Graphics,750,Website,Rep B - Omar,No
+SO-00244,2025-04-16,C0239,Al Noor Fleet Services (sample),Transportation,Abu Dhabi,Large-Format Graphics,12150,Google Ads,Rep A - Aisha,No
+SO-00245,2025-04-17,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,52750,Repeat/Account,Rep B - Omar,Yes
+SO-00246,2025-04-18,C0195,Skyline Consultancy (sample),Offices,Dubai,Large-Format Graphics,3900,LinkedIn,Rep B - Omar,No
+SO-00247,2025-04-18,C0052,Pearl Resorts (sample),Hospitality,Abu Dhabi,3D Signs,15350,Repeat/Account,Rep B - Omar,Yes
+SO-00248,2025-04-19,C0037,Emerald Boutique (sample),Retail,Dubai,Vehicle Graphics,4350,LinkedIn,Rep E - Fatima,No
+SO-00249,2025-04-19,C0125,Majestic Stores (sample),Retail,Abu Dhabi,Large-Format Graphics,6000,LinkedIn,Rep A - Aisha,Yes
+SO-00250,2025-04-19,C0084,Cedar Boutique (sample),Retail,Dubai,3D Signs,11850,Website,Rep D - Daniel,Yes
+SO-00251,2025-04-19,C0052,Pearl Resorts (sample),Hospitality,Abu Dhabi,Digital Signs,122450,Website,Rep B - Omar,Yes
+SO-00252,2025-04-20,C0084,Cedar Boutique (sample),Retail,Dubai,3D Signs,10100,Repeat/Account,Rep D - Daniel,Yes
+SO-00253,2025-04-20,C0195,Skyline Consultancy (sample),Offices,Dubai,Lightboxes,15050,Repeat/Account,Rep B - Omar,Yes
+SO-00254,2025-04-22,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,15150,Repeat/Account,Rep B - Omar,Yes
+SO-00255,2025-04-23,C0303,Palm Trading (sample),Retail,Dubai,Vehicle Graphics,4850,Referral,Rep A - Aisha,No
+SO-00256,2025-04-23,C0140,Coral Bakery (sample),F&B,Abu Dhabi,3D Signs,9600,Referral,Rep B - Omar,Yes
+SO-00257,2025-04-23,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,26200,Repeat/Account,Rep B - Omar,Yes
+SO-00258,2025-04-24,C0303,Palm Trading (sample),Retail,Dubai,3D Signs,30800,Referral,Rep A - Aisha,Yes
+SO-00259,2025-04-24,C0023,Amber Shopping Centre (sample),Malls,Dubai,3D Signs,26600,LinkedIn,Rep D - Daniel,No
+SO-00260,2025-04-25,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,40900,Referral,Rep B - Omar,Yes
+SO-00261,2025-04-25,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,19750,Repeat/Account,Rep B - Omar,Yes
+SO-00262,2025-04-26,C0258,Gulf Shopping Centre (sample),Malls,Dubai,3D Signs,64100,LinkedIn,Rep D - Daniel,No
+SO-00263,2025-04-26,C0143,Al Noor Trading (sample),Retail,Dubai,3D Signs,10600,Repeat/Account,Rep C - Priya,Yes
+SO-00264,2025-04-28,C0254,Crescent Cafe (sample),F&B,Dubai,3D Signs,13900,Repeat/Account,Rep D - Daniel,Yes
+SO-00265,2025-04-28,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Lightboxes,4300,Google Ads,Rep D - Daniel,Yes
+SO-00266,2025-04-28,C0130,Marina Mall (sample),Malls,Dubai,Exhibition Stands,54650,Cold Call,Rep A - Aisha,No
+SO-00267,2025-04-28,C0176,Pearl Properties (sample),Offices,Sharjah,Exhibition Stands,75400,Exhibition,Rep A - Aisha,No
+SO-00268,2025-04-30,C0317,Oasis Bakery (sample),F&B,Dubai,Large-Format Graphics,2200,LinkedIn,Rep D - Daniel,No
+SO-00269,2025-04-30,C0093,Zenith Logistics (sample),Transportation,Sharjah,3D Signs,26000,Exhibition,Rep B - Omar,Yes
+SO-00270,2025-05-01,C0131,Al Noor Clinic (sample),Healthcare,Dubai,Vehicle Graphics,4200,Repeat/Account,Rep A - Aisha,Yes
+SO-00271,2025-05-02,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,26700,Repeat/Account,Rep B - Omar,Yes
+SO-00272,2025-05-02,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,3D Signs,57800,Repeat/Account,Rep D - Daniel,Yes
+SO-00273,2025-05-02,C0038,Al Noor Bakery (sample),F&B,Dubai,3D Signs,6200,Repeat/Account,Rep C - Priya,Yes
+SO-00274,2025-05-03,C0252,Oasis Hospital (sample),Healthcare,Dubai,Large-Format Graphics,2250,Cold Call,Rep A - Aisha,No
+SO-00275,2025-05-04,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,1600,Referral,Rep B - Omar,Yes
+SO-00276,2025-05-04,C0315,Skyline Stores (sample),Retail,Dubai,Lightboxes,6250,Repeat/Account,Rep B - Omar,Yes
+SO-00277,2025-05-04,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,8950,Repeat/Account,Rep B - Omar,Yes
+SO-00278,2025-05-04,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,4450,Referral,Rep B - Omar,Yes
+SO-00279,2025-05-05,C0002,Emerald Suites (sample),Hospitality,Abu Dhabi,Digital Signs,106200,Referral,Rep A - Aisha,Yes
+SO-00280,2025-05-06,C0256,Crescent Stores (sample),Retail,Dubai,Lightboxes,17600,Cold Call,Rep D - Daniel,No
+SO-00281,2025-05-07,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,14800,Repeat/Account,Rep B - Omar,Yes
+SO-00282,2025-05-07,C0016,Coral Finance (sample),Banking,Abu Dhabi,Vehicle Graphics,3900,Website,Rep D - Daniel,Yes
+SO-00283,2025-05-08,C0051,Marina Hotel (sample),Hospitality,Dubai,Wayfinding,19150,Repeat/Account,Rep A - Aisha,Yes
+SO-00284,2025-05-08,C0254,Crescent Cafe (sample),F&B,Dubai,3D Signs,12100,Repeat/Account,Rep D - Daniel,Yes
+SO-00285,2025-05-09,C0189,Falcon Logistics (sample),Transportation,Dubai,Exhibition Stands,73250,Repeat/Account,Rep B - Omar,Yes
+SO-00286,2025-05-10,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,6050,Referral,Rep B - Omar,Yes
+SO-00287,2025-05-10,C0221,Pearl Boutique (sample),Retail,Dubai,Wayfinding,22500,LinkedIn,Rep A - Aisha,Yes
+SO-00288,2025-05-10,C0084,Cedar Boutique (sample),Retail,Dubai,3D Signs,12450,Repeat/Account,Rep D - Daniel,Yes
+SO-00289,2025-05-11,C0285,Nakheel View Cafe (sample),F&B,Sharjah,Vehicle Graphics,1550,Repeat/Account,Rep A - Aisha,Yes
+SO-00290,2025-05-11,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,11000,Repeat/Account,Rep B - Omar,Yes
+SO-00291,2025-05-12,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,23200,Repeat/Account,Rep B - Omar,Yes
+SO-00292,2025-05-12,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,13900,Repeat/Account,Rep B - Omar,Yes
+SO-00293,2025-05-12,C0058,Marina Transport (sample),Transportation,Sharjah,Large-Format Graphics,3300,Cold Call,Rep C - Priya,No
+SO-00294,2025-05-13,C0084,Cedar Boutique (sample),Retail,Dubai,Vehicle Graphics,3950,Website,Rep D - Daniel,Yes
+SO-00295,2025-05-13,C0016,Coral Finance (sample),Banking,Abu Dhabi,Large-Format Graphics,6250,Repeat/Account,Rep D - Daniel,Yes
+SO-00296,2025-05-13,C0189,Falcon Logistics (sample),Transportation,Dubai,Exhibition Stands,111650,Repeat/Account,Rep B - Omar,Yes
+SO-00297,2025-05-14,C0084,Cedar Boutique (sample),Retail,Dubai,Vehicle Graphics,2150,Repeat/Account,Rep D - Daniel,Yes
+SO-00298,2025-05-14,C0221,Pearl Boutique (sample),Retail,Dubai,Large-Format Graphics,3450,Repeat/Account,Rep A - Aisha,Yes
+SO-00299,2025-05-15,C0179,Pearl Bakery (sample),F&B,Dubai,3D Signs,11250,Repeat/Account,Rep B - Omar,Yes
+SO-00300,2025-05-15,C0228,Falcon Clinic (sample),Healthcare,Dubai,Vehicle Graphics,10050,Referral,Rep A - Aisha,No
+SO-00301,2025-05-15,C0122,Amber Cafe (sample),F&B,Sharjah,Large-Format Graphics,2200,Referral,Rep B - Omar,Yes
+SO-00302,2025-05-16,C0151,Coral Resorts (sample),Hospitality,Abu Dhabi,Wayfinding,37500,Website,Rep B - Omar,No
+SO-00303,2025-05-17,C0016,Coral Finance (sample),Banking,Abu Dhabi,Vehicle Graphics,6700,Repeat/Account,Rep D - Daniel,Yes
+SO-00304,2025-05-18,C0224,Emerald Trading (sample),Retail,Abu Dhabi,Large-Format Graphics,5050,Referral,Rep E - Fatima,No
+SO-00305,2025-05-18,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,8000,Repeat/Account,Rep B - Omar,Yes
+SO-00306,2025-05-19,C0099,Silverline Cafe (sample),F&B,Sharjah,Large-Format Graphics,3500,Referral,Rep E - Fatima,No
+SO-00307,2025-05-19,C0072,Silverline Suites (sample),Hospitality,Sharjah,Lightboxes,9150,Repeat/Account,Rep E - Fatima,Yes
+SO-00308,2025-05-19,C0286,Gulf School (sample),Education,Dubai,Exhibition Stands,18100,Repeat/Account,Rep C - Priya,Yes
+SO-00309,2025-05-20,C0189,Falcon Logistics (sample),Transportation,Dubai,Exhibition Stands,126300,Repeat/Account,Rep B - Omar,Yes
+SO-00310,2025-05-20,C0134,Saffron Bakery (sample),F&B,Dubai,3D Signs,8350,LinkedIn,Rep D - Daniel,Yes
+SO-00311,2025-05-20,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,3D Signs,33350,Repeat/Account,Rep D - Daniel,Yes
+SO-00312,2025-05-21,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,8050,Referral,Rep B - Omar,Yes
+SO-00313,2025-05-22,C0301,Pearl Restaurant (sample),F&B,Dubai,Digital Signs,33550,Cold Call,Rep A - Aisha,No
+SO-00314,2025-05-23,C0140,Coral Bakery (sample),F&B,Abu Dhabi,3D Signs,4850,Repeat/Account,Rep B - Omar,Yes
+SO-00315,2025-05-23,C0254,Crescent Cafe (sample),F&B,Dubai,Large-Format Graphics,2700,Repeat/Account,Rep D - Daniel,Yes
+SO-00316,2025-05-23,C0298,Bluewave Consultancy (sample),Offices,Dubai,3D Signs,19500,Referral,Rep A - Aisha,No
+SO-00317,2025-05-24,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,51100,Referral,Rep B - Omar,Yes
+SO-00318,2025-05-24,C0124,Azure Stores (sample),Retail,Sharjah,Digital Signs,50350,Repeat/Account,Rep B - Omar,Yes
+SO-00319,2025-05-24,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,17500,Referral,Rep B - Omar,Yes
+SO-00320,2025-05-24,C0298,Bluewave Consultancy (sample),Offices,Dubai,Large-Format Graphics,4600,Referral,Rep A - Aisha,Yes
+SO-00321,2025-05-24,C0109,Bluewave Finance (sample),Banking,Dubai,Exhibition Stands,99750,Referral,Rep A - Aisha,Yes
+SO-00322,2025-05-26,C0053,Bluewave Shopping Centre (sample),Malls,Abu Dhabi,Lightboxes,11700,Repeat/Account,Rep A - Aisha,Yes
+SO-00323,2025-05-26,C0254,Crescent Cafe (sample),F&B,Dubai,Wayfinding,36100,Repeat/Account,Rep D - Daniel,Yes
+SO-00324,2025-05-27,C0145,Gulf Stores (sample),Retail,Dubai,Large-Format Graphics,2650,Cold Call,Rep A - Aisha,Yes
+SO-00325,2025-05-28,C0221,Pearl Boutique (sample),Retail,Dubai,3D Signs,11150,Repeat/Account,Rep A - Aisha,Yes
+SO-00326,2025-05-28,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,16700,Repeat/Account,Rep B - Omar,Yes
+SO-00327,2025-05-28,C0084,Cedar Boutique (sample),Retail,Dubai,Vehicle Graphics,6450,Repeat/Account,Rep D - Daniel,Yes
+SO-00328,2025-05-28,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,11800,Repeat/Account,Rep B - Omar,Yes
+SO-00329,2025-05-28,C0134,Saffron Bakery (sample),F&B,Dubai,Large-Format Graphics,2200,LinkedIn,Rep D - Daniel,Yes
+SO-00330,2025-05-29,C0109,Bluewave Finance (sample),Banking,Dubai,3D Signs,29900,Referral,Rep A - Aisha,Yes
+SO-00331,2025-05-29,C0254,Crescent Cafe (sample),F&B,Dubai,Vehicle Graphics,3650,Exhibition,Rep D - Daniel,Yes
+SO-00332,2025-05-30,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,16100,Referral,Rep B - Omar,Yes
+SO-00333,2025-05-30,C0140,Coral Bakery (sample),F&B,Abu Dhabi,Digital Signs,11100,Repeat/Account,Rep B - Omar,Yes
+SO-00334,2025-05-30,C0038,Al Noor Bakery (sample),F&B,Dubai,Digital Signs,31000,Repeat/Account,Rep C - Priya,Yes
+SO-00335,2025-05-30,C0016,Coral Finance (sample),Banking,Abu Dhabi,3D Signs,39500,Repeat/Account,Rep D - Daniel,Yes
+SO-00336,2025-05-31,C0145,Gulf Stores (sample),Retail,Dubai,Lightboxes,2200,Repeat/Account,Rep A - Aisha,Yes
+SO-00337,2025-05-31,C0199,Cedar Logistics (sample),Transportation,Dubai,Lightboxes,5950,Repeat/Account,Rep C - Priya,Yes
+SO-00338,2025-05-31,C0002,Emerald Suites (sample),Hospitality,Abu Dhabi,Digital Signs,54800,Referral,Rep A - Aisha,Yes
+SO-00339,2025-06-01,C0221,Pearl Boutique (sample),Retail,Dubai,Vehicle Graphics,4000,LinkedIn,Rep A - Aisha,Yes
+SO-00340,2025-06-01,C0312,Nakheel View Medical Centre (sample),Healthcare,Dubai,Lightboxes,7750,Google Ads,Rep C - Priya,Yes
+SO-00341,2025-06-01,C0084,Cedar Boutique (sample),Retail,Dubai,Digital Signs,32650,Repeat/Account,Rep D - Daniel,Yes
+SO-00342,2025-06-03,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,8900,Referral,Rep B - Omar,Yes
+SO-00343,2025-06-03,C0084,Cedar Boutique (sample),Retail,Dubai,Lightboxes,4600,Repeat/Account,Rep D - Daniel,Yes
+SO-00344,2025-06-03,C0254,Crescent Cafe (sample),F&B,Dubai,3D Signs,17600,Repeat/Account,Rep D - Daniel,Yes
+SO-00345,2025-06-03,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,3600,Referral,Rep B - Omar,Yes
+SO-00346,2025-06-04,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,4700,Referral,Rep B - Omar,Yes
+SO-00347,2025-06-04,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,21100,Repeat/Account,Rep B - Omar,Yes
+SO-00348,2025-06-05,C0200,Crescent Properties (sample),Offices,Dubai,3D Signs,13600,Google Ads,Rep E - Fatima,No
+SO-00349,2025-06-06,C0178,Horizon Trading (sample),Retail,Dubai,3D Signs,8450,Repeat/Account,Rep A - Aisha,Yes
+SO-00350,2025-06-06,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,9200,Repeat/Account,Rep B - Omar,Yes
+SO-00351,2025-06-06,C0195,Skyline Consultancy (sample),Offices,Dubai,Lightboxes,14700,Repeat/Account,Rep B - Omar,Yes
+SO-00352,2025-06-06,C0052,Pearl Resorts (sample),Hospitality,Abu Dhabi,Wayfinding,78400,Repeat/Account,Rep B - Omar,Yes
+SO-00353,2025-06-07,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,9200,Repeat/Account,Rep B - Omar,Yes
+SO-00354,2025-06-07,C0071,Palm Suites (sample),Hospitality,Dubai,Large-Format Graphics,4750,Cold Call,Rep A - Aisha,No
+SO-00355,2025-06-08,C0093,Zenith Logistics (sample),Transportation,Sharjah,Wayfinding,27500,Exhibition,Rep B - Omar,Yes
+SO-00356,2025-06-08,C0052,Pearl Resorts (sample),Hospitality,Abu Dhabi,Digital Signs,84100,Repeat/Account,Rep B - Omar,Yes
+SO-00357,2025-06-09,C0084,Cedar Boutique (sample),Retail,Dubai,Lightboxes,7500,Repeat/Account,Rep D - Daniel,Yes
+SO-00358,2025-06-09,C0140,Coral Bakery (sample),F&B,Abu Dhabi,Lightboxes,6000,Repeat/Account,Rep B - Omar,Yes
+SO-00359,2025-06-09,C0143,Al Noor Trading (sample),Retail,Dubai,Vehicle Graphics,3750,Repeat/Account,Rep C - Priya,Yes
+SO-00360,2025-06-10,C0085,Desert Rose Shopping Centre (sample),Malls,Abu Dhabi,3D Signs,35250,Referral,Rep D - Daniel,No
+SO-00361,2025-06-10,C0122,Amber Cafe (sample),F&B,Sharjah,Wayfinding,21950,Repeat/Account,Rep B - Omar,Yes
+SO-00362,2025-06-10,C0138,Dune School (sample),Education,Dubai,Large-Format Graphics,2600,Referral,Rep D - Daniel,Yes
+SO-00363,2025-06-11,C0062,Creekside Exchange (sample),Banking,Dubai,3D Signs,21300,LinkedIn,Rep A - Aisha,No
+SO-00364,2025-06-11,C0272,Palm Transport (sample),Transportation,Abu Dhabi,3D Signs,37350,Referral,Rep D - Daniel,No
+SO-00365,2025-06-11,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,79900,Repeat/Account,Rep B - Omar,Yes
+SO-00366,2025-06-13,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,10200,Repeat/Account,Rep B - Omar,Yes
+SO-00367,2025-06-13,C0268,Nakheel View Boutique (sample),Retail,Dubai,Lightboxes,10250,Repeat/Account,Rep E - Fatima,Yes
+SO-00368,2025-06-13,C0016,Coral Finance (sample),Banking,Abu Dhabi,Lightboxes,16600,Repeat/Account,Rep D - Daniel,Yes
+SO-00369,2025-06-13,C0053,Bluewave Shopping Centre (sample),Malls,Abu Dhabi,3D Signs,41000,Website,Rep A - Aisha,Yes
+SO-00370,2025-06-13,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,3D Signs,17000,Google Ads,Rep D - Daniel,Yes
+SO-00371,2025-06-14,C0315,Skyline Stores (sample),Retail,Dubai,Lightboxes,8550,Repeat/Account,Rep B - Omar,Yes
+SO-00372,2025-06-14,C0260,Nakheel View Fleet Services (sample),Transportation,Dubai,Vehicle Graphics,2950,Referral,Rep A - Aisha,No
+SO-00373,2025-06-14,C0199,Cedar Logistics (sample),Transportation,Dubai,Exhibition Stands,59300,Repeat/Account,Rep C - Priya,Yes
+SO-00374,2025-06-14,C0169,Emerald Stores (sample),Retail,Sharjah,Large-Format Graphics,3750,LinkedIn,Rep E - Fatima,No
+SO-00375,2025-06-14,C0305,Silverline Logistics (sample),Transportation,Dubai,Large-Format Graphics,2600,Website,Rep C - Priya,No
+SO-00376,2025-06-14,C0071,Palm Suites (sample),Hospitality,Dubai,Lightboxes,27400,Repeat/Account,Rep A - Aisha,Yes
+SO-00377,2025-06-15,C0084,Cedar Boutique (sample),Retail,Dubai,Lightboxes,8800,Repeat/Account,Rep D - Daniel,Yes
+SO-00378,2025-06-15,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,36000,Repeat/Account,Rep B - Omar,Yes
+SO-00379,2025-06-15,C0143,Al Noor Trading (sample),Retail,Dubai,Large-Format Graphics,4500,Repeat/Account,Rep C - Priya,Yes
+SO-00380,2025-06-16,C0182,Horizon School (sample),Education,Sharjah,Large-Format Graphics,4900,Cold Call,Rep A - Aisha,No
+SO-00381,2025-06-16,C0025,Nakheel View Trading (sample),Retail,Dubai,Lightboxes,5700,Repeat/Account,Rep D - Daniel,Yes
+SO-00382,2025-06-16,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,4600,Referral,Rep B - Omar,Yes
+SO-00383,2025-06-17,C0143,Al Noor Trading (sample),Retail,Dubai,Lightboxes,4150,Website,Rep C - Priya,Yes
+SO-00384,2025-06-17,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,21100,Repeat/Account,Rep B - Omar,Yes
+SO-00385,2025-06-17,C0091,Marina Restaurant (sample),F&B,Sharjah,Lightboxes,6700,Repeat/Account,Rep B - Omar,Yes
+SO-00386,2025-06-19,C0025,Nakheel View Trading (sample),Retail,Dubai,3D Signs,8150,Repeat/Account,Rep D - Daniel,Yes
+SO-00387,2025-06-19,C0268,Nakheel View Boutique (sample),Retail,Dubai,3D Signs,7550,Repeat/Account,Rep E - Fatima,Yes
+SO-00388,2025-06-19,C0148,Cedar Resorts (sample),Hospitality,Sharjah,Large-Format Graphics,4050,Repeat/Account,Rep B - Omar,Yes
+SO-00389,2025-06-20,C0175,Emerald Consultancy (sample),Offices,Dubai,Wayfinding,16050,Referral,Rep A - Aisha,Yes
+SO-00390,2025-06-20,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,4150,Repeat/Account,Rep B - Omar,Yes
+SO-00391,2025-06-20,C0179,Pearl Bakery (sample),F&B,Dubai,Lightboxes,4750,Repeat/Account,Rep B - Omar,Yes
+SO-00392,2025-06-21,C0093,Zenith Logistics (sample),Transportation,Sharjah,Vehicle Graphics,3750,Repeat/Account,Rep B - Omar,Yes
+SO-00393,2025-06-22,C0002,Emerald Suites (sample),Hospitality,Abu Dhabi,Large-Format Graphics,7450,Repeat/Account,Rep A - Aisha,Yes
+SO-00394,2025-06-22,C0178,Horizon Trading (sample),Retail,Dubai,3D Signs,11800,Repeat/Account,Rep A - Aisha,Yes
+SO-00395,2025-06-22,C0135,Desert Rose Institute (sample),Education,Dubai,Wayfinding,32550,Cold Call,Rep B - Omar,No
+SO-00396,2025-06-22,C0295,Oasis Resorts (sample),Hospitality,Sharjah,Exhibition Stands,50600,Exhibition,Rep A - Aisha,No
+SO-00397,2025-06-22,C0072,Silverline Suites (sample),Hospitality,Sharjah,Vehicle Graphics,7050,Repeat/Account,Rep E - Fatima,Yes
+SO-00398,2025-06-23,C0123,Saffron Trading (sample),Retail,Abu Dhabi,Wayfinding,24700,Referral,Rep D - Daniel,No
+SO-00399,2025-06-23,C0084,Cedar Boutique (sample),Retail,Dubai,Large-Format Graphics,10700,Website,Rep D - Daniel,Yes
+SO-00400,2025-06-24,C0178,Horizon Trading (sample),Retail,Dubai,3D Signs,10100,Repeat/Account,Rep A - Aisha,Yes
+SO-00401,2025-06-24,C0254,Crescent Cafe (sample),F&B,Dubai,Vehicle Graphics,2150,Repeat/Account,Rep D - Daniel,Yes
+SO-00402,2025-06-25,C0178,Horizon Trading (sample),Retail,Dubai,Large-Format Graphics,5100,Repeat/Account,Rep A - Aisha,Yes
+SO-00403,2025-06-25,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,44500,Repeat/Account,Rep B - Omar,Yes
+SO-00404,2025-06-26,C0105,Silverline Shopping Centre (sample),Malls,Dubai,Large-Format Graphics,13600,Repeat/Account,Rep D - Daniel,Yes
+SO-00405,2025-06-26,C0199,Cedar Logistics (sample),Transportation,Dubai,Lightboxes,16100,Website,Rep C - Priya,Yes
+SO-00406,2025-06-26,C0175,Emerald Consultancy (sample),Offices,Dubai,Large-Format Graphics,3200,Repeat/Account,Rep A - Aisha,Yes
+SO-00407,2025-06-26,C0237,Saffron Academy (sample),Education,Abu Dhabi,Wayfinding,36800,Website,Rep C - Priya,No
+SO-00408,2025-06-26,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,7750,Referral,Rep B - Omar,Yes
+SO-00409,2025-06-27,C0026,Azure Holdings (sample),Offices,Dubai,3D Signs,3600,Referral,Rep B - Omar,No
+SO-00410,2025-06-27,C0268,Nakheel View Boutique (sample),Retail,Dubai,Large-Format Graphics,5050,Repeat/Account,Rep E - Fatima,Yes
+SO-00411,2025-06-27,C0157,Horizon Properties (sample),Offices,Dubai,Lightboxes,9700,Repeat/Account,Rep C - Priya,Yes
+SO-00412,2025-06-27,C0072,Silverline Suites (sample),Hospitality,Sharjah,Vehicle Graphics,17850,Referral,Rep E - Fatima,Yes
+SO-00413,2025-06-28,C0251,Amber Bakery (sample),F&B,Dubai,3D Signs,7050,Google Ads,Rep E - Fatima,No
+SO-00414,2025-06-28,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,43450,Repeat/Account,Rep B - Omar,Yes
+SO-00415,2025-06-29,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,27050,Referral,Rep B - Omar,Yes
+SO-00416,2025-06-29,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,12100,Repeat/Account,Rep B - Omar,Yes
+SO-00417,2025-06-30,C0179,Pearl Bakery (sample),F&B,Dubai,Digital Signs,33250,Repeat/Account,Rep B - Omar,Yes
+SO-00418,2025-07-01,C0191,Palm Hospital (sample),Healthcare,Abu Dhabi,Large-Format Graphics,6050,Cold Call,Rep C - Priya,No
+SO-00419,2025-07-01,C0093,Zenith Logistics (sample),Transportation,Sharjah,Vehicle Graphics,5300,Repeat/Account,Rep B - Omar,Yes
+SO-00420,2025-07-02,C0078,Majestic Clinic (sample),Healthcare,Dubai,Large-Format Graphics,10650,Website,Rep E - Fatima,No
+SO-00421,2025-07-03,C0267,Crescent Boutique (sample),Retail,Dubai,Exhibition Stands,21050,Repeat/Account,Rep B - Omar,Yes
+SO-00422,2025-07-04,C0157,Horizon Properties (sample),Offices,Dubai,Wayfinding,61850,Repeat/Account,Rep C - Priya,Yes
+SO-00423,2025-07-04,C0179,Pearl Bakery (sample),F&B,Dubai,Lightboxes,8000,Repeat/Account,Rep B - Omar,Yes
+SO-00424,2025-07-05,C0093,Zenith Logistics (sample),Transportation,Sharjah,Large-Format Graphics,6700,Exhibition,Rep B - Omar,Yes
+SO-00425,2025-07-05,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,12850,Referral,Rep B - Omar,Yes
+SO-00426,2025-07-05,C0196,Horizon Academy (sample),Education,Abu Dhabi,Large-Format Graphics,4450,Repeat/Account,Rep D - Daniel,Yes
+SO-00427,2025-07-06,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,3900,Repeat/Account,Rep B - Omar,Yes
+SO-00428,2025-07-07,C0156,Creekside Fleet Services (sample),Transportation,Dubai,Wayfinding,18500,LinkedIn,Rep C - Priya,No
+SO-00429,2025-07-07,C0219,Saffron Consultancy (sample),Offices,Dubai,Digital Signs,29550,Website,Rep A - Aisha,No
+SO-00430,2025-07-08,C0157,Horizon Properties (sample),Offices,Dubai,3D Signs,21850,Cold Call,Rep C - Priya,Yes
+SO-00431,2025-07-09,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,5200,Repeat/Account,Rep B - Omar,Yes
+SO-00432,2025-07-09,C0199,Cedar Logistics (sample),Transportation,Dubai,Lightboxes,10400,Repeat/Account,Rep C - Priya,Yes
+SO-00433,2025-07-10,C0238,Zenith Stores (sample),Retail,Sharjah,Lightboxes,7050,Referral,Rep B - Omar,No
+SO-00434,2025-07-10,C0148,Cedar Resorts (sample),Hospitality,Sharjah,Vehicle Graphics,4800,Repeat/Account,Rep B - Omar,Yes
+SO-00435,2025-07-10,C0264,Cedar Trading (sample),Retail,Dubai,3D Signs,9950,Google Ads,Rep A - Aisha,No
+SO-00436,2025-07-13,C0189,Falcon Logistics (sample),Transportation,Dubai,Exhibition Stands,50350,Referral,Rep B - Omar,Yes
+SO-00437,2025-07-14,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,1700,Referral,Rep B - Omar,Yes
+SO-00438,2025-07-14,C0108,Horizon Mall (sample),Malls,Dubai,Wayfinding,25600,Referral,Rep E - Fatima,No
+SO-00439,2025-07-14,C0266,Majestic Bank (sample),Banking,Sharjah,Lightboxes,7200,Exhibition,Rep D - Daniel,No
+SO-00440,2025-07-15,C0084,Cedar Boutique (sample),Retail,Dubai,3D Signs,8300,Repeat/Account,Rep D - Daniel,Yes
+SO-00441,2025-07-15,C0105,Silverline Shopping Centre (sample),Malls,Dubai,3D Signs,46450,Repeat/Account,Rep D - Daniel,Yes
+SO-00442,2025-07-16,C0016,Coral Finance (sample),Banking,Abu Dhabi,Digital Signs,59600,Repeat/Account,Rep D - Daniel,Yes
+SO-00443,2025-07-16,C0140,Coral Bakery (sample),F&B,Abu Dhabi,Wayfinding,5700,Repeat/Account,Rep B - Omar,Yes
+SO-00444,2025-07-17,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,15150,Referral,Rep B - Omar,Yes
+SO-00445,2025-07-17,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Lightboxes,12500,Repeat/Account,Rep D - Daniel,Yes
+SO-00446,2025-07-18,C0134,Saffron Bakery (sample),F&B,Dubai,Lightboxes,5650,Repeat/Account,Rep D - Daniel,Yes
+SO-00447,2025-07-18,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,3D Signs,18950,Google Ads,Rep D - Daniel,Yes
+SO-00448,2025-07-18,C0196,Horizon Academy (sample),Education,Abu Dhabi,Lightboxes,3700,Repeat/Account,Rep D - Daniel,Yes
+SO-00449,2025-07-18,C0084,Cedar Boutique (sample),Retail,Dubai,Large-Format Graphics,6050,Repeat/Account,Rep D - Daniel,Yes
+SO-00450,2025-07-19,C0093,Zenith Logistics (sample),Transportation,Sharjah,Digital Signs,58550,Repeat/Account,Rep B - Omar,Yes
+SO-00451,2025-07-20,C0016,Coral Finance (sample),Banking,Abu Dhabi,Large-Format Graphics,6350,Repeat/Account,Rep D - Daniel,Yes
+SO-00452,2025-07-20,C0196,Horizon Academy (sample),Education,Abu Dhabi,Large-Format Graphics,8400,Repeat/Account,Rep D - Daniel,Yes
+SO-00453,2025-07-21,C0087,Majestic Hotel (sample),Hospitality,Dubai,Vehicle Graphics,3300,Website,Rep B - Omar,No
+SO-00454,2025-07-22,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,13150,Repeat/Account,Rep B - Omar,Yes
+SO-00455,2025-07-23,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Exhibition Stands,62400,Repeat/Account,Rep D - Daniel,Yes
+SO-00456,2025-07-24,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,99700,Repeat/Account,Rep B - Omar,Yes
+SO-00457,2025-07-25,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,20500,Referral,Rep B - Omar,Yes
+SO-00458,2025-07-25,C0016,Coral Finance (sample),Banking,Abu Dhabi,Large-Format Graphics,4250,Repeat/Account,Rep D - Daniel,Yes
+SO-00459,2025-07-26,C0286,Gulf School (sample),Education,Dubai,3D Signs,14000,LinkedIn,Rep C - Priya,Yes
+SO-00460,2025-07-27,C0109,Bluewave Finance (sample),Banking,Dubai,3D Signs,39750,Repeat/Account,Rep A - Aisha,Yes
+SO-00461,2025-07-27,C0109,Bluewave Finance (sample),Banking,Dubai,Wayfinding,64900,Referral,Rep A - Aisha,Yes
+SO-00462,2025-07-29,C0084,Cedar Boutique (sample),Retail,Dubai,Wayfinding,35750,Repeat/Account,Rep D - Daniel,Yes
+SO-00463,2025-07-29,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,29000,Repeat/Account,Rep B - Omar,Yes
+SO-00464,2025-07-30,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,2650,Repeat/Account,Rep B - Omar,Yes
+SO-00465,2025-07-31,C0084,Cedar Boutique (sample),Retail,Dubai,3D Signs,10800,Repeat/Account,Rep D - Daniel,Yes
+SO-00466,2025-07-31,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Large-Format Graphics,15550,Repeat/Account,Rep D - Daniel,Yes
+SO-00467,2025-08-02,C0124,Azure Stores (sample),Retail,Sharjah,Large-Format Graphics,7000,Repeat/Account,Rep B - Omar,Yes
+SO-00468,2025-08-02,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,2400,Repeat/Account,Rep B - Omar,Yes
+SO-00469,2025-08-04,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,6700,Referral,Rep B - Omar,Yes
+SO-00470,2025-08-05,C0084,Cedar Boutique (sample),Retail,Dubai,Large-Format Graphics,6200,Repeat/Account,Rep D - Daniel,Yes
+SO-00471,2025-08-06,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Large-Format Graphics,5900,Repeat/Account,Rep D - Daniel,Yes
+SO-00472,2025-08-07,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Lightboxes,10850,Google Ads,Rep D - Daniel,Yes
+SO-00473,2025-08-07,C0143,Al Noor Trading (sample),Retail,Dubai,Lightboxes,1600,Repeat/Account,Rep C - Priya,Yes
+SO-00474,2025-08-08,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,68650,Referral,Rep B - Omar,Yes
+SO-00475,2025-08-11,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,12050,Repeat/Account,Rep B - Omar,Yes
+SO-00476,2025-08-13,C0254,Crescent Cafe (sample),F&B,Dubai,Large-Format Graphics,4150,Repeat/Account,Rep D - Daniel,Yes
+SO-00477,2025-08-13,C0189,Falcon Logistics (sample),Transportation,Dubai,Exhibition Stands,113500,Repeat/Account,Rep B - Omar,Yes
+SO-00478,2025-08-13,C0221,Pearl Boutique (sample),Retail,Dubai,Wayfinding,13800,LinkedIn,Rep A - Aisha,Yes
+SO-00479,2025-08-14,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,7350,Repeat/Account,Rep B - Omar,Yes
+SO-00480,2025-08-14,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,9150,Repeat/Account,Rep B - Omar,Yes
+SO-00481,2025-08-15,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,9000,Repeat/Account,Rep B - Omar,Yes
+SO-00482,2025-08-15,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Wayfinding,29500,Repeat/Account,Rep D - Daniel,Yes
+SO-00483,2025-08-17,C0093,Zenith Logistics (sample),Transportation,Sharjah,Large-Format Graphics,16600,Repeat/Account,Rep B - Omar,Yes
+SO-00484,2025-08-19,C0016,Coral Finance (sample),Banking,Abu Dhabi,Lightboxes,9500,Repeat/Account,Rep D - Daniel,Yes
+SO-00485,2025-08-19,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,19700,Repeat/Account,Rep B - Omar,Yes
+SO-00486,2025-08-20,C0254,Crescent Cafe (sample),F&B,Dubai,Wayfinding,3550,Exhibition,Rep D - Daniel,Yes
+SO-00487,2025-08-20,C0124,Azure Stores (sample),Retail,Sharjah,Digital Signs,11900,Repeat/Account,Rep B - Omar,Yes
+SO-00488,2025-08-20,C0093,Zenith Logistics (sample),Transportation,Sharjah,3D Signs,21000,Repeat/Account,Rep B - Omar,Yes
+SO-00489,2025-08-21,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,4300,Referral,Rep B - Omar,Yes
+SO-00490,2025-08-22,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,3D Signs,11450,Repeat/Account,Rep D - Daniel,Yes
+SO-00491,2025-08-22,C0203,Majestic Holdings (sample),Offices,Sharjah,Lightboxes,17250,Referral,Rep A - Aisha,No
+SO-00492,2025-08-23,C0140,Coral Bakery (sample),F&B,Abu Dhabi,Vehicle Graphics,2400,Referral,Rep B - Omar,Yes
+SO-00493,2025-08-24,C0016,Coral Finance (sample),Banking,Abu Dhabi,3D Signs,46000,Repeat/Account,Rep D - Daniel,Yes
+SO-00494,2025-08-24,C0002,Emerald Suites (sample),Hospitality,Abu Dhabi,Large-Format Graphics,6150,Repeat/Account,Rep A - Aisha,Yes
+SO-00495,2025-08-25,C0153,Marina Institute (sample),Education,Abu Dhabi,3D Signs,8100,Repeat/Account,Rep C - Priya,Yes
+SO-00496,2025-08-25,C0268,Nakheel View Boutique (sample),Retail,Dubai,3D Signs,12250,Cold Call,Rep E - Fatima,Yes
+SO-00497,2025-08-26,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,34750,Repeat/Account,Rep B - Omar,Yes
+SO-00498,2025-08-27,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,85950,Repeat/Account,Rep B - Omar,Yes
+SO-00499,2025-08-27,C0143,Al Noor Trading (sample),Retail,Dubai,Vehicle Graphics,4000,Repeat/Account,Rep C - Priya,Yes
+SO-00500,2025-08-28,C0084,Cedar Boutique (sample),Retail,Dubai,3D Signs,8400,Repeat/Account,Rep D - Daniel,Yes
+SO-00501,2025-08-28,C0016,Coral Finance (sample),Banking,Abu Dhabi,3D Signs,37250,Repeat/Account,Rep D - Daniel,Yes
+SO-00502,2025-08-29,C0025,Nakheel View Trading (sample),Retail,Dubai,Large-Format Graphics,2000,Referral,Rep D - Daniel,Yes
+SO-00503,2025-08-29,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Large-Format Graphics,2650,Repeat/Account,Rep D - Daniel,Yes
+SO-00504,2025-08-30,C0016,Coral Finance (sample),Banking,Abu Dhabi,Lightboxes,22750,Repeat/Account,Rep D - Daniel,Yes
+SO-00505,2025-08-31,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,13350,Repeat/Account,Rep B - Omar,Yes
+SO-00506,2025-09-02,C0179,Pearl Bakery (sample),F&B,Dubai,3D Signs,11000,Repeat/Account,Rep B - Omar,Yes
+SO-00507,2025-09-02,C0105,Silverline Shopping Centre (sample),Malls,Dubai,Exhibition Stands,83200,Repeat/Account,Rep D - Daniel,Yes
+SO-00508,2025-09-02,C0175,Emerald Consultancy (sample),Offices,Dubai,Vehicle Graphics,3600,Repeat/Account,Rep A - Aisha,Yes
+SO-00509,2025-09-03,C0052,Pearl Resorts (sample),Hospitality,Abu Dhabi,Large-Format Graphics,11100,Repeat/Account,Rep B - Omar,Yes
+SO-00510,2025-09-04,C0131,Al Noor Clinic (sample),Healthcare,Dubai,Lightboxes,9900,Repeat/Account,Rep A - Aisha,Yes
+SO-00511,2025-09-04,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,5000,Repeat/Account,Rep B - Omar,Yes
+SO-00512,2025-09-04,C0254,Crescent Cafe (sample),F&B,Dubai,Large-Format Graphics,3800,Repeat/Account,Rep D - Daniel,Yes
+SO-00513,2025-09-05,C0248,Pearl Hospital (sample),Healthcare,Abu Dhabi,Vehicle Graphics,4050,Repeat/Account,Rep E - Fatima,Yes
+SO-00514,2025-09-05,C0176,Pearl Properties (sample),Offices,Sharjah,Large-Format Graphics,6200,Repeat/Account,Rep A - Aisha,Yes
+SO-00515,2025-09-06,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,19550,Repeat/Account,Rep B - Omar,Yes
+SO-00516,2025-09-06,C0016,Coral Finance (sample),Banking,Abu Dhabi,Lightboxes,5000,Website,Rep D - Daniel,Yes
+SO-00517,2025-09-06,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,30050,Referral,Rep B - Omar,Yes
+SO-00518,2025-09-06,C0267,Crescent Boutique (sample),Retail,Dubai,Lightboxes,7400,Repeat/Account,Rep B - Omar,Yes
+SO-00519,2025-09-06,C0199,Cedar Logistics (sample),Transportation,Dubai,3D Signs,15150,Website,Rep C - Priya,Yes
+SO-00520,2025-09-08,C0134,Saffron Bakery (sample),F&B,Dubai,Wayfinding,14550,Repeat/Account,Rep D - Daniel,Yes
+SO-00521,2025-09-08,C0053,Bluewave Shopping Centre (sample),Malls,Abu Dhabi,Vehicle Graphics,3900,Repeat/Account,Rep A - Aisha,Yes
+SO-00522,2025-09-09,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,18900,Referral,Rep B - Omar,Yes
+SO-00523,2025-09-09,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,3800,Referral,Rep B - Omar,Yes
+SO-00524,2025-09-10,C0109,Bluewave Finance (sample),Banking,Dubai,Lightboxes,40350,Repeat/Account,Rep A - Aisha,Yes
+SO-00525,2025-09-10,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,3300,Repeat/Account,Rep B - Omar,Yes
+SO-00526,2025-09-11,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,37100,Repeat/Account,Rep B - Omar,Yes
+SO-00527,2025-09-11,C0128,Coral Logistics (sample),Transportation,Dubai,Large-Format Graphics,6600,Exhibition,Rep E - Fatima,No
+SO-00528,2025-09-13,C0143,Al Noor Trading (sample),Retail,Dubai,Lightboxes,9550,Website,Rep C - Priya,Yes
+SO-00529,2025-09-13,C0175,Emerald Consultancy (sample),Offices,Dubai,Lightboxes,13550,Repeat/Account,Rep A - Aisha,Yes
+SO-00530,2025-09-14,C0268,Nakheel View Boutique (sample),Retail,Dubai,3D Signs,12750,Repeat/Account,Rep E - Fatima,Yes
+SO-00531,2025-09-15,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,15600,Repeat/Account,Rep B - Omar,Yes
+SO-00532,2025-09-15,C0221,Pearl Boutique (sample),Retail,Dubai,Vehicle Graphics,1850,Repeat/Account,Rep A - Aisha,Yes
+SO-00533,2025-09-16,C0145,Gulf Stores (sample),Retail,Dubai,Vehicle Graphics,4800,Repeat/Account,Rep A - Aisha,Yes
+SO-00534,2025-09-16,C0254,Crescent Cafe (sample),F&B,Dubai,Lightboxes,3650,Repeat/Account,Rep D - Daniel,Yes
+SO-00535,2025-09-16,C0268,Nakheel View Boutique (sample),Retail,Dubai,Large-Format Graphics,6150,Repeat/Account,Rep E - Fatima,Yes
+SO-00536,2025-09-16,C0199,Cedar Logistics (sample),Transportation,Dubai,Vehicle Graphics,5950,Repeat/Account,Rep C - Priya,Yes
+SO-00537,2025-09-17,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Vehicle Graphics,3450,Repeat/Account,Rep D - Daniel,Yes
+SO-00538,2025-09-18,C0286,Gulf School (sample),Education,Dubai,Wayfinding,8350,Repeat/Account,Rep C - Priya,Yes
+SO-00539,2025-09-18,C0148,Cedar Resorts (sample),Hospitality,Sharjah,Exhibition Stands,68400,Repeat/Account,Rep B - Omar,Yes
+SO-00540,2025-09-18,C0075,Falcon Bank (sample),Banking,Dubai,Wayfinding,31600,Google Ads,Rep A - Aisha,No
+SO-00541,2025-09-18,C0178,Horizon Trading (sample),Retail,Dubai,Vehicle Graphics,5050,Repeat/Account,Rep A - Aisha,Yes
+SO-00542,2025-09-22,C0078,Majestic Clinic (sample),Healthcare,Dubai,Wayfinding,22000,Repeat/Account,Rep E - Fatima,Yes
+SO-00543,2025-09-22,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,4550,Referral,Rep B - Omar,Yes
+SO-00544,2025-09-23,C0093,Zenith Logistics (sample),Transportation,Sharjah,Exhibition Stands,110900,Repeat/Account,Rep B - Omar,Yes
+SO-00545,2025-09-23,C0235,Emerald Resorts (sample),Hospitality,Sharjah,3D Signs,10350,LinkedIn,Rep B - Omar,No
+SO-00546,2025-09-23,C0038,Al Noor Bakery (sample),F&B,Dubai,3D Signs,14200,Website,Rep C - Priya,Yes
+SO-00547,2025-09-26,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,4700,Repeat/Account,Rep B - Omar,Yes
+SO-00548,2025-09-26,C0178,Horizon Trading (sample),Retail,Dubai,Large-Format Graphics,7100,Repeat/Account,Rep A - Aisha,Yes
+SO-00549,2025-09-27,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,15000,Repeat/Account,Rep B - Omar,Yes
+SO-00550,2025-09-28,C0153,Marina Institute (sample),Education,Abu Dhabi,3D Signs,11300,Cold Call,Rep C - Priya,Yes
+SO-00551,2025-09-29,C0144,Bluewave Hospital (sample),Healthcare,Dubai,3D Signs,10400,LinkedIn,Rep A - Aisha,No
+SO-00552,2025-09-29,C0122,Amber Cafe (sample),F&B,Sharjah,Vehicle Graphics,1450,Repeat/Account,Rep B - Omar,Yes
+SO-00553,2025-09-29,C0199,Cedar Logistics (sample),Transportation,Dubai,Large-Format Graphics,8600,Website,Rep C - Priya,Yes
+SO-00554,2025-09-29,C0078,Majestic Clinic (sample),Healthcare,Dubai,Lightboxes,9500,Repeat/Account,Rep E - Fatima,Yes
+SO-00555,2025-09-29,C0236,Marina Hospital (sample),Healthcare,Sharjah,3D Signs,25300,Exhibition,Rep A - Aisha,No
+SO-00556,2025-09-30,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Exhibition Stands,103350,Repeat/Account,Rep D - Daniel,Yes
+SO-00557,2025-10-01,C0145,Gulf Stores (sample),Retail,Dubai,Large-Format Graphics,4750,Repeat/Account,Rep A - Aisha,Yes
+SO-00558,2025-10-01,C0202,Oasis Hotel (sample),Hospitality,Dubai,3D Signs,13650,Repeat/Account,Rep A - Aisha,Yes
+SO-00559,2025-10-02,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,3D Signs,17750,Google Ads,Rep D - Daniel,Yes
+SO-00560,2025-10-02,C0254,Crescent Cafe (sample),F&B,Dubai,Vehicle Graphics,850,Repeat/Account,Rep D - Daniel,Yes
+SO-00561,2025-10-03,C0254,Crescent Cafe (sample),F&B,Dubai,Lightboxes,3750,Repeat/Account,Rep D - Daniel,Yes
+SO-00562,2025-10-04,C0002,Emerald Suites (sample),Hospitality,Abu Dhabi,Large-Format Graphics,21750,Repeat/Account,Rep A - Aisha,Yes
+SO-00563,2025-10-04,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Large-Format Graphics,6800,Repeat/Account,Rep D - Daniel,Yes
+SO-00564,2025-10-05,C0084,Cedar Boutique (sample),Retail,Dubai,3D Signs,26400,Repeat/Account,Rep D - Daniel,Yes
+SO-00565,2025-10-05,C0052,Pearl Resorts (sample),Hospitality,Abu Dhabi,Vehicle Graphics,6200,Website,Rep B - Omar,Yes
+SO-00566,2025-10-05,C0246,Dune Suites (sample),Hospitality,Dubai,3D Signs,25000,Referral,Rep B - Omar,No
+SO-00567,2025-10-05,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,11250,Repeat/Account,Rep B - Omar,Yes
+SO-00568,2025-10-05,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,15850,Repeat/Account,Rep B - Omar,Yes
+SO-00569,2025-10-06,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,26900,Repeat/Account,Rep B - Omar,Yes
+SO-00570,2025-10-06,C0143,Al Noor Trading (sample),Retail,Dubai,Lightboxes,7000,Website,Rep C - Priya,Yes
+SO-00571,2025-10-06,C0270,Zenith Bank (sample),Banking,Sharjah,3D Signs,27200,Exhibition,Rep D - Daniel,No
+SO-00572,2025-10-07,C0139,Saffron Exchange (sample),Banking,Abu Dhabi,Digital Signs,176150,Website,Rep C - Priya,No
+SO-00573,2025-10-07,C0268,Nakheel View Boutique (sample),Retail,Dubai,Lightboxes,19200,Repeat/Account,Rep E - Fatima,Yes
+SO-00574,2025-10-08,C0016,Coral Finance (sample),Banking,Abu Dhabi,Lightboxes,8950,Repeat/Account,Rep D - Daniel,Yes
+SO-00575,2025-10-09,C0053,Bluewave Shopping Centre (sample),Malls,Abu Dhabi,Digital Signs,56450,Repeat/Account,Rep A - Aisha,Yes
+SO-00576,2025-10-09,C0237,Saffron Academy (sample),Education,Abu Dhabi,Large-Format Graphics,3050,Repeat/Account,Rep C - Priya,Yes
+SO-00577,2025-10-10,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,20300,Referral,Rep B - Omar,Yes
+SO-00578,2025-10-10,C0084,Cedar Boutique (sample),Retail,Dubai,3D Signs,12450,Repeat/Account,Rep D - Daniel,Yes
+SO-00579,2025-10-10,C0179,Pearl Bakery (sample),F&B,Dubai,Lightboxes,3800,Repeat/Account,Rep B - Omar,Yes
+SO-00580,2025-10-10,C0127,Saffron Mall (sample),Malls,Sharjah,Wayfinding,50900,Repeat/Account,Rep E - Fatima,Yes
+SO-00581,2025-10-12,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Exhibition Stands,22750,Google Ads,Rep D - Daniel,Yes
+SO-00582,2025-10-12,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,5200,Referral,Rep B - Omar,Yes
+SO-00583,2025-10-13,C0134,Saffron Bakery (sample),F&B,Dubai,Digital Signs,10550,Repeat/Account,Rep D - Daniel,Yes
+SO-00584,2025-10-14,C0290,Cedar Stores (sample),Retail,Dubai,Large-Format Graphics,6750,Repeat/Account,Rep B - Omar,Yes
+SO-00585,2025-10-14,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,22850,Repeat/Account,Rep B - Omar,Yes
+SO-00586,2025-10-15,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,5700,Repeat/Account,Rep B - Omar,Yes
+SO-00587,2025-10-15,C0143,Al Noor Trading (sample),Retail,Dubai,3D Signs,13050,Website,Rep C - Priya,Yes
+SO-00588,2025-10-15,C0134,Saffron Bakery (sample),F&B,Dubai,Lightboxes,3700,Repeat/Account,Rep D - Daniel,Yes
+SO-00589,2025-10-15,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Lightboxes,3950,Repeat/Account,Rep D - Daniel,Yes
+SO-00590,2025-10-16,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Lightboxes,5350,Repeat/Account,Rep D - Daniel,Yes
+SO-00591,2025-10-16,C0084,Cedar Boutique (sample),Retail,Dubai,Wayfinding,23900,Repeat/Account,Rep D - Daniel,Yes
+SO-00592,2025-10-16,C0189,Falcon Logistics (sample),Transportation,Dubai,Exhibition Stands,107450,Repeat/Account,Rep B - Omar,Yes
+SO-00593,2025-10-16,C0305,Silverline Logistics (sample),Transportation,Dubai,Digital Signs,20900,Website,Rep C - Priya,Yes
+SO-00594,2025-10-17,C0195,Skyline Consultancy (sample),Offices,Dubai,Lightboxes,7250,LinkedIn,Rep B - Omar,Yes
+SO-00595,2025-10-17,C0199,Cedar Logistics (sample),Transportation,Dubai,Wayfinding,20150,Repeat/Account,Rep C - Priya,Yes
+SO-00596,2025-10-17,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,71050,Referral,Rep B - Omar,Yes
+SO-00597,2025-10-17,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,12050,Repeat/Account,Rep B - Omar,Yes
+SO-00598,2025-10-19,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Large-Format Graphics,8550,Repeat/Account,Rep D - Daniel,Yes
+SO-00599,2025-10-19,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,18350,Referral,Rep B - Omar,Yes
+SO-00600,2025-10-21,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,7650,Repeat/Account,Rep B - Omar,Yes
+SO-00601,2025-10-21,C0178,Horizon Trading (sample),Retail,Dubai,Vehicle Graphics,5200,LinkedIn,Rep A - Aisha,Yes
+SO-00602,2025-10-21,C0131,Al Noor Clinic (sample),Healthcare,Dubai,Digital Signs,42400,Repeat/Account,Rep A - Aisha,Yes
+SO-00603,2025-10-21,C0179,Pearl Bakery (sample),F&B,Dubai,Exhibition Stands,102850,Repeat/Account,Rep B - Omar,Yes
+SO-00604,2025-10-21,C0179,Pearl Bakery (sample),F&B,Dubai,Lightboxes,4700,Repeat/Account,Rep B - Omar,Yes
+SO-00605,2025-10-22,C0006,Saffron Restaurant (sample),F&B,Sharjah,Digital Signs,38800,LinkedIn,Rep D - Daniel,No
+SO-00606,2025-10-22,C0016,Coral Finance (sample),Banking,Abu Dhabi,Lightboxes,18750,Repeat/Account,Rep D - Daniel,Yes
+SO-00607,2025-10-22,C0175,Emerald Consultancy (sample),Offices,Dubai,3D Signs,8900,Repeat/Account,Rep A - Aisha,Yes
+SO-00608,2025-10-22,C0122,Amber Cafe (sample),F&B,Sharjah,Vehicle Graphics,1800,Repeat/Account,Rep B - Omar,Yes
+SO-00609,2025-10-24,C0157,Horizon Properties (sample),Offices,Dubai,Vehicle Graphics,4500,Repeat/Account,Rep C - Priya,Yes
+SO-00610,2025-10-24,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,4650,Repeat/Account,Rep B - Omar,Yes
+SO-00611,2025-10-25,C0178,Horizon Trading (sample),Retail,Dubai,3D Signs,15000,Repeat/Account,Rep A - Aisha,Yes
+SO-00612,2025-10-26,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,15700,Repeat/Account,Rep B - Omar,Yes
+SO-00613,2025-10-26,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Vehicle Graphics,3650,Google Ads,Rep D - Daniel,Yes
+SO-00614,2025-10-26,C0175,Emerald Consultancy (sample),Offices,Dubai,3D Signs,14300,Repeat/Account,Rep A - Aisha,Yes
+SO-00615,2025-10-26,C0091,Marina Restaurant (sample),F&B,Sharjah,Vehicle Graphics,2350,LinkedIn,Rep B - Omar,Yes
+SO-00616,2025-10-27,C0189,Falcon Logistics (sample),Transportation,Dubai,Exhibition Stands,44050,Referral,Rep B - Omar,Yes
+SO-00617,2025-10-27,C0147,Sandstone Properties (sample),Offices,Dubai,Large-Format Graphics,5300,Google Ads,Rep B - Omar,No
+SO-00618,2025-10-28,C0084,Cedar Boutique (sample),Retail,Dubai,Large-Format Graphics,4250,Repeat/Account,Rep D - Daniel,Yes
+SO-00619,2025-10-28,C0268,Nakheel View Boutique (sample),Retail,Dubai,Lightboxes,8650,Repeat/Account,Rep E - Fatima,Yes
+SO-00620,2025-10-28,C0175,Emerald Consultancy (sample),Offices,Dubai,3D Signs,22050,Repeat/Account,Rep A - Aisha,Yes
+SO-00621,2025-10-29,C0221,Pearl Boutique (sample),Retail,Dubai,Wayfinding,22900,Repeat/Account,Rep A - Aisha,Yes
+SO-00622,2025-10-29,C0189,Falcon Logistics (sample),Transportation,Dubai,Exhibition Stands,175950,Repeat/Account,Rep B - Omar,Yes
+SO-00623,2025-10-29,C0286,Gulf School (sample),Education,Dubai,Exhibition Stands,31350,LinkedIn,Rep C - Priya,Yes
+SO-00624,2025-10-29,C0044,Emerald Mall (sample),Malls,Dubai,3D Signs,26900,Cold Call,Rep B - Omar,No
+SO-00625,2025-10-29,C0175,Emerald Consultancy (sample),Offices,Dubai,Wayfinding,9500,Repeat/Account,Rep A - Aisha,Yes
+SO-00626,2025-10-30,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,6000,Referral,Rep B - Omar,Yes
+SO-00627,2025-10-31,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,26750,Referral,Rep B - Omar,Yes
+SO-00628,2025-10-31,C0315,Skyline Stores (sample),Retail,Dubai,3D Signs,10650,Referral,Rep B - Omar,Yes
+SO-00629,2025-10-31,C0019,Al Noor Properties (sample),Offices,Dubai,3D Signs,14600,LinkedIn,Rep A - Aisha,No
+SO-00630,2025-11-01,C0271,Sandstone Logistics (sample),Transportation,Dubai,Digital Signs,84250,Google Ads,Rep A - Aisha,No
+SO-00631,2025-11-01,C0134,Saffron Bakery (sample),F&B,Dubai,Lightboxes,4850,Repeat/Account,Rep D - Daniel,Yes
+SO-00632,2025-11-02,C0286,Gulf School (sample),Education,Dubai,3D Signs,36500,Repeat/Account,Rep C - Priya,Yes
+SO-00633,2025-11-02,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,28600,Referral,Rep B - Omar,Yes
+SO-00634,2025-11-02,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,5450,Repeat/Account,Rep B - Omar,Yes
+SO-00635,2025-11-02,C0023,Amber Shopping Centre (sample),Malls,Dubai,3D Signs,19800,LinkedIn,Rep D - Daniel,Yes
+SO-00636,2025-11-03,C0295,Oasis Resorts (sample),Hospitality,Sharjah,3D Signs,22050,Exhibition,Rep A - Aisha,Yes
+SO-00637,2025-11-03,C0221,Pearl Boutique (sample),Retail,Dubai,3D Signs,58050,Repeat/Account,Rep A - Aisha,Yes
+SO-00638,2025-11-04,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,8250,Repeat/Account,Rep B - Omar,Yes
+SO-00639,2025-11-05,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Vehicle Graphics,6850,Repeat/Account,Rep D - Daniel,Yes
+SO-00640,2025-11-06,C0175,Emerald Consultancy (sample),Offices,Dubai,Lightboxes,2700,Repeat/Account,Rep A - Aisha,Yes
+SO-00641,2025-11-06,C0215,Marina Suites (sample),Hospitality,Dubai,Exhibition Stands,77650,Repeat/Account,Rep B - Omar,Yes
+SO-00642,2025-11-07,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,13200,Referral,Rep B - Omar,Yes
+SO-00643,2025-11-08,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,7000,Referral,Rep B - Omar,Yes
+SO-00644,2025-11-08,C0314,Marina Exchange (sample),Banking,Abu Dhabi,Large-Format Graphics,3350,Referral,Rep D - Daniel,No
+SO-00645,2025-11-09,C0208,Skyline Shopping Centre (sample),Malls,Dubai,Wayfinding,49650,Website,Rep B - Omar,Yes
+SO-00646,2025-11-09,C0189,Falcon Logistics (sample),Transportation,Dubai,Exhibition Stands,53250,Repeat/Account,Rep B - Omar,Yes
+SO-00647,2025-11-09,C0055,Desert Rose Boutique (sample),Retail,Abu Dhabi,Vehicle Graphics,3200,Cold Call,Rep B - Omar,No
+SO-00648,2025-11-10,C0286,Gulf School (sample),Education,Dubai,Digital Signs,29050,Repeat/Account,Rep C - Priya,Yes
+SO-00649,2025-11-10,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,5700,Repeat/Account,Rep B - Omar,Yes
+SO-00650,2025-11-10,C0199,Cedar Logistics (sample),Transportation,Dubai,Vehicle Graphics,3550,Repeat/Account,Rep C - Priya,Yes
+SO-00651,2025-11-11,C0221,Pearl Boutique (sample),Retail,Dubai,Large-Format Graphics,3650,Repeat/Account,Rep A - Aisha,Yes
+SO-00652,2025-11-12,C0199,Cedar Logistics (sample),Transportation,Dubai,Large-Format Graphics,7500,Repeat/Account,Rep C - Priya,Yes
+SO-00653,2025-11-12,C0085,Desert Rose Shopping Centre (sample),Malls,Abu Dhabi,Lightboxes,11700,Repeat/Account,Rep D - Daniel,Yes
+SO-00654,2025-11-13,C0254,Crescent Cafe (sample),F&B,Dubai,Vehicle Graphics,5600,Repeat/Account,Rep D - Daniel,Yes
+SO-00655,2025-11-13,C0084,Cedar Boutique (sample),Retail,Dubai,Vehicle Graphics,8650,Repeat/Account,Rep D - Daniel,Yes
+SO-00656,2025-11-13,C0241,Coral Shopping Centre (sample),Malls,Sharjah,Digital Signs,96550,Website,Rep E - Fatima,No
+SO-00657,2025-11-14,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,4700,Referral,Rep B - Omar,Yes
+SO-00658,2025-11-15,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,9150,Repeat/Account,Rep B - Omar,Yes
+SO-00659,2025-11-15,C0140,Coral Bakery (sample),F&B,Abu Dhabi,Lightboxes,9450,Repeat/Account,Rep B - Omar,Yes
+SO-00660,2025-11-15,C0281,Creekside Bank (sample),Banking,Sharjah,Wayfinding,56400,Referral,Rep D - Daniel,No
+SO-00661,2025-11-16,C0236,Marina Hospital (sample),Healthcare,Sharjah,Wayfinding,10900,Repeat/Account,Rep A - Aisha,Yes
+SO-00662,2025-11-16,C0117,Emerald Finance (sample),Banking,Dubai,3D Signs,44550,Cold Call,Rep E - Fatima,No
+SO-00663,2025-11-16,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,6650,Repeat/Account,Rep B - Omar,Yes
+SO-00664,2025-11-17,C0016,Coral Finance (sample),Banking,Abu Dhabi,Digital Signs,22950,Repeat/Account,Rep D - Daniel,Yes
+SO-00665,2025-11-17,C0140,Coral Bakery (sample),F&B,Abu Dhabi,Exhibition Stands,11000,Repeat/Account,Rep B - Omar,Yes
+SO-00666,2025-11-19,C0084,Cedar Boutique (sample),Retail,Dubai,Digital Signs,27950,Repeat/Account,Rep D - Daniel,Yes
+SO-00667,2025-11-19,C0084,Cedar Boutique (sample),Retail,Dubai,3D Signs,5400,Repeat/Account,Rep D - Daniel,Yes
+SO-00668,2025-11-19,C0084,Cedar Boutique (sample),Retail,Dubai,Vehicle Graphics,4400,Repeat/Account,Rep D - Daniel,Yes
+SO-00669,2025-11-19,C0094,Emerald Cafe (sample),F&B,Dubai,Vehicle Graphics,900,Website,Rep D - Daniel,No
+SO-00670,2025-11-20,C0016,Coral Finance (sample),Banking,Abu Dhabi,Lightboxes,15600,Website,Rep D - Daniel,Yes
+SO-00671,2025-11-20,C0038,Al Noor Bakery (sample),F&B,Dubai,Wayfinding,9300,Repeat/Account,Rep C - Priya,Yes
+SO-00672,2025-11-20,C0254,Crescent Cafe (sample),F&B,Dubai,3D Signs,12900,Repeat/Account,Rep D - Daniel,Yes
+SO-00673,2025-11-20,C0254,Crescent Cafe (sample),F&B,Dubai,Large-Format Graphics,2400,Exhibition,Rep D - Daniel,Yes
+SO-00674,2025-11-20,C0016,Coral Finance (sample),Banking,Abu Dhabi,3D Signs,19300,Repeat/Account,Rep D - Daniel,Yes
+SO-00675,2025-11-20,C0271,Sandstone Logistics (sample),Transportation,Dubai,Digital Signs,97700,Repeat/Account,Rep A - Aisha,Yes
+SO-00676,2025-11-21,C0071,Palm Suites (sample),Hospitality,Dubai,Wayfinding,131300,Repeat/Account,Rep A - Aisha,Yes
+SO-00677,2025-11-21,C0122,Amber Cafe (sample),F&B,Sharjah,Lightboxes,11100,Referral,Rep B - Omar,Yes
+SO-00678,2025-11-21,C0226,Saffron Transport (sample),Transportation,Abu Dhabi,Exhibition Stands,37550,Website,Rep A - Aisha,No
+SO-00679,2025-11-22,C0003,Silverline Resorts (sample),Hospitality,Dubai,Vehicle Graphics,7000,Cold Call,Rep B - Omar,No
+SO-00680,2025-11-23,C0084,Cedar Boutique (sample),Retail,Dubai,Exhibition Stands,89200,Website,Rep D - Daniel,Yes
+SO-00681,2025-11-23,C0016,Coral Finance (sample),Banking,Abu Dhabi,Wayfinding,20250,Repeat/Account,Rep D - Daniel,Yes
+SO-00682,2025-11-23,C0114,Sandstone Boutique (sample),Retail,Dubai,Lightboxes,8050,Referral,Rep E - Fatima,No
+SO-00683,2025-11-24,C0157,Horizon Properties (sample),Offices,Dubai,Digital Signs,17550,Repeat/Account,Rep C - Priya,Yes
+SO-00684,2025-11-24,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,17550,Repeat/Account,Rep B - Omar,Yes
+SO-00685,2025-11-24,C0122,Amber Cafe (sample),F&B,Sharjah,3D Signs,6200,Repeat/Account,Rep B - Omar,Yes
+SO-00686,2025-11-25,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,17550,Repeat/Account,Rep B - Omar,Yes
+SO-00687,2025-11-26,C0016,Coral Finance (sample),Banking,Abu Dhabi,Large-Format Graphics,6650,Repeat/Account,Rep D - Daniel,Yes
+SO-00688,2025-11-26,C0029,Silverline Boutique (sample),Retail,Dubai,Digital Signs,16150,Referral,Rep C - Priya,No
+SO-00689,2025-11-27,C0084,Cedar Boutique (sample),Retail,Dubai,Large-Format Graphics,5800,Repeat/Account,Rep D - Daniel,Yes
+SO-00690,2025-11-27,C0109,Bluewave Finance (sample),Banking,Dubai,Vehicle Graphics,4150,Repeat/Account,Rep A - Aisha,Yes
+SO-00691,2025-11-27,C0246,Dune Suites (sample),Hospitality,Dubai,Lightboxes,7500,Repeat/Account,Rep B - Omar,Yes
+SO-00692,2025-11-27,C0314,Marina Exchange (sample),Banking,Abu Dhabi,Wayfinding,22900,Referral,Rep D - Daniel,Yes
+SO-00693,2025-11-28,C0143,Al Noor Trading (sample),Retail,Dubai,3D Signs,12350,Repeat/Account,Rep C - Priya,Yes
+SO-00694,2025-11-29,C0189,Falcon Logistics (sample),Transportation,Dubai,Exhibition Stands,107750,Repeat/Account,Rep B - Omar,Yes
+SO-00695,2025-11-29,C0148,Cedar Resorts (sample),Hospitality,Sharjah,3D Signs,22950,Google Ads,Rep B - Omar,Yes
+SO-00696,2025-11-30,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,9700,Referral,Rep B - Omar,Yes
+SO-00697,2025-12-01,C0286,Gulf School (sample),Education,Dubai,Large-Format Graphics,4350,Repeat/Account,Rep C - Priya,Yes
+SO-00698,2025-12-01,C0254,Crescent Cafe (sample),F&B,Dubai,Exhibition Stands,69850,Repeat/Account,Rep D - Daniel,Yes
+SO-00699,2025-12-01,C0058,Marina Transport (sample),Transportation,Sharjah,Large-Format Graphics,8600,Repeat/Account,Rep C - Priya,Yes
+SO-00700,2025-12-01,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,104450,Referral,Rep B - Omar,Yes
+SO-00701,2025-12-02,C0261,Nakheel View Bank (sample),Banking,Abu Dhabi,Vehicle Graphics,21500,Referral,Rep A - Aisha,No
+SO-00702,2025-12-02,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,39800,Repeat/Account,Rep B - Omar,Yes
+SO-00703,2025-12-02,C0254,Crescent Cafe (sample),F&B,Dubai,Vehicle Graphics,4550,Exhibition,Rep D - Daniel,Yes
+SO-00704,2025-12-03,C0286,Gulf School (sample),Education,Dubai,3D Signs,13950,LinkedIn,Rep C - Priya,Yes
+SO-00705,2025-12-04,C0268,Nakheel View Boutique (sample),Retail,Dubai,3D Signs,42650,Cold Call,Rep E - Fatima,Yes
+SO-00706,2025-12-04,C0084,Cedar Boutique (sample),Retail,Dubai,Lightboxes,18400,Repeat/Account,Rep D - Daniel,Yes
+SO-00707,2025-12-04,C0016,Coral Finance (sample),Banking,Abu Dhabi,Wayfinding,35500,Website,Rep D - Daniel,Yes
+SO-00708,2025-12-04,C0130,Marina Mall (sample),Malls,Dubai,Lightboxes,18300,Repeat/Account,Rep A - Aisha,Yes
+SO-00709,2025-12-05,C0002,Emerald Suites (sample),Hospitality,Abu Dhabi,Vehicle Graphics,4750,Repeat/Account,Rep A - Aisha,Yes
+SO-00710,2025-12-05,C0044,Emerald Mall (sample),Malls,Dubai,Lightboxes,14800,Repeat/Account,Rep B - Omar,Yes
+SO-00711,2025-12-05,C0189,Falcon Logistics (sample),Transportation,Dubai,Exhibition Stands,175950,Repeat/Account,Rep B - Omar,Yes
+SO-00712,2025-12-07,C0016,Coral Finance (sample),Banking,Abu Dhabi,3D Signs,33700,Website,Rep D - Daniel,Yes
+SO-00713,2025-12-07,C0277,Falcon Boutique (sample),Retail,Abu Dhabi,Digital Signs,43100,Repeat/Account,Rep B - Omar,Yes
+SO-00714,2025-12-07,C0172,Skyline Mall (sample),Malls,Dubai,Lightboxes,63950,Repeat/Account,Rep B - Omar,Yes
+SO-00715,2025-12-07,C0099,Silverline Cafe (sample),F&B,Sharjah,Lightboxes,5100,Referral,Rep E - Fatima,Yes
+SO-00716,2025-12-07,C0016,Coral Finance (sample),Banking,Abu Dhabi,3D Signs,33700,Website,Rep D - Daniel,Yes
+SO-00717,2025-12-07,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,21100,Repeat/Account,Rep B - Omar,Yes
+SO-00718,2025-12-08,C0259,Marina Finance (sample),Banking,Dubai,3D Signs,28850,Cold Call,Rep B - Omar,No
+SO-00719,2025-12-08,C0038,Al Noor Bakery (sample),F&B,Dubai,3D Signs,15550,Repeat/Account,Rep C - Priya,Yes
+SO-00720,2025-12-09,C0109,Bluewave Finance (sample),Banking,Dubai,Lightboxes,20050,Repeat/Account,Rep A - Aisha,Yes
+SO-00721,2025-12-09,C0056,Creekside Stores (sample),Retail,Dubai,Digital Signs,9600,Google Ads,Rep B - Omar,No
+SO-00722,2025-12-09,C0151,Coral Resorts (sample),Hospitality,Abu Dhabi,3D Signs,29600,Repeat/Account,Rep B - Omar,Yes
+SO-00723,2025-12-09,C0072,Silverline Suites (sample),Hospitality,Sharjah,Large-Format Graphics,11000,Referral,Rep E - Fatima,Yes
+SO-00724,2025-12-10,C0254,Crescent Cafe (sample),F&B,Dubai,Large-Format Graphics,1550,Exhibition,Rep D - Daniel,Yes
+SO-00725,2025-12-11,C0070,Pearl Trading (sample),Retail,Dubai,Lightboxes,14100,Repeat/Account,Rep E - Fatima,Yes
+SO-00726,2025-12-11,C0153,Marina Institute (sample),Education,Abu Dhabi,Lightboxes,16650,Repeat/Account,Rep C - Priya,Yes
+SO-00727,2025-12-11,C0221,Pearl Boutique (sample),Retail,Dubai,Lightboxes,7000,LinkedIn,Rep A - Aisha,Yes
+SO-00728,2025-12-12,C0002,Emerald Suites (sample),Hospitality,Abu Dhabi,3D Signs,17150,Repeat/Account,Rep A - Aisha,Yes
+SO-00729,2025-12-12,C0143,Al Noor Trading (sample),Retail,Dubai,3D Signs,32850,Repeat/Account,Rep C - Priya,Yes
+SO-00730,2025-12-13,C0002,Emerald Suites (sample),Hospitality,Abu Dhabi,Large-Format Graphics,1850,Repeat/Account,Rep A - Aisha,Yes
+SO-00731,2025-12-14,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,5300,Repeat/Account,Rep B - Omar,Yes
+SO-00732,2025-12-14,C0109,Bluewave Finance (sample),Banking,Dubai,Wayfinding,40000,Repeat/Account,Rep A - Aisha,Yes
+SO-00733,2025-12-17,C0180,Oasis School (sample),Education,Dubai,3D Signs,16300,Referral,Rep C - Priya,No
+SO-00734,2025-12-17,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,57050,Referral,Rep B - Omar,Yes
+SO-00735,2025-12-19,C0140,Coral Bakery (sample),F&B,Abu Dhabi,Wayfinding,2900,Referral,Rep B - Omar,Yes
+SO-00736,2025-12-19,C0199,Cedar Logistics (sample),Transportation,Dubai,Lightboxes,9750,Repeat/Account,Rep C - Priya,Yes
+SO-00737,2025-12-20,C0044,Emerald Mall (sample),Malls,Dubai,Large-Format Graphics,13400,Repeat/Account,Rep B - Omar,Yes
+SO-00738,2025-12-21,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Vehicle Graphics,7050,Repeat/Account,Rep D - Daniel,Yes
+SO-00739,2025-12-21,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,28450,Repeat/Account,Rep B - Omar,Yes
+SO-00740,2025-12-21,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,15150,Referral,Rep B - Omar,Yes
+SO-00741,2025-12-22,C0177,Amber Institute (sample),Education,Dubai,Lightboxes,5050,Website,Rep D - Daniel,No
+SO-00742,2025-12-22,C0312,Nakheel View Medical Centre (sample),Healthcare,Dubai,Vehicle Graphics,9750,Repeat/Account,Rep C - Priya,Yes
+SO-00743,2025-12-22,C0178,Horizon Trading (sample),Retail,Dubai,3D Signs,10150,LinkedIn,Rep A - Aisha,Yes
+SO-00744,2025-12-22,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,32750,Referral,Rep B - Omar,Yes
+SO-00745,2025-12-22,C0122,Amber Cafe (sample),F&B,Sharjah,Digital Signs,12050,Referral,Rep B - Omar,Yes
+SO-00746,2025-12-23,C0071,Palm Suites (sample),Hospitality,Dubai,3D Signs,17450,Repeat/Account,Rep A - Aisha,Yes
+SO-00747,2025-12-24,C0175,Emerald Consultancy (sample),Offices,Dubai,Vehicle Graphics,2900,Repeat/Account,Rep A - Aisha,Yes
+SO-00748,2025-12-24,C0312,Nakheel View Medical Centre (sample),Healthcare,Dubai,Large-Format Graphics,7850,Repeat/Account,Rep C - Priya,Yes
+SO-00749,2025-12-24,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,19800,Repeat/Account,Rep B - Omar,Yes
+SO-00750,2025-12-25,C0254,Crescent Cafe (sample),F&B,Dubai,3D Signs,14200,Repeat/Account,Rep D - Daniel,Yes
+SO-00751,2025-12-25,C0084,Cedar Boutique (sample),Retail,Dubai,Large-Format Graphics,6550,Repeat/Account,Rep D - Daniel,Yes
+SO-00752,2025-12-25,C0178,Horizon Trading (sample),Retail,Dubai,Large-Format Graphics,2100,Repeat/Account,Rep A - Aisha,Yes
+SO-00753,2025-12-26,C0078,Majestic Clinic (sample),Healthcare,Dubai,Large-Format Graphics,1300,Repeat/Account,Rep E - Fatima,Yes
+SO-00754,2025-12-26,C0138,Dune School (sample),Education,Dubai,Large-Format Graphics,2000,Referral,Rep D - Daniel,Yes
+SO-00755,2025-12-26,C0189,Falcon Logistics (sample),Transportation,Dubai,Exhibition Stands,39300,Repeat/Account,Rep B - Omar,Yes
+SO-00756,2025-12-27,C0028,Sandstone Suites (sample),Hospitality,Dubai,Large-Format Graphics,10550,LinkedIn,Rep E - Fatima,No
+SO-00757,2025-12-27,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,24800,Repeat/Account,Rep B - Omar,Yes
+SO-00758,2025-12-28,C0241,Coral Shopping Centre (sample),Malls,Sharjah,3D Signs,50400,Website,Rep E - Fatima,Yes
+SO-00759,2025-12-28,C0293,Nakheel View Clinic (sample),Healthcare,Dubai,Digital Signs,41000,LinkedIn,Rep E - Fatima,No
+SO-00760,2025-12-28,C0087,Majestic Hotel (sample),Hospitality,Dubai,Large-Format Graphics,18650,Website,Rep B - Omar,Yes
+SO-00761,2025-12-28,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Digital Signs,161250,Repeat/Account,Rep D - Daniel,Yes
+SO-00762,2025-12-28,C0109,Bluewave Finance (sample),Banking,Dubai,Wayfinding,31100,Repeat/Account,Rep A - Aisha,Yes
+SO-00763,2025-12-29,C0196,Horizon Academy (sample),Education,Abu Dhabi,Large-Format Graphics,9800,Repeat/Account,Rep D - Daniel,Yes
+SO-00764,2025-12-29,C0246,Dune Suites (sample),Hospitality,Dubai,3D Signs,18400,Repeat/Account,Rep B - Omar,Yes
+SO-00765,2025-12-29,C0093,Zenith Logistics (sample),Transportation,Sharjah,Large-Format Graphics,5700,Repeat/Account,Rep B - Omar,Yes
+SO-00766,2025-12-30,C0199,Cedar Logistics (sample),Transportation,Dubai,3D Signs,28300,Website,Rep C - Priya,Yes
+SO-00767,2025-12-30,C0016,Coral Finance (sample),Banking,Abu Dhabi,Vehicle Graphics,5200,Repeat/Account,Rep D - Daniel,Yes
+SO-00768,2025-12-30,C0038,Al Noor Bakery (sample),F&B,Dubai,Exhibition Stands,53950,Repeat/Account,Rep C - Priya,Yes
+SO-00769,2025-12-30,C0298,Bluewave Consultancy (sample),Offices,Dubai,Lightboxes,7500,Referral,Rep A - Aisha,Yes
+SO-00770,2025-12-31,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Wayfinding,73550,Repeat/Account,Rep D - Daniel,Yes
+SO-00771,2025-12-31,C0246,Dune Suites (sample),Hospitality,Dubai,Exhibition Stands,58750,Repeat/Account,Rep B - Omar,Yes
+SO-00772,2026-01-02,C0294,Dune Resorts (sample),Hospitality,Sharjah,3D Signs,16450,Exhibition,Rep A - Aisha,No
+SO-00773,2026-01-02,C0038,Al Noor Bakery (sample),F&B,Dubai,Vehicle Graphics,6350,Repeat/Account,Rep C - Priya,Yes
+SO-00774,2026-01-03,C0196,Horizon Academy (sample),Education,Abu Dhabi,3D Signs,8150,Cold Call,Rep D - Daniel,Yes
+SO-00775,2026-01-03,C0083,Sandstone Institute (sample),Education,Abu Dhabi,Vehicle Graphics,3350,Cold Call,Rep A - Aisha,No
+SO-00776,2026-01-03,C0196,Horizon Academy (sample),Education,Abu Dhabi,Large-Format Graphics,6350,Repeat/Account,Rep D - Daniel,Yes
+SO-00777,2026-01-05,C0153,Marina Institute (sample),Education,Abu Dhabi,Exhibition Stands,99550,Repeat/Account,Rep C - Priya,Yes
+SO-00778,2026-01-05,C0084,Cedar Boutique (sample),Retail,Dubai,Exhibition Stands,123000,Repeat/Account,Rep D - Daniel,Yes
+SO-00779,2026-01-06,C0115,Dune Institute (sample),Education,Abu Dhabi,Large-Format Graphics,2900,Cold Call,Rep A - Aisha,No
+SO-00780,2026-01-06,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,4900,Repeat/Account,Rep B - Omar,Yes
+SO-00781,2026-01-07,C0142,Desert Rose Logistics (sample),Transportation,Abu Dhabi,3D Signs,37650,LinkedIn,Rep D - Daniel,No
+SO-00782,2026-01-08,C0286,Gulf School (sample),Education,Dubai,Wayfinding,51350,Repeat/Account,Rep C - Priya,Yes
+SO-00783,2026-01-08,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,14450,Repeat/Account,Rep B - Omar,Yes
+SO-00784,2026-01-08,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,3750,Referral,Rep B - Omar,Yes
+SO-00785,2026-01-09,C0178,Horizon Trading (sample),Retail,Dubai,Lightboxes,4750,Repeat/Account,Rep A - Aisha,Yes
+SO-00786,2026-01-09,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,11700,Repeat/Account,Rep B - Omar,Yes
+SO-00787,2026-01-09,C0069,Amber Mall (sample),Malls,Dubai,Exhibition Stands,208550,Website,Rep C - Priya,No
+SO-00788,2026-01-10,C0088,Nakheel View Stores (sample),Retail,Abu Dhabi,Large-Format Graphics,3100,Google Ads,Rep B - Omar,No
+SO-00789,2026-01-10,C0196,Horizon Academy (sample),Education,Abu Dhabi,Lightboxes,10950,Repeat/Account,Rep D - Daniel,Yes
+SO-00790,2026-01-10,C0268,Nakheel View Boutique (sample),Retail,Dubai,Lightboxes,11850,Cold Call,Rep E - Fatima,Yes
+SO-00791,2026-01-10,C0268,Nakheel View Boutique (sample),Retail,Dubai,Digital Signs,34000,Repeat/Account,Rep E - Fatima,Yes
+SO-00792,2026-01-10,C0268,Nakheel View Boutique (sample),Retail,Dubai,Lightboxes,7100,Cold Call,Rep E - Fatima,Yes
+SO-00793,2026-01-11,C0085,Desert Rose Shopping Centre (sample),Malls,Abu Dhabi,3D Signs,28950,Repeat/Account,Rep D - Daniel,Yes
+SO-00794,2026-01-12,C0071,Palm Suites (sample),Hospitality,Dubai,Digital Signs,50100,Cold Call,Rep A - Aisha,Yes
+SO-00795,2026-01-12,C0084,Cedar Boutique (sample),Retail,Dubai,Large-Format Graphics,2500,Repeat/Account,Rep D - Daniel,Yes
+SO-00796,2026-01-13,C0091,Marina Restaurant (sample),F&B,Sharjah,3D Signs,8250,Repeat/Account,Rep B - Omar,Yes
+SO-00797,2026-01-13,C0199,Cedar Logistics (sample),Transportation,Dubai,Wayfinding,18750,Repeat/Account,Rep C - Priya,Yes
+SO-00798,2026-01-13,C0093,Zenith Logistics (sample),Transportation,Sharjah,3D Signs,18650,Repeat/Account,Rep B - Omar,Yes
+SO-00799,2026-01-13,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Large-Format Graphics,6200,Repeat/Account,Rep D - Daniel,Yes
+SO-00800,2026-01-14,C0087,Majestic Hotel (sample),Hospitality,Dubai,Wayfinding,17600,Repeat/Account,Rep B - Omar,Yes
+SO-00801,2026-01-14,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,42200,Repeat/Account,Rep B - Omar,Yes
+SO-00802,2026-01-14,C0016,Coral Finance (sample),Banking,Abu Dhabi,3D Signs,31900,Repeat/Account,Rep D - Daniel,Yes
+SO-00803,2026-01-14,C0071,Palm Suites (sample),Hospitality,Dubai,Large-Format Graphics,8800,Repeat/Account,Rep A - Aisha,Yes
+SO-00804,2026-01-14,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Large-Format Graphics,5150,Repeat/Account,Rep D - Daniel,Yes
+SO-00805,2026-01-15,C0140,Coral Bakery (sample),F&B,Abu Dhabi,Exhibition Stands,61550,Repeat/Account,Rep B - Omar,Yes
+SO-00806,2026-01-15,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Exhibition Stands,84500,Repeat/Account,Rep D - Daniel,Yes
+SO-00807,2026-01-16,C0083,Sandstone Institute (sample),Education,Abu Dhabi,Vehicle Graphics,6300,Repeat/Account,Rep A - Aisha,Yes
+SO-00808,2026-01-16,C0221,Pearl Boutique (sample),Retail,Dubai,Lightboxes,5350,Repeat/Account,Rep A - Aisha,Yes
+SO-00809,2026-01-16,C0122,Amber Cafe (sample),F&B,Sharjah,Digital Signs,13400,Repeat/Account,Rep B - Omar,Yes
+SO-00810,2026-01-16,C0199,Cedar Logistics (sample),Transportation,Dubai,Large-Format Graphics,11300,Repeat/Account,Rep C - Priya,Yes
+SO-00811,2026-01-17,C0208,Skyline Shopping Centre (sample),Malls,Dubai,Vehicle Graphics,5600,Repeat/Account,Rep B - Omar,Yes
+SO-00812,2026-01-17,C0258,Gulf Shopping Centre (sample),Malls,Dubai,Lightboxes,5900,LinkedIn,Rep D - Daniel,Yes
+SO-00813,2026-01-17,C0268,Nakheel View Boutique (sample),Retail,Dubai,Large-Format Graphics,8800,Cold Call,Rep E - Fatima,Yes
+SO-00814,2026-01-17,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,22550,Repeat/Account,Rep B - Omar,Yes
+SO-00815,2026-01-18,C0109,Bluewave Finance (sample),Banking,Dubai,Lightboxes,12200,Repeat/Account,Rep A - Aisha,Yes
+SO-00816,2026-01-20,C0268,Nakheel View Boutique (sample),Retail,Dubai,Vehicle Graphics,1500,Cold Call,Rep E - Fatima,Yes
+SO-00817,2026-01-20,C0117,Emerald Finance (sample),Banking,Dubai,Digital Signs,68600,Cold Call,Rep E - Fatima,Yes
+SO-00818,2026-01-20,C0122,Amber Cafe (sample),F&B,Sharjah,Digital Signs,44050,Repeat/Account,Rep B - Omar,Yes
+SO-00819,2026-01-21,C0254,Crescent Cafe (sample),F&B,Dubai,3D Signs,9400,Repeat/Account,Rep D - Daniel,Yes
+SO-00820,2026-01-21,C0150,Saffron Boutique (sample),Retail,Dubai,Large-Format Graphics,5400,Repeat/Account,Rep B - Omar,Yes
+SO-00821,2026-01-24,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,26250,Repeat/Account,Rep B - Omar,Yes
+SO-00822,2026-01-24,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,3D Signs,10450,Repeat/Account,Rep D - Daniel,Yes
+SO-00823,2026-01-25,C0237,Saffron Academy (sample),Education,Abu Dhabi,3D Signs,20500,Website,Rep C - Priya,Yes
+SO-00824,2026-01-26,C0078,Majestic Clinic (sample),Healthcare,Dubai,Large-Format Graphics,17200,Repeat/Account,Rep E - Fatima,Yes
+SO-00825,2026-01-26,C0092,Desert Rose Medical Centre (sample),Healthcare,Sharjah,Lightboxes,14050,Website,Rep D - Daniel,No
+SO-00826,2026-01-27,C0016,Coral Finance (sample),Banking,Abu Dhabi,3D Signs,45550,Website,Rep D - Daniel,Yes
+SO-00827,2026-01-27,C0134,Saffron Bakery (sample),F&B,Dubai,3D Signs,11000,Repeat/Account,Rep D - Daniel,Yes
+SO-00828,2026-01-27,C0123,Saffron Trading (sample),Retail,Abu Dhabi,Wayfinding,11500,Repeat/Account,Rep D - Daniel,Yes
+SO-00829,2026-01-27,C0186,Emerald Academy (sample),Education,Abu Dhabi,3D Signs,46200,Cold Call,Rep E - Fatima,No
+SO-00830,2026-01-28,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,5200,Repeat/Account,Rep B - Omar,Yes
+SO-00831,2026-01-28,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Large-Format Graphics,5350,Google Ads,Rep D - Daniel,Yes
+SO-00832,2026-01-28,C0016,Coral Finance (sample),Banking,Abu Dhabi,Large-Format Graphics,4050,Repeat/Account,Rep D - Daniel,Yes
+SO-00833,2026-01-28,C0268,Nakheel View Boutique (sample),Retail,Dubai,Lightboxes,3150,Repeat/Account,Rep E - Fatima,Yes
+SO-00834,2026-01-29,C0084,Cedar Boutique (sample),Retail,Dubai,Lightboxes,3350,Repeat/Account,Rep D - Daniel,Yes
+SO-00835,2026-01-30,C0268,Nakheel View Boutique (sample),Retail,Dubai,Lightboxes,6250,Repeat/Account,Rep E - Fatima,Yes
+SO-00836,2026-01-30,C0058,Marina Transport (sample),Transportation,Sharjah,Wayfinding,44600,Repeat/Account,Rep C - Priya,Yes
+SO-00837,2026-01-31,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,3100,Referral,Rep B - Omar,Yes
+SO-00838,2026-01-31,C0195,Skyline Consultancy (sample),Offices,Dubai,Large-Format Graphics,4300,Repeat/Account,Rep B - Omar,Yes
+SO-00839,2026-02-01,C0178,Horizon Trading (sample),Retail,Dubai,Digital Signs,55200,LinkedIn,Rep A - Aisha,Yes
+SO-00840,2026-02-01,C0298,Bluewave Consultancy (sample),Offices,Dubai,Wayfinding,9350,Repeat/Account,Rep A - Aisha,Yes
+SO-00841,2026-02-01,C0220,Skyline Bakery (sample),F&B,Dubai,3D Signs,30550,Referral,Rep D - Daniel,No
+SO-00842,2026-02-02,C0002,Emerald Suites (sample),Hospitality,Abu Dhabi,Wayfinding,7450,Repeat/Account,Rep A - Aisha,Yes
+SO-00843,2026-02-02,C0117,Emerald Finance (sample),Banking,Dubai,Vehicle Graphics,9500,Cold Call,Rep E - Fatima,Yes
+SO-00844,2026-02-02,C0320,Desert Rose Cafe (sample),F&B,Dubai,Lightboxes,10700,Referral,Rep C - Priya,No
+SO-00845,2026-02-02,C0041,Oasis Mall (sample),Malls,Abu Dhabi,Lightboxes,12900,Referral,Rep A - Aisha,No
+SO-00846,2026-02-03,C0122,Amber Cafe (sample),F&B,Sharjah,3D Signs,17700,Repeat/Account,Rep B - Omar,Yes
+SO-00847,2026-02-04,C0268,Nakheel View Boutique (sample),Retail,Dubai,Lightboxes,10050,Repeat/Account,Rep E - Fatima,Yes
+SO-00848,2026-02-05,C0199,Cedar Logistics (sample),Transportation,Dubai,Lightboxes,11000,Repeat/Account,Rep C - Priya,Yes
+SO-00849,2026-02-05,C0307,Coral Academy (sample),Education,Dubai,3D Signs,11200,LinkedIn,Rep B - Omar,No
+SO-00850,2026-02-06,C0109,Bluewave Finance (sample),Banking,Dubai,Lightboxes,10550,Repeat/Account,Rep A - Aisha,Yes
+SO-00851,2026-02-07,C0002,Emerald Suites (sample),Hospitality,Abu Dhabi,Large-Format Graphics,7700,Referral,Rep A - Aisha,Yes
+SO-00852,2026-02-07,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,13400,Repeat/Account,Rep B - Omar,Yes
+SO-00853,2026-02-07,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,22550,Repeat/Account,Rep B - Omar,Yes
+SO-00854,2026-02-07,C0241,Coral Shopping Centre (sample),Malls,Sharjah,Lightboxes,59950,Website,Rep E - Fatima,Yes
+SO-00855,2026-02-08,C0242,Al Noor Resorts (sample),Hospitality,Abu Dhabi,Lightboxes,12800,LinkedIn,Rep A - Aisha,No
+SO-00856,2026-02-09,C0089,Silverline Holdings (sample),Offices,Dubai,Lightboxes,7900,Referral,Rep B - Omar,No
+SO-00857,2026-02-09,C0025,Nakheel View Trading (sample),Retail,Dubai,3D Signs,12800,Repeat/Account,Rep D - Daniel,Yes
+SO-00858,2026-02-11,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,43200,Repeat/Account,Rep B - Omar,Yes
+SO-00859,2026-02-11,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,7100,Referral,Rep B - Omar,Yes
+SO-00860,2026-02-11,C0238,Zenith Stores (sample),Retail,Sharjah,Large-Format Graphics,2400,Referral,Rep B - Omar,Yes
+SO-00861,2026-02-12,C0071,Palm Suites (sample),Hospitality,Dubai,Exhibition Stands,76250,Cold Call,Rep A - Aisha,Yes
+SO-00862,2026-02-13,C0252,Oasis Hospital (sample),Healthcare,Dubai,Large-Format Graphics,10950,Cold Call,Rep A - Aisha,Yes
+SO-00863,2026-02-13,C0149,Zenith Shopping Centre (sample),Malls,Dubai,Lightboxes,15750,Repeat/Account,Rep D - Daniel,Yes
+SO-00864,2026-02-13,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,15150,Referral,Rep B - Omar,Yes
+SO-00865,2026-02-13,C0016,Coral Finance (sample),Banking,Abu Dhabi,Large-Format Graphics,9650,Website,Rep D - Daniel,Yes
+SO-00866,2026-02-14,C0189,Falcon Logistics (sample),Transportation,Dubai,Exhibition Stands,38300,Repeat/Account,Rep B - Omar,Yes
+SO-00867,2026-02-14,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Wayfinding,44900,Repeat/Account,Rep D - Daniel,Yes
+SO-00868,2026-02-14,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,24250,Referral,Rep B - Omar,Yes
+SO-00869,2026-02-15,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,21750,Repeat/Account,Rep B - Omar,Yes
+SO-00870,2026-02-16,C0199,Cedar Logistics (sample),Transportation,Dubai,Large-Format Graphics,12450,Repeat/Account,Rep C - Priya,Yes
+SO-00871,2026-02-16,C0305,Silverline Logistics (sample),Transportation,Dubai,3D Signs,11350,Repeat/Account,Rep C - Priya,Yes
+SO-00872,2026-02-16,C0084,Cedar Boutique (sample),Retail,Dubai,Large-Format Graphics,1850,Repeat/Account,Rep D - Daniel,Yes
+SO-00873,2026-02-17,C0084,Cedar Boutique (sample),Retail,Dubai,Exhibition Stands,37800,Repeat/Account,Rep D - Daniel,Yes
+SO-00874,2026-02-19,C0189,Falcon Logistics (sample),Transportation,Dubai,Exhibition Stands,15150,Referral,Rep B - Omar,Yes
+SO-00875,2026-02-20,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,5750,Repeat/Account,Rep B - Omar,Yes
+SO-00876,2026-02-21,C0175,Emerald Consultancy (sample),Offices,Dubai,3D Signs,22900,Repeat/Account,Rep A - Aisha,Yes
+SO-00877,2026-02-21,C0016,Coral Finance (sample),Banking,Abu Dhabi,Lightboxes,12550,Repeat/Account,Rep D - Daniel,Yes
+SO-00878,2026-02-22,C0252,Oasis Hospital (sample),Healthcare,Dubai,Large-Format Graphics,11000,Cold Call,Rep A - Aisha,Yes
+SO-00879,2026-02-22,C0045,Oasis Holdings (sample),Offices,Dubai,Wayfinding,18350,Cold Call,Rep C - Priya,No
+SO-00880,2026-02-22,C0241,Coral Shopping Centre (sample),Malls,Sharjah,Lightboxes,32650,Repeat/Account,Rep E - Fatima,Yes
+SO-00881,2026-02-23,C0016,Coral Finance (sample),Banking,Abu Dhabi,3D Signs,34800,Repeat/Account,Rep D - Daniel,Yes
+SO-00882,2026-02-23,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,2250,Repeat/Account,Rep B - Omar,Yes
+SO-00883,2026-02-23,C0016,Coral Finance (sample),Banking,Abu Dhabi,Lightboxes,11650,Website,Rep D - Daniel,Yes
+SO-00884,2026-02-24,C0179,Pearl Bakery (sample),F&B,Dubai,3D Signs,7550,Referral,Rep B - Omar,Yes
+SO-00885,2026-02-25,C0175,Emerald Consultancy (sample),Offices,Dubai,Lightboxes,12500,Repeat/Account,Rep A - Aisha,Yes
+SO-00886,2026-02-25,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Digital Signs,36900,Repeat/Account,Rep D - Daniel,Yes
+SO-00887,2026-02-25,C0254,Crescent Cafe (sample),F&B,Dubai,Large-Format Graphics,5350,Repeat/Account,Rep D - Daniel,Yes
+SO-00888,2026-02-26,C0143,Al Noor Trading (sample),Retail,Dubai,Large-Format Graphics,6550,Website,Rep C - Priya,Yes
+SO-00889,2026-02-26,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,15200,Repeat/Account,Rep B - Omar,Yes
+SO-00890,2026-02-26,C0145,Gulf Stores (sample),Retail,Dubai,Vehicle Graphics,3100,Repeat/Account,Rep A - Aisha,Yes
+SO-00891,2026-02-27,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,22600,Repeat/Account,Rep B - Omar,Yes
+SO-00892,2026-02-27,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,4450,Referral,Rep B - Omar,Yes
+SO-00893,2026-02-28,C0151,Coral Resorts (sample),Hospitality,Abu Dhabi,Lightboxes,14500,Repeat/Account,Rep B - Omar,Yes
+SO-00894,2026-02-28,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,5750,Repeat/Account,Rep B - Omar,Yes
+SO-00895,2026-03-01,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,17750,Repeat/Account,Rep B - Omar,Yes
+SO-00896,2026-03-02,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,9800,Referral,Rep B - Omar,Yes
+SO-00897,2026-03-02,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,44150,Referral,Rep B - Omar,Yes
+SO-00898,2026-03-02,C0084,Cedar Boutique (sample),Retail,Dubai,Lightboxes,4050,Repeat/Account,Rep D - Daniel,Yes
+SO-00899,2026-03-03,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,22750,Repeat/Account,Rep B - Omar,Yes
+SO-00900,2026-03-03,C0058,Marina Transport (sample),Transportation,Sharjah,Wayfinding,23100,Cold Call,Rep C - Priya,Yes
+SO-00901,2026-03-03,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,46000,Repeat/Account,Rep B - Omar,Yes
+SO-00902,2026-03-03,C0014,Majestic Restaurant (sample),F&B,Abu Dhabi,Exhibition Stands,13300,Exhibition,Rep C - Priya,No
+SO-00903,2026-03-04,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,47750,Referral,Rep B - Omar,Yes
+SO-00904,2026-03-05,C0170,Dune Trading (sample),Retail,Dubai,3D Signs,22500,Exhibition,Rep B - Omar,No
+SO-00905,2026-03-05,C0307,Coral Academy (sample),Education,Dubai,Wayfinding,26550,LinkedIn,Rep B - Omar,Yes
+SO-00906,2026-03-05,C0199,Cedar Logistics (sample),Transportation,Dubai,Lightboxes,7600,Repeat/Account,Rep C - Priya,Yes
+SO-00907,2026-03-06,C0093,Zenith Logistics (sample),Transportation,Sharjah,Large-Format Graphics,8900,Exhibition,Rep B - Omar,Yes
+SO-00908,2026-03-06,C0315,Skyline Stores (sample),Retail,Dubai,Lightboxes,3350,Repeat/Account,Rep B - Omar,Yes
+SO-00909,2026-03-07,C0072,Silverline Suites (sample),Hospitality,Sharjah,Lightboxes,18350,Repeat/Account,Rep E - Fatima,Yes
+SO-00910,2026-03-09,C0093,Zenith Logistics (sample),Transportation,Sharjah,3D Signs,18850,Exhibition,Rep B - Omar,Yes
+SO-00911,2026-03-09,C0038,Al Noor Bakery (sample),F&B,Dubai,Lightboxes,4100,Repeat/Account,Rep C - Priya,Yes
+SO-00912,2026-03-09,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,18050,Repeat/Account,Rep B - Omar,Yes
+SO-00913,2026-03-09,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,3200,Repeat/Account,Rep B - Omar,Yes
+SO-00914,2026-03-09,C0099,Silverline Cafe (sample),F&B,Sharjah,Large-Format Graphics,2500,Repeat/Account,Rep E - Fatima,Yes
+SO-00915,2026-03-10,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,41550,Repeat/Account,Rep B - Omar,Yes
+SO-00916,2026-03-10,C0164,Desert Rose Trading (sample),Retail,Sharjah,Exhibition Stands,27800,Google Ads,Rep B - Omar,No
+SO-00917,2026-03-12,C0177,Amber Institute (sample),Education,Dubai,Lightboxes,2500,Repeat/Account,Rep D - Daniel,Yes
+SO-00918,2026-03-12,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,7850,Repeat/Account,Rep B - Omar,Yes
+SO-00919,2026-03-12,C0084,Cedar Boutique (sample),Retail,Dubai,3D Signs,26500,Repeat/Account,Rep D - Daniel,Yes
+SO-00920,2026-03-12,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,49700,Repeat/Account,Rep B - Omar,Yes
+SO-00921,2026-03-12,C0191,Palm Hospital (sample),Healthcare,Abu Dhabi,Lightboxes,12500,Cold Call,Rep C - Priya,Yes
+SO-00922,2026-03-12,C0215,Marina Suites (sample),Hospitality,Dubai,Exhibition Stands,56250,Repeat/Account,Rep B - Omar,Yes
+SO-00923,2026-03-14,C0215,Marina Suites (sample),Hospitality,Dubai,Digital Signs,35600,LinkedIn,Rep B - Omar,Yes
+SO-00924,2026-03-15,C0220,Skyline Bakery (sample),F&B,Dubai,Wayfinding,20000,Repeat/Account,Rep D - Daniel,Yes
+SO-00925,2026-03-15,C0125,Majestic Stores (sample),Retail,Abu Dhabi,Large-Format Graphics,4350,LinkedIn,Rep A - Aisha,Yes
+SO-00926,2026-03-15,C0175,Emerald Consultancy (sample),Offices,Dubai,Large-Format Graphics,3200,Repeat/Account,Rep A - Aisha,Yes
+SO-00927,2026-03-15,C0122,Amber Cafe (sample),F&B,Sharjah,Wayfinding,11700,Referral,Rep B - Omar,Yes
+SO-00928,2026-03-15,C0109,Bluewave Finance (sample),Banking,Dubai,Vehicle Graphics,9100,Repeat/Account,Rep A - Aisha,Yes
+SO-00929,2026-03-17,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,3950,Repeat/Account,Rep B - Omar,Yes
+SO-00930,2026-03-17,C0023,Amber Shopping Centre (sample),Malls,Dubai,Lightboxes,38100,Repeat/Account,Rep D - Daniel,Yes
+SO-00931,2026-03-17,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,6700,Referral,Rep B - Omar,Yes
+SO-00932,2026-03-17,C0199,Cedar Logistics (sample),Transportation,Dubai,Vehicle Graphics,3150,Website,Rep C - Priya,Yes
+SO-00933,2026-03-18,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,56600,Repeat/Account,Rep B - Omar,Yes
+SO-00934,2026-03-18,C0199,Cedar Logistics (sample),Transportation,Dubai,Large-Format Graphics,5400,Repeat/Account,Rep C - Priya,Yes
+SO-00935,2026-03-18,C0148,Cedar Resorts (sample),Hospitality,Sharjah,Wayfinding,14600,Repeat/Account,Rep B - Omar,Yes
+SO-00936,2026-03-18,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,13150,Repeat/Account,Rep B - Omar,Yes
+SO-00937,2026-03-18,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,62150,Repeat/Account,Rep B - Omar,Yes
+SO-00938,2026-03-20,C0224,Emerald Trading (sample),Retail,Abu Dhabi,Lightboxes,16600,Referral,Rep E - Fatima,Yes
+SO-00939,2026-03-20,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,30250,Repeat/Account,Rep B - Omar,Yes
+SO-00940,2026-03-20,C0237,Saffron Academy (sample),Education,Abu Dhabi,Vehicle Graphics,2100,Website,Rep C - Priya,Yes
+SO-00941,2026-03-21,C0124,Azure Stores (sample),Retail,Sharjah,Vehicle Graphics,2500,Repeat/Account,Rep B - Omar,Yes
+SO-00942,2026-03-21,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,22150,Repeat/Account,Rep B - Omar,Yes
+SO-00943,2026-03-22,C0067,Azure Institute (sample),Education,Dubai,Lightboxes,5150,Cold Call,Rep B - Omar,No
+SO-00944,2026-03-22,C0246,Dune Suites (sample),Hospitality,Dubai,Exhibition Stands,139650,Repeat/Account,Rep B - Omar,Yes
+SO-00945,2026-03-22,C0268,Nakheel View Boutique (sample),Retail,Dubai,Vehicle Graphics,800,Cold Call,Rep E - Fatima,Yes
+SO-00946,2026-03-23,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,7400,Repeat/Account,Rep B - Omar,Yes
+SO-00947,2026-03-23,C0252,Oasis Hospital (sample),Healthcare,Dubai,3D Signs,18150,Repeat/Account,Rep A - Aisha,Yes
+SO-00948,2026-03-24,C0026,Azure Holdings (sample),Offices,Dubai,Wayfinding,21250,Referral,Rep B - Omar,Yes
+SO-00949,2026-03-25,C0109,Bluewave Finance (sample),Banking,Dubai,Wayfinding,33850,Repeat/Account,Rep A - Aisha,Yes
+SO-00950,2026-03-25,C0016,Coral Finance (sample),Banking,Abu Dhabi,Large-Format Graphics,1800,Website,Rep D - Daniel,Yes
+SO-00951,2026-03-26,C0142,Desert Rose Logistics (sample),Transportation,Abu Dhabi,Large-Format Graphics,18650,Repeat/Account,Rep D - Daniel,Yes
+SO-00952,2026-03-27,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,30200,Repeat/Account,Rep B - Omar,Yes
+SO-00953,2026-03-27,C0091,Marina Restaurant (sample),F&B,Sharjah,3D Signs,14050,Repeat/Account,Rep B - Omar,Yes
+SO-00954,2026-03-27,C0051,Marina Hotel (sample),Hospitality,Dubai,Vehicle Graphics,5400,Referral,Rep A - Aisha,Yes
+SO-00955,2026-03-28,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,23400,Referral,Rep B - Omar,Yes
+SO-00956,2026-03-29,C0291,Zenith Hospital (sample),Healthcare,Dubai,Lightboxes,17000,Cold Call,Rep E - Fatima,No
+SO-00957,2026-03-30,C0131,Al Noor Clinic (sample),Healthcare,Dubai,Wayfinding,37950,Repeat/Account,Rep A - Aisha,Yes
+SO-00958,2026-03-30,C0178,Horizon Trading (sample),Retail,Dubai,3D Signs,15400,LinkedIn,Rep A - Aisha,Yes
+SO-00959,2026-03-30,C0073,Dune Bakery (sample),F&B,Abu Dhabi,Large-Format Graphics,2700,Referral,Rep C - Priya,No
+SO-00960,2026-03-31,C0008,Cedar Shopping Centre (sample),Malls,Abu Dhabi,Lightboxes,8150,Website,Rep B - Omar,No
+SO-00961,2026-04-02,C0252,Oasis Hospital (sample),Healthcare,Dubai,Vehicle Graphics,3250,Repeat/Account,Rep A - Aisha,Yes
+SO-00962,2026-04-03,C0196,Horizon Academy (sample),Education,Abu Dhabi,Digital Signs,21050,Repeat/Account,Rep D - Daniel,Yes
+SO-00963,2026-04-04,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,2700,Repeat/Account,Rep B - Omar,Yes
+SO-00964,2026-04-04,C0312,Nakheel View Medical Centre (sample),Healthcare,Dubai,3D Signs,12050,Google Ads,Rep C - Priya,Yes
+SO-00965,2026-04-04,C0254,Crescent Cafe (sample),F&B,Dubai,Vehicle Graphics,1350,Repeat/Account,Rep D - Daniel,Yes
+SO-00966,2026-04-04,C0221,Pearl Boutique (sample),Retail,Dubai,Vehicle Graphics,4550,Repeat/Account,Rep A - Aisha,Yes
+SO-00967,2026-04-05,C0140,Coral Bakery (sample),F&B,Abu Dhabi,Large-Format Graphics,1350,Referral,Rep B - Omar,Yes
+SO-00968,2026-04-05,C0221,Pearl Boutique (sample),Retail,Dubai,Digital Signs,28000,Repeat/Account,Rep A - Aisha,Yes
+SO-00969,2026-04-05,C0140,Coral Bakery (sample),F&B,Abu Dhabi,Lightboxes,4850,Repeat/Account,Rep B - Omar,Yes
+SO-00970,2026-04-06,C0120,Gulf Hotel (sample),Hospitality,Sharjah,Large-Format Graphics,3400,Referral,Rep A - Aisha,No
+SO-00971,2026-04-06,C0016,Coral Finance (sample),Banking,Abu Dhabi,Digital Signs,27200,Repeat/Account,Rep D - Daniel,Yes
+SO-00972,2026-04-07,C0078,Majestic Clinic (sample),Healthcare,Dubai,Wayfinding,55250,Repeat/Account,Rep E - Fatima,Yes
+SO-00973,2026-04-07,C0189,Falcon Logistics (sample),Transportation,Dubai,Exhibition Stands,64750,Repeat/Account,Rep B - Omar,Yes
+SO-00974,2026-04-07,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,7950,Repeat/Account,Rep B - Omar,Yes
+SO-00975,2026-04-07,C0002,Emerald Suites (sample),Hospitality,Abu Dhabi,Wayfinding,95250,Repeat/Account,Rep A - Aisha,Yes
+SO-00976,2026-04-07,C0315,Skyline Stores (sample),Retail,Dubai,Lightboxes,18450,Referral,Rep B - Omar,Yes
+SO-00977,2026-04-08,C0134,Saffron Bakery (sample),F&B,Dubai,Large-Format Graphics,2950,Repeat/Account,Rep D - Daniel,Yes
+SO-00978,2026-04-08,C0176,Pearl Properties (sample),Offices,Sharjah,Lightboxes,5450,Repeat/Account,Rep A - Aisha,Yes
+SO-00979,2026-04-11,C0102,Creekside Bakery (sample),F&B,Abu Dhabi,Vehicle Graphics,2150,Website,Rep C - Priya,No
+SO-00980,2026-04-11,C0198,Crescent Hotel (sample),Hospitality,Abu Dhabi,Vehicle Graphics,11500,LinkedIn,Rep D - Daniel,No
+SO-00981,2026-04-11,C0199,Cedar Logistics (sample),Transportation,Dubai,Lightboxes,12100,Website,Rep C - Priya,Yes
+SO-00982,2026-04-12,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,14600,Referral,Rep B - Omar,Yes
+SO-00983,2026-04-12,C0189,Falcon Logistics (sample),Transportation,Dubai,Exhibition Stands,212650,Referral,Rep B - Omar,Yes
+SO-00984,2026-04-12,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,3D Signs,14100,Repeat/Account,Rep D - Daniel,Yes
+SO-00985,2026-04-13,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,3600,Referral,Rep B - Omar,Yes
+SO-00986,2026-04-13,C0175,Emerald Consultancy (sample),Offices,Dubai,Vehicle Graphics,2700,Repeat/Account,Rep A - Aisha,Yes
+SO-00987,2026-04-14,C0016,Coral Finance (sample),Banking,Abu Dhabi,Large-Format Graphics,11300,Website,Rep D - Daniel,Yes
+SO-00988,2026-04-14,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,11250,Repeat/Account,Rep B - Omar,Yes
+SO-00989,2026-04-14,C0301,Pearl Restaurant (sample),F&B,Dubai,Wayfinding,10100,Repeat/Account,Rep A - Aisha,Yes
+SO-00990,2026-04-15,C0178,Horizon Trading (sample),Retail,Dubai,Vehicle Graphics,1300,Repeat/Account,Rep A - Aisha,Yes
+SO-00991,2026-04-15,C0172,Skyline Mall (sample),Malls,Dubai,Lightboxes,6450,Repeat/Account,Rep B - Omar,Yes
+SO-00992,2026-04-15,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,7200,Repeat/Account,Rep B - Omar,Yes
+SO-00993,2026-04-16,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,3100,Repeat/Account,Rep B - Omar,Yes
+SO-00994,2026-04-16,C0273,Crescent Transport (sample),Transportation,Dubai,Vehicle Graphics,3450,Repeat/Account,Rep C - Priya,Yes
+SO-00995,2026-04-17,C0143,Al Noor Trading (sample),Retail,Dubai,3D Signs,32700,Repeat/Account,Rep C - Priya,Yes
+SO-00996,2026-04-17,C0172,Skyline Mall (sample),Malls,Dubai,Large-Format Graphics,11650,Repeat/Account,Rep B - Omar,Yes
+SO-00997,2026-04-18,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,5300,Repeat/Account,Rep B - Omar,Yes
+SO-00998,2026-04-19,C0189,Falcon Logistics (sample),Transportation,Dubai,Exhibition Stands,45850,Repeat/Account,Rep B - Omar,Yes
+SO-00999,2026-04-20,C0199,Cedar Logistics (sample),Transportation,Dubai,Lightboxes,20350,Repeat/Account,Rep C - Priya,Yes
+SO-01000,2026-04-21,C0084,Cedar Boutique (sample),Retail,Dubai,Large-Format Graphics,4750,Repeat/Account,Rep D - Daniel,Yes
+SO-01001,2026-04-21,C0052,Pearl Resorts (sample),Hospitality,Abu Dhabi,3D Signs,40500,Repeat/Account,Rep B - Omar,Yes
+SO-01002,2026-04-22,C0312,Nakheel View Medical Centre (sample),Healthcare,Dubai,Lightboxes,26500,Repeat/Account,Rep C - Priya,Yes
+SO-01003,2026-04-22,C0150,Saffron Boutique (sample),Retail,Dubai,Digital Signs,24500,Repeat/Account,Rep B - Omar,Yes
+SO-01004,2026-04-23,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,4500,Repeat/Account,Rep B - Omar,Yes
+SO-01005,2026-04-23,C0131,Al Noor Clinic (sample),Healthcare,Dubai,Vehicle Graphics,5100,Repeat/Account,Rep A - Aisha,Yes
+SO-01006,2026-04-26,C0311,Emerald Medical Centre (sample),Healthcare,Dubai,Wayfinding,31350,LinkedIn,Rep B - Omar,No
+SO-01007,2026-04-27,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,6800,Referral,Rep B - Omar,Yes
+SO-01008,2026-04-28,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,5500,Repeat/Account,Rep B - Omar,Yes
+SO-01009,2026-04-28,C0286,Gulf School (sample),Education,Dubai,Vehicle Graphics,5650,LinkedIn,Rep C - Priya,Yes
+SO-01010,2026-04-28,C0254,Crescent Cafe (sample),F&B,Dubai,Large-Format Graphics,3150,Repeat/Account,Rep D - Daniel,Yes
+SO-01011,2026-04-28,C0016,Coral Finance (sample),Banking,Abu Dhabi,Lightboxes,12300,Website,Rep D - Daniel,Yes
+SO-01012,2026-04-28,C0145,Gulf Stores (sample),Retail,Dubai,Exhibition Stands,35550,Repeat/Account,Rep A - Aisha,Yes
+SO-01013,2026-04-29,C0108,Horizon Mall (sample),Malls,Dubai,Vehicle Graphics,6250,Repeat/Account,Rep E - Fatima,Yes
+SO-01014,2026-04-30,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,24250,Referral,Rep B - Omar,Yes
+SO-01015,2026-04-30,C0038,Al Noor Bakery (sample),F&B,Dubai,3D Signs,10000,Website,Rep C - Priya,Yes
+SO-01016,2026-05-01,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Vehicle Graphics,5450,Repeat/Account,Rep D - Daniel,Yes
+SO-01017,2026-05-01,C0084,Cedar Boutique (sample),Retail,Dubai,Lightboxes,8000,Website,Rep D - Daniel,Yes
+SO-01018,2026-05-01,C0078,Majestic Clinic (sample),Healthcare,Dubai,Digital Signs,22400,Repeat/Account,Rep E - Fatima,Yes
+SO-01019,2026-05-01,C0034,Pearl School (sample),Education,Sharjah,Wayfinding,21900,Website,Rep D - Daniel,No
+SO-01020,2026-05-02,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,39850,Repeat/Account,Rep B - Omar,Yes
+SO-01021,2026-05-02,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,16050,Repeat/Account,Rep B - Omar,Yes
+SO-01022,2026-05-03,C0157,Horizon Properties (sample),Offices,Dubai,Lightboxes,6400,Repeat/Account,Rep C - Priya,Yes
+SO-01023,2026-05-03,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,7950,Referral,Rep B - Omar,Yes
+SO-01024,2026-05-03,C0299,Majestic Trading (sample),Retail,Dubai,Large-Format Graphics,7000,Referral,Rep E - Fatima,No
+SO-01025,2026-05-04,C0016,Coral Finance (sample),Banking,Abu Dhabi,Lightboxes,9900,Website,Rep D - Daniel,Yes
+SO-01026,2026-05-04,C0143,Al Noor Trading (sample),Retail,Dubai,Wayfinding,25400,Repeat/Account,Rep C - Priya,Yes
+SO-01027,2026-05-05,C0177,Amber Institute (sample),Education,Dubai,3D Signs,15500,Repeat/Account,Rep D - Daniel,Yes
+SO-01028,2026-05-05,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,12400,Repeat/Account,Rep B - Omar,Yes
+SO-01029,2026-05-06,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,24400,Repeat/Account,Rep B - Omar,Yes
+SO-01030,2026-05-06,C0130,Marina Mall (sample),Malls,Dubai,Wayfinding,61200,Repeat/Account,Rep A - Aisha,Yes
+SO-01031,2026-05-07,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,28900,Repeat/Account,Rep B - Omar,Yes
+SO-01032,2026-05-07,C0070,Pearl Trading (sample),Retail,Dubai,3D Signs,11000,Exhibition,Rep E - Fatima,Yes
+SO-01033,2026-05-08,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,6200,Referral,Rep B - Omar,Yes
+SO-01034,2026-05-08,C0073,Dune Bakery (sample),F&B,Abu Dhabi,Lightboxes,6500,Repeat/Account,Rep C - Priya,Yes
+SO-01035,2026-05-08,C0221,Pearl Boutique (sample),Retail,Dubai,Wayfinding,27850,Repeat/Account,Rep A - Aisha,Yes
+SO-01036,2026-05-09,C0039,Coral Suites (sample),Hospitality,Dubai,3D Signs,17100,Google Ads,Rep C - Priya,No
+SO-01037,2026-05-09,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Lightboxes,5300,Repeat/Account,Rep D - Daniel,Yes
+SO-01038,2026-05-10,C0254,Crescent Cafe (sample),F&B,Dubai,Large-Format Graphics,3000,Repeat/Account,Rep D - Daniel,Yes
+SO-01039,2026-05-10,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Large-Format Graphics,8250,Repeat/Account,Rep D - Daniel,Yes
+SO-01040,2026-05-10,C0153,Marina Institute (sample),Education,Abu Dhabi,Wayfinding,12800,Repeat/Account,Rep C - Priya,Yes
+SO-01041,2026-05-10,C0240,Skyline Medical Centre (sample),Healthcare,Dubai,Large-Format Graphics,5600,Referral,Rep A - Aisha,No
+SO-01042,2026-05-10,C0097,Al Noor Transport (sample),Transportation,Abu Dhabi,Lightboxes,8600,Referral,Rep C - Priya,No
+SO-01043,2026-05-12,C0208,Skyline Shopping Centre (sample),Malls,Dubai,Exhibition Stands,78250,Repeat/Account,Rep B - Omar,Yes
+SO-01044,2026-05-12,C0140,Coral Bakery (sample),F&B,Abu Dhabi,Wayfinding,16050,Repeat/Account,Rep B - Omar,Yes
+SO-01045,2026-05-12,C0118,Desert Rose Holdings (sample),Offices,Dubai,Lightboxes,7300,Repeat/Account,Rep A - Aisha,Yes
+SO-01046,2026-05-13,C0009,Amber Boutique (sample),Retail,Dubai,Wayfinding,26900,Cold Call,Rep B - Omar,No
+SO-01047,2026-05-13,C0093,Zenith Logistics (sample),Transportation,Sharjah,Vehicle Graphics,8600,Repeat/Account,Rep B - Omar,Yes
+SO-01048,2026-05-13,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,95950,Repeat/Account,Rep B - Omar,Yes
+SO-01049,2026-05-16,C0268,Nakheel View Boutique (sample),Retail,Dubai,Large-Format Graphics,3750,Repeat/Account,Rep E - Fatima,Yes
+SO-01050,2026-05-17,C0084,Cedar Boutique (sample),Retail,Dubai,Lightboxes,2000,Website,Rep D - Daniel,Yes
+SO-01051,2026-05-17,C0084,Cedar Boutique (sample),Retail,Dubai,Wayfinding,25300,Repeat/Account,Rep D - Daniel,Yes
+SO-01052,2026-05-18,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Exhibition Stands,46250,Google Ads,Rep D - Daniel,Yes
+SO-01053,2026-05-18,C0071,Palm Suites (sample),Hospitality,Dubai,3D Signs,19800,Repeat/Account,Rep A - Aisha,Yes
+SO-01054,2026-05-19,C0145,Gulf Stores (sample),Retail,Dubai,Lightboxes,4050,Cold Call,Rep A - Aisha,Yes
+SO-01055,2026-05-20,C0254,Crescent Cafe (sample),F&B,Dubai,Vehicle Graphics,1900,Repeat/Account,Rep D - Daniel,Yes
+SO-01056,2026-05-20,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,70700,Repeat/Account,Rep B - Omar,Yes
+SO-01057,2026-05-20,C0140,Coral Bakery (sample),F&B,Abu Dhabi,Large-Format Graphics,4800,Referral,Rep B - Omar,Yes
+SO-01058,2026-05-20,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,3450,Repeat/Account,Rep B - Omar,Yes
+SO-01059,2026-05-20,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,12450,Repeat/Account,Rep B - Omar,Yes
+SO-01060,2026-05-21,C0286,Gulf School (sample),Education,Dubai,Wayfinding,20500,Repeat/Account,Rep C - Priya,Yes
+SO-01061,2026-05-21,C0084,Cedar Boutique (sample),Retail,Dubai,Vehicle Graphics,7450,Repeat/Account,Rep D - Daniel,Yes
+SO-01062,2026-05-21,C0253,Bluewave Stores (sample),Retail,Dubai,Lightboxes,4500,Website,Rep A - Aisha,No
+SO-01063,2026-05-22,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,7650,Repeat/Account,Rep B - Omar,Yes
+SO-01064,2026-05-22,C0286,Gulf School (sample),Education,Dubai,Large-Format Graphics,4600,LinkedIn,Rep C - Priya,Yes
+SO-01065,2026-05-23,C0131,Al Noor Clinic (sample),Healthcare,Dubai,Vehicle Graphics,3750,Repeat/Account,Rep A - Aisha,Yes
+SO-01066,2026-05-24,C0084,Cedar Boutique (sample),Retail,Dubai,3D Signs,5300,Website,Rep D - Daniel,Yes
+SO-01067,2026-05-24,C0221,Pearl Boutique (sample),Retail,Dubai,3D Signs,12350,LinkedIn,Rep A - Aisha,Yes
+SO-01068,2026-05-25,C0140,Coral Bakery (sample),F&B,Abu Dhabi,Large-Format Graphics,3650,Repeat/Account,Rep B - Omar,Yes
+SO-01069,2026-05-25,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,4350,Repeat/Account,Rep B - Omar,Yes
+SO-01070,2026-05-26,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,2600,Referral,Rep B - Omar,Yes
+SO-01071,2026-05-27,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,14150,Repeat/Account,Rep B - Omar,Yes
+SO-01072,2026-05-27,C0016,Coral Finance (sample),Banking,Abu Dhabi,Vehicle Graphics,10500,Repeat/Account,Rep D - Daniel,Yes
+SO-01073,2026-05-28,C0268,Nakheel View Boutique (sample),Retail,Dubai,Digital Signs,99450,Repeat/Account,Rep E - Fatima,Yes
+SO-01074,2026-05-29,C0016,Coral Finance (sample),Banking,Abu Dhabi,Lightboxes,7200,Repeat/Account,Rep D - Daniel,Yes
+SO-01075,2026-05-29,C0084,Cedar Boutique (sample),Retail,Dubai,Lightboxes,10400,Website,Rep D - Daniel,Yes
+SO-01076,2026-05-29,C0153,Marina Institute (sample),Education,Abu Dhabi,3D Signs,5200,Repeat/Account,Rep C - Priya,Yes
+SO-01077,2026-05-29,C0157,Horizon Properties (sample),Offices,Dubai,3D Signs,22800,Cold Call,Rep C - Priya,Yes
+SO-01078,2026-05-30,C0189,Falcon Logistics (sample),Transportation,Dubai,Exhibition Stands,74300,Repeat/Account,Rep B - Omar,Yes
+SO-01079,2026-05-30,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Lightboxes,7400,Google Ads,Rep D - Daniel,Yes
+SO-01080,2026-05-31,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,8650,Repeat/Account,Rep B - Omar,Yes
+SO-01081,2026-06-01,C0053,Bluewave Shopping Centre (sample),Malls,Abu Dhabi,3D Signs,30100,Repeat/Account,Rep A - Aisha,Yes
+SO-01082,2026-06-01,C0134,Saffron Bakery (sample),F&B,Dubai,Lightboxes,7700,LinkedIn,Rep D - Daniel,Yes
+SO-01083,2026-06-01,C0134,Saffron Bakery (sample),F&B,Dubai,Lightboxes,3350,LinkedIn,Rep D - Daniel,Yes
+SO-01084,2026-06-01,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Lightboxes,3200,Repeat/Account,Rep D - Daniel,Yes
+SO-01085,2026-06-02,C0133,Amber Academy (sample),Education,Sharjah,Wayfinding,12950,Repeat/Account,Rep D - Daniel,Yes
+SO-01086,2026-06-02,C0286,Gulf School (sample),Education,Dubai,Wayfinding,18300,LinkedIn,Rep C - Priya,Yes
+SO-01087,2026-06-02,C0029,Silverline Boutique (sample),Retail,Dubai,Lightboxes,6850,Referral,Rep C - Priya,Yes
+SO-01088,2026-06-04,C0286,Gulf School (sample),Education,Dubai,3D Signs,17750,Repeat/Account,Rep C - Priya,Yes
+SO-01089,2026-06-04,C0122,Amber Cafe (sample),F&B,Sharjah,Exhibition Stands,49300,Referral,Rep B - Omar,Yes
+SO-01090,2026-06-04,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,11950,Referral,Rep B - Omar,Yes
+SO-01091,2026-06-04,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,30850,Referral,Rep B - Omar,Yes
+SO-01092,2026-06-06,C0254,Crescent Cafe (sample),F&B,Dubai,Exhibition Stands,7850,Exhibition,Rep D - Daniel,Yes
+SO-01093,2026-06-06,C0134,Saffron Bakery (sample),F&B,Dubai,Vehicle Graphics,1850,Repeat/Account,Rep D - Daniel,Yes
+SO-01094,2026-06-06,C0317,Oasis Bakery (sample),F&B,Dubai,Wayfinding,13250,Repeat/Account,Rep D - Daniel,Yes
+SO-01095,2026-06-07,C0286,Gulf School (sample),Education,Dubai,Wayfinding,22500,Repeat/Account,Rep C - Priya,Yes
+SO-01096,2026-06-07,C0140,Coral Bakery (sample),F&B,Abu Dhabi,Wayfinding,16800,Referral,Rep B - Omar,Yes
+SO-01097,2026-06-08,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,6000,Referral,Rep B - Omar,Yes
+SO-01098,2026-06-08,C0131,Al Noor Clinic (sample),Healthcare,Dubai,Vehicle Graphics,8850,Referral,Rep A - Aisha,Yes
+SO-01099,2026-06-08,C0140,Coral Bakery (sample),F&B,Abu Dhabi,Vehicle Graphics,4350,Repeat/Account,Rep B - Omar,Yes
+SO-01100,2026-06-09,C0175,Emerald Consultancy (sample),Offices,Dubai,3D Signs,10100,Referral,Rep A - Aisha,Yes
+SO-01101,2026-06-10,C0016,Coral Finance (sample),Banking,Abu Dhabi,Exhibition Stands,79100,Website,Rep D - Daniel,Yes
+SO-01102,2026-06-10,C0277,Falcon Boutique (sample),Retail,Abu Dhabi,Large-Format Graphics,8200,Repeat/Account,Rep B - Omar,Yes
+SO-01103,2026-06-11,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,45650,Repeat/Account,Rep B - Omar,Yes
+SO-01104,2026-06-11,C0016,Coral Finance (sample),Banking,Abu Dhabi,Wayfinding,78550,Website,Rep D - Daniel,Yes
+SO-01105,2026-06-11,C0190,Falcon Properties (sample),Offices,Dubai,Lightboxes,9800,Repeat/Account,Rep E - Fatima,Yes
+SO-01106,2026-06-11,C0140,Coral Bakery (sample),F&B,Abu Dhabi,Vehicle Graphics,2550,Repeat/Account,Rep B - Omar,Yes
+SO-01107,2026-06-12,C0016,Coral Finance (sample),Banking,Abu Dhabi,3D Signs,27350,Website,Rep D - Daniel,Yes
+SO-01108,2026-06-12,C0226,Saffron Transport (sample),Transportation,Abu Dhabi,3D Signs,15250,Repeat/Account,Rep A - Aisha,Yes
+SO-01109,2026-06-12,C0312,Nakheel View Medical Centre (sample),Healthcare,Dubai,Digital Signs,23950,Repeat/Account,Rep C - Priya,Yes
+SO-01110,2026-06-12,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,8150,Repeat/Account,Rep B - Omar,Yes
+SO-01111,2026-06-13,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,24200,Referral,Rep B - Omar,Yes
+SO-01112,2026-06-13,C0172,Skyline Mall (sample),Malls,Dubai,Large-Format Graphics,7850,Repeat/Account,Rep B - Omar,Yes
+SO-01113,2026-06-13,C0293,Nakheel View Clinic (sample),Healthcare,Dubai,Wayfinding,12500,LinkedIn,Rep E - Fatima,Yes
+SO-01114,2026-06-13,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,5700,Repeat/Account,Rep B - Omar,Yes
+SO-01115,2026-06-13,C0254,Crescent Cafe (sample),F&B,Dubai,Large-Format Graphics,5500,Repeat/Account,Rep D - Daniel,Yes
+SO-01116,2026-06-14,C0149,Zenith Shopping Centre (sample),Malls,Dubai,3D Signs,20600,Repeat/Account,Rep D - Daniel,Yes
+SO-01117,2026-06-14,C0098,Bluewave Properties (sample),Offices,Dubai,Lightboxes,5200,Website,Rep B - Omar,No
+SO-01118,2026-06-14,C0254,Crescent Cafe (sample),F&B,Dubai,3D Signs,5550,Repeat/Account,Rep D - Daniel,Yes
+SO-01119,2026-06-15,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,6150,Repeat/Account,Rep B - Omar,Yes
+SO-01120,2026-06-15,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,9450,Repeat/Account,Rep B - Omar,Yes
+SO-01121,2026-06-15,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,8550,Repeat/Account,Rep B - Omar,Yes
+SO-01122,2026-06-16,C0105,Silverline Shopping Centre (sample),Malls,Dubai,Lightboxes,18150,Repeat/Account,Rep D - Daniel,Yes
+SO-01123,2026-06-16,C0254,Crescent Cafe (sample),F&B,Dubai,Vehicle Graphics,1700,Repeat/Account,Rep D - Daniel,Yes
+SO-01124,2026-06-16,C0268,Nakheel View Boutique (sample),Retail,Dubai,3D Signs,18450,Cold Call,Rep E - Fatima,Yes
+SO-01125,2026-06-16,C0157,Horizon Properties (sample),Offices,Dubai,3D Signs,14550,Repeat/Account,Rep C - Priya,Yes
+SO-01126,2026-06-17,C0083,Sandstone Institute (sample),Education,Abu Dhabi,Digital Signs,24350,Repeat/Account,Rep A - Aisha,Yes
+SO-01127,2026-06-17,C0109,Bluewave Finance (sample),Banking,Dubai,Exhibition Stands,74200,Referral,Rep A - Aisha,Yes
+SO-01128,2026-06-18,C0179,Pearl Bakery (sample),F&B,Dubai,3D Signs,15750,Repeat/Account,Rep B - Omar,Yes
+SO-01129,2026-06-18,C0189,Falcon Logistics (sample),Transportation,Dubai,Exhibition Stands,78750,Referral,Rep B - Omar,Yes
+SO-01130,2026-06-18,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,8200,Repeat/Account,Rep B - Omar,Yes
+SO-01131,2026-06-18,C0252,Oasis Hospital (sample),Healthcare,Dubai,Exhibition Stands,49400,Cold Call,Rep A - Aisha,Yes
+SO-01132,2026-06-18,C0254,Crescent Cafe (sample),F&B,Dubai,Large-Format Graphics,3800,Repeat/Account,Rep D - Daniel,Yes
+SO-01133,2026-06-18,C0016,Coral Finance (sample),Banking,Abu Dhabi,Lightboxes,17950,Repeat/Account,Rep D - Daniel,Yes
+SO-01134,2026-06-19,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Lightboxes,8100,Repeat/Account,Rep D - Daniel,Yes
+SO-01135,2026-06-20,C0002,Emerald Suites (sample),Hospitality,Abu Dhabi,Vehicle Graphics,5150,Referral,Rep A - Aisha,Yes
+SO-01136,2026-06-20,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,8100,Repeat/Account,Rep B - Omar,Yes
+SO-01137,2026-06-20,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Vehicle Graphics,2350,Repeat/Account,Rep D - Daniel,Yes
+SO-01138,2026-06-20,C0268,Nakheel View Boutique (sample),Retail,Dubai,3D Signs,27050,Cold Call,Rep E - Fatima,Yes
+SO-01139,2026-06-20,C0131,Al Noor Clinic (sample),Healthcare,Dubai,Large-Format Graphics,2700,Repeat/Account,Rep A - Aisha,Yes
+SO-01140,2026-06-21,C0294,Dune Resorts (sample),Hospitality,Sharjah,Vehicle Graphics,8650,Repeat/Account,Rep A - Aisha,Yes
+SO-01141,2026-06-21,C0108,Horizon Mall (sample),Malls,Dubai,Vehicle Graphics,6400,Repeat/Account,Rep E - Fatima,Yes
+SO-01142,2026-06-22,C0175,Emerald Consultancy (sample),Offices,Dubai,Digital Signs,19900,Repeat/Account,Rep A - Aisha,Yes
+SO-01143,2026-06-22,C0268,Nakheel View Boutique (sample),Retail,Dubai,Lightboxes,5750,Repeat/Account,Rep E - Fatima,Yes
+SO-01144,2026-06-22,C0249,Crescent Logistics (sample),Transportation,Dubai,Lightboxes,7450,Repeat/Account,Rep A - Aisha,Yes
+SO-01145,2026-06-22,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,10200,Referral,Rep B - Omar,Yes
+SO-01146,2026-06-23,C0016,Coral Finance (sample),Banking,Abu Dhabi,3D Signs,30200,Website,Rep D - Daniel,Yes
+SO-01147,2026-06-23,C0117,Emerald Finance (sample),Banking,Dubai,Large-Format Graphics,3050,Repeat/Account,Rep E - Fatima,Yes
+SO-01148,2026-06-23,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,10900,Repeat/Account,Rep B - Omar,Yes
+SO-01149,2026-06-23,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,10550,Referral,Rep B - Omar,Yes
+SO-01150,2026-06-23,C0090,Palm Shopping Centre (sample),Malls,Dubai,Vehicle Graphics,7300,LinkedIn,Rep A - Aisha,No
+SO-01151,2026-06-24,C0084,Cedar Boutique (sample),Retail,Dubai,Wayfinding,12700,Repeat/Account,Rep D - Daniel,Yes
+SO-01152,2026-06-25,C0190,Falcon Properties (sample),Offices,Dubai,Digital Signs,80500,Repeat/Account,Rep E - Fatima,Yes
+SO-01153,2026-06-25,C0199,Cedar Logistics (sample),Transportation,Dubai,Vehicle Graphics,2050,Website,Rep C - Priya,Yes
+SO-01154,2026-06-26,C0122,Amber Cafe (sample),F&B,Sharjah,3D Signs,8000,Repeat/Account,Rep B - Omar,Yes
+SO-01155,2026-06-26,C0124,Azure Stores (sample),Retail,Sharjah,Large-Format Graphics,5000,Repeat/Account,Rep B - Omar,Yes
+SO-01156,2026-06-26,C0196,Horizon Academy (sample),Education,Abu Dhabi,Large-Format Graphics,2750,Repeat/Account,Rep D - Daniel,Yes
+SO-01157,2026-06-26,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,7350,Repeat/Account,Rep B - Omar,Yes
+SO-01158,2026-06-26,C0109,Bluewave Finance (sample),Banking,Dubai,Exhibition Stands,165600,Repeat/Account,Rep A - Aisha,Yes
+SO-01159,2026-06-27,C0016,Coral Finance (sample),Banking,Abu Dhabi,3D Signs,12450,Repeat/Account,Rep D - Daniel,Yes
+SO-01160,2026-06-27,C0084,Cedar Boutique (sample),Retail,Dubai,Large-Format Graphics,2900,Repeat/Account,Rep D - Daniel,Yes
+SO-01161,2026-06-28,C0016,Coral Finance (sample),Banking,Abu Dhabi,Lightboxes,4500,Repeat/Account,Rep D - Daniel,Yes
+SO-01162,2026-06-28,C0058,Marina Transport (sample),Transportation,Sharjah,Digital Signs,66450,Cold Call,Rep C - Priya,Yes
+SO-01163,2026-06-28,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Lightboxes,6950,Repeat/Account,Rep D - Daniel,Yes
+SO-01164,2026-06-29,C0196,Horizon Academy (sample),Education,Abu Dhabi,3D Signs,24250,Repeat/Account,Rep D - Daniel,Yes
+SO-01165,2026-06-29,C0093,Zenith Logistics (sample),Transportation,Sharjah,Vehicle Graphics,6900,Repeat/Account,Rep B - Omar,Yes
+SO-01166,2026-06-30,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,3D Signs,15250,Repeat/Account,Rep D - Daniel,Yes
+SO-01167,2026-06-30,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,3500,Referral,Rep B - Omar,Yes
+SO-01168,2026-06-30,C0134,Saffron Bakery (sample),F&B,Dubai,Lightboxes,9500,LinkedIn,Rep D - Daniel,Yes
+SO-01169,2026-07-02,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,15900,Repeat/Account,Rep B - Omar,Yes
+SO-01170,2026-07-03,C0254,Crescent Cafe (sample),F&B,Dubai,Large-Format Graphics,1550,Exhibition,Rep D - Daniel,Yes
+SO-01171,2026-07-04,C0073,Dune Bakery (sample),F&B,Abu Dhabi,Large-Format Graphics,1050,Referral,Rep C - Priya,Yes
+SO-01172,2026-07-05,C0305,Silverline Logistics (sample),Transportation,Dubai,Wayfinding,68050,Website,Rep C - Priya,Yes
+SO-01173,2026-07-05,C0178,Horizon Trading (sample),Retail,Dubai,Digital Signs,31300,LinkedIn,Rep A - Aisha,Yes
+SO-01174,2026-07-05,C0189,Falcon Logistics (sample),Transportation,Dubai,Exhibition Stands,42050,Repeat/Account,Rep B - Omar,Yes
+SO-01175,2026-07-07,C0179,Pearl Bakery (sample),F&B,Dubai,3D Signs,14700,Repeat/Account,Rep B - Omar,Yes
+SO-01176,2026-07-07,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,27500,Repeat/Account,Rep B - Omar,Yes
+SO-01177,2026-07-08,C0134,Saffron Bakery (sample),F&B,Dubai,3D Signs,15200,Repeat/Account,Rep D - Daniel,Yes
+SO-01178,2026-07-09,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,23950,Repeat/Account,Rep B - Omar,Yes
+SO-01179,2026-07-09,C0117,Emerald Finance (sample),Banking,Dubai,Wayfinding,29950,Repeat/Account,Rep E - Fatima,Yes
+SO-01180,2026-07-09,C0286,Gulf School (sample),Education,Dubai,Digital Signs,11600,LinkedIn,Rep C - Priya,Yes
+SO-01181,2026-07-11,C0016,Coral Finance (sample),Banking,Abu Dhabi,Exhibition Stands,109350,Repeat/Account,Rep D - Daniel,Yes
+SO-01182,2026-07-11,C0121,Dune Boutique (sample),Retail,Dubai,3D Signs,6500,Referral,Rep B - Omar,No
+SO-01183,2026-07-12,C0122,Amber Cafe (sample),F&B,Sharjah,Vehicle Graphics,1800,Repeat/Account,Rep B - Omar,Yes
+SO-01184,2026-07-12,C0253,Bluewave Stores (sample),Retail,Dubai,Large-Format Graphics,2400,Repeat/Account,Rep A - Aisha,Yes
+SO-01185,2026-07-13,C0016,Coral Finance (sample),Banking,Abu Dhabi,Digital Signs,71150,Repeat/Account,Rep D - Daniel,Yes
+SO-01186,2026-07-14,C0010,Saffron Resorts (sample),Hospitality,Dubai,Vehicle Graphics,4550,LinkedIn,Rep E - Fatima,No
+SO-01187,2026-07-14,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Wayfinding,34700,Repeat/Account,Rep D - Daniel,Yes
+SO-01188,2026-07-15,C0286,Gulf School (sample),Education,Dubai,Wayfinding,8550,LinkedIn,Rep C - Priya,Yes
+SO-01189,2026-07-16,C0086,Azure Restaurant (sample),F&B,Abu Dhabi,Wayfinding,7750,Exhibition,Rep B - Omar,No
+SO-01190,2026-07-16,C0261,Nakheel View Bank (sample),Banking,Abu Dhabi,Large-Format Graphics,4700,Repeat/Account,Rep A - Aisha,Yes
+SO-01191,2026-07-17,C0268,Nakheel View Boutique (sample),Retail,Dubai,3D Signs,24550,Repeat/Account,Rep E - Fatima,Yes
+SO-01192,2026-07-17,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,17350,Repeat/Account,Rep B - Omar,Yes
+SO-01193,2026-07-17,C0286,Gulf School (sample),Education,Dubai,Lightboxes,8850,LinkedIn,Rep C - Priya,Yes
+SO-01194,2026-07-18,C0196,Horizon Academy (sample),Education,Abu Dhabi,Large-Format Graphics,6500,Cold Call,Rep D - Daniel,Yes
+SO-01195,2026-07-18,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,16950,Repeat/Account,Rep B - Omar,Yes
+SO-01196,2026-07-18,C0147,Sandstone Properties (sample),Offices,Dubai,3D Signs,28000,Google Ads,Rep B - Omar,Yes
+SO-01197,2026-07-19,C0196,Horizon Academy (sample),Education,Abu Dhabi,Lightboxes,7150,Repeat/Account,Rep D - Daniel,Yes
+SO-01198,2026-07-19,C0122,Amber Cafe (sample),F&B,Sharjah,Wayfinding,11850,Repeat/Account,Rep B - Omar,Yes
+SO-01199,2026-07-20,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,14650,Referral,Rep B - Omar,Yes
+SO-01200,2026-07-22,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,13150,Repeat/Account,Rep B - Omar,Yes
+SO-01201,2026-07-22,C0140,Coral Bakery (sample),F&B,Abu Dhabi,3D Signs,2900,Repeat/Account,Rep B - Omar,Yes
+SO-01202,2026-07-22,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,37350,Repeat/Account,Rep B - Omar,Yes
+SO-01203,2026-07-24,C0175,Emerald Consultancy (sample),Offices,Dubai,Exhibition Stands,74750,Referral,Rep A - Aisha,Yes
+SO-01204,2026-07-24,C0091,Marina Restaurant (sample),F&B,Sharjah,Vehicle Graphics,950,Repeat/Account,Rep B - Omar,Yes
+SO-01205,2026-07-25,C0190,Falcon Properties (sample),Offices,Dubai,Lightboxes,8150,Website,Rep E - Fatima,Yes
+SO-01206,2026-07-25,C0196,Horizon Academy (sample),Education,Abu Dhabi,Wayfinding,11300,Repeat/Account,Rep D - Daniel,Yes
+SO-01207,2026-07-26,C0134,Saffron Bakery (sample),F&B,Dubai,Vehicle Graphics,2350,Repeat/Account,Rep D - Daniel,Yes
+SO-01208,2026-07-28,C0102,Creekside Bakery (sample),F&B,Abu Dhabi,Large-Format Graphics,3200,Website,Rep C - Priya,Yes
+SO-01209,2026-07-28,C0084,Cedar Boutique (sample),Retail,Dubai,3D Signs,10550,Repeat/Account,Rep D - Daniel,Yes
+SO-01210,2026-07-28,C0305,Silverline Logistics (sample),Transportation,Dubai,Large-Format Graphics,8800,Repeat/Account,Rep C - Priya,Yes
+SO-01211,2026-07-29,C0188,Coral Consultancy (sample),Offices,Abu Dhabi,Wayfinding,35950,Referral,Rep C - Priya,No
+SO-01212,2026-07-29,C0109,Bluewave Finance (sample),Banking,Dubai,Wayfinding,15550,Repeat/Account,Rep A - Aisha,Yes
+SO-01213,2026-07-30,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,30400,Repeat/Account,Rep B - Omar,Yes
+SO-01214,2026-07-30,C0254,Crescent Cafe (sample),F&B,Dubai,Wayfinding,10800,Repeat/Account,Rep D - Daniel,Yes
+SO-01215,2026-07-31,C0051,Marina Hotel (sample),Hospitality,Dubai,Lightboxes,18150,Repeat/Account,Rep A - Aisha,Yes
+SO-01216,2026-07-31,C0312,Nakheel View Medical Centre (sample),Healthcare,Dubai,3D Signs,28650,Repeat/Account,Rep C - Priya,Yes
+SO-01217,2026-08-01,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,9900,Repeat/Account,Rep B - Omar,Yes
+SO-01218,2026-08-01,C0084,Cedar Boutique (sample),Retail,Dubai,Vehicle Graphics,800,Repeat/Account,Rep D - Daniel,Yes
+SO-01219,2026-08-01,C0016,Coral Finance (sample),Banking,Abu Dhabi,Lightboxes,4950,Repeat/Account,Rep D - Daniel,Yes
+SO-01220,2026-08-01,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,11500,Referral,Rep B - Omar,Yes
+SO-01221,2026-08-02,C0199,Cedar Logistics (sample),Transportation,Dubai,3D Signs,39900,Repeat/Account,Rep C - Priya,Yes
+SO-01222,2026-08-03,C0140,Coral Bakery (sample),F&B,Abu Dhabi,Lightboxes,2250,Repeat/Account,Rep B - Omar,Yes
+SO-01223,2026-08-04,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,12450,Referral,Rep B - Omar,Yes
+SO-01224,2026-08-05,C0145,Gulf Stores (sample),Retail,Dubai,Large-Format Graphics,2950,Repeat/Account,Rep A - Aisha,Yes
+SO-01225,2026-08-05,C0179,Pearl Bakery (sample),F&B,Dubai,Digital Signs,30450,Referral,Rep B - Omar,Yes
+SO-01226,2026-08-05,C0254,Crescent Cafe (sample),F&B,Dubai,Lightboxes,7200,Repeat/Account,Rep D - Daniel,Yes
+SO-01227,2026-08-05,C0016,Coral Finance (sample),Banking,Abu Dhabi,Vehicle Graphics,2550,Repeat/Account,Rep D - Daniel,Yes
+SO-01228,2026-08-06,C0122,Amber Cafe (sample),F&B,Sharjah,Lightboxes,10900,Repeat/Account,Rep B - Omar,Yes
+SO-01229,2026-08-06,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,12850,Referral,Rep B - Omar,Yes
+SO-01230,2026-08-07,C0040,Nakheel View Bakery (sample),F&B,Dubai,Large-Format Graphics,3950,Repeat/Account,Rep D - Daniel,Yes
+SO-01231,2026-08-08,C0276,Horizon Exchange (sample),Banking,Sharjah,Digital Signs,25200,Website,Rep D - Daniel,Yes
+SO-01232,2026-08-08,C0093,Zenith Logistics (sample),Transportation,Sharjah,Lightboxes,6450,Repeat/Account,Rep B - Omar,Yes
+SO-01233,2026-08-09,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,25950,Repeat/Account,Rep B - Omar,Yes
+SO-01234,2026-08-09,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,6900,Repeat/Account,Rep B - Omar,Yes
+SO-01235,2026-08-11,C0157,Horizon Properties (sample),Offices,Dubai,Wayfinding,16050,Repeat/Account,Rep C - Priya,Yes
+SO-01236,2026-08-11,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,24300,Repeat/Account,Rep B - Omar,Yes
+SO-01237,2026-08-11,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,7150,Repeat/Account,Rep B - Omar,Yes
+SO-01238,2026-08-12,C0221,Pearl Boutique (sample),Retail,Dubai,Large-Format Graphics,3600,Repeat/Account,Rep A - Aisha,Yes
+SO-01239,2026-08-12,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Lightboxes,10700,Repeat/Account,Rep D - Daniel,Yes
+SO-01240,2026-08-12,C0248,Pearl Hospital (sample),Healthcare,Abu Dhabi,Digital Signs,129000,Repeat/Account,Rep E - Fatima,Yes
+SO-01241,2026-08-13,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Wayfinding,30050,Repeat/Account,Rep D - Daniel,Yes
+SO-01242,2026-08-13,C0093,Zenith Logistics (sample),Transportation,Sharjah,Large-Format Graphics,5150,Repeat/Account,Rep B - Omar,Yes
+SO-01243,2026-08-13,C0305,Silverline Logistics (sample),Transportation,Dubai,Lightboxes,7000,Repeat/Account,Rep C - Priya,Yes
+SO-01244,2026-08-14,C0149,Zenith Shopping Centre (sample),Malls,Dubai,Lightboxes,5650,Repeat/Account,Rep D - Daniel,Yes
+SO-01245,2026-08-14,C0288,Creekside Institute (sample),Education,Dubai,Large-Format Graphics,8300,Exhibition,Rep E - Fatima,No
+SO-01246,2026-08-15,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,7050,Referral,Rep B - Omar,Yes
+SO-01247,2026-08-17,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,5050,Repeat/Account,Rep B - Omar,Yes
+SO-01248,2026-08-18,C0235,Emerald Resorts (sample),Hospitality,Sharjah,Lightboxes,19350,Repeat/Account,Rep B - Omar,Yes
+SO-01249,2026-08-19,C0072,Silverline Suites (sample),Hospitality,Sharjah,Vehicle Graphics,6150,Referral,Rep E - Fatima,Yes
+SO-01250,2026-08-19,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,4400,Referral,Rep B - Omar,Yes
+SO-01251,2026-08-19,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,74000,Referral,Rep B - Omar,Yes
+SO-01252,2026-08-19,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,16150,Repeat/Account,Rep B - Omar,Yes
+SO-01253,2026-08-20,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Wayfinding,14600,Google Ads,Rep D - Daniel,Yes
+SO-01254,2026-08-20,C0084,Cedar Boutique (sample),Retail,Dubai,3D Signs,23400,Repeat/Account,Rep D - Daniel,Yes
+SO-01255,2026-08-21,C0016,Coral Finance (sample),Banking,Abu Dhabi,Lightboxes,13450,Website,Rep D - Daniel,Yes
+SO-01256,2026-08-21,C0254,Crescent Cafe (sample),F&B,Dubai,Vehicle Graphics,5150,Exhibition,Rep D - Daniel,Yes
+SO-01257,2026-08-23,C0114,Sandstone Boutique (sample),Retail,Dubai,Vehicle Graphics,1900,Repeat/Account,Rep E - Fatima,Yes
+SO-01258,2026-08-24,C0038,Al Noor Bakery (sample),F&B,Dubai,Exhibition Stands,25400,Repeat/Account,Rep C - Priya,Yes
+SO-01259,2026-08-25,C0294,Dune Resorts (sample),Hospitality,Sharjah,Wayfinding,69400,Exhibition,Rep A - Aisha,Yes
+SO-01260,2026-08-25,C0143,Al Noor Trading (sample),Retail,Dubai,Large-Format Graphics,4900,Website,Rep C - Priya,Yes
+SO-01261,2026-08-25,C0199,Cedar Logistics (sample),Transportation,Dubai,Lightboxes,23500,Repeat/Account,Rep C - Priya,Yes
+SO-01262,2026-08-25,C0216,Horizon Shopping Centre (sample),Malls,Dubai,Wayfinding,23200,Website,Rep E - Fatima,No
+SO-01263,2026-08-27,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,10400,Repeat/Account,Rep B - Omar,Yes
+SO-01264,2026-08-27,C0084,Cedar Boutique (sample),Retail,Dubai,Large-Format Graphics,3550,Repeat/Account,Rep D - Daniel,Yes
+SO-01265,2026-08-28,C0115,Dune Institute (sample),Education,Abu Dhabi,Vehicle Graphics,4650,Repeat/Account,Rep A - Aisha,Yes
+SO-01266,2026-08-28,C0003,Silverline Resorts (sample),Hospitality,Dubai,Vehicle Graphics,3650,Repeat/Account,Rep B - Omar,Yes
+SO-01267,2026-08-29,C0124,Azure Stores (sample),Retail,Sharjah,3D Signs,38300,Exhibition,Rep B - Omar,Yes
+SO-01268,2026-08-29,C0157,Horizon Properties (sample),Offices,Dubai,3D Signs,33800,Cold Call,Rep C - Priya,Yes
+SO-01269,2026-08-30,C0058,Marina Transport (sample),Transportation,Sharjah,Vehicle Graphics,8450,Repeat/Account,Rep C - Priya,Yes
+SO-01270,2026-08-30,C0298,Bluewave Consultancy (sample),Offices,Dubai,Wayfinding,33700,Repeat/Account,Rep A - Aisha,Yes
+SO-01271,2026-08-30,C0134,Saffron Bakery (sample),F&B,Dubai,3D Signs,8350,LinkedIn,Rep D - Daniel,Yes
+SO-01272,2026-08-31,C0268,Nakheel View Boutique (sample),Retail,Dubai,Lightboxes,10900,Repeat/Account,Rep E - Fatima,Yes
+SO-01273,2026-08-31,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,13950,Referral,Rep B - Omar,Yes
+SO-01274,2026-08-31,C0093,Zenith Logistics (sample),Transportation,Sharjah,Vehicle Graphics,9900,Exhibition,Rep B - Omar,Yes
+SO-01275,2026-08-31,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,19250,Repeat/Account,Rep B - Omar,Yes
+SO-01276,2026-09-01,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,30850,Referral,Rep B - Omar,Yes
+SO-01277,2026-09-01,C0052,Pearl Resorts (sample),Hospitality,Abu Dhabi,Large-Format Graphics,16400,Repeat/Account,Rep B - Omar,Yes
+SO-01278,2026-09-02,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,86400,Referral,Rep B - Omar,Yes
+SO-01279,2026-09-02,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,44100,Repeat/Account,Rep B - Omar,Yes
+SO-01280,2026-09-03,C0016,Coral Finance (sample),Banking,Abu Dhabi,Wayfinding,31750,Website,Rep D - Daniel,Yes
+SO-01281,2026-09-03,C0084,Cedar Boutique (sample),Retail,Dubai,Large-Format Graphics,2500,Repeat/Account,Rep D - Daniel,Yes
+SO-01282,2026-09-04,C0056,Creekside Stores (sample),Retail,Dubai,Wayfinding,26450,Repeat/Account,Rep B - Omar,Yes
+SO-01283,2026-09-04,C0286,Gulf School (sample),Education,Dubai,Large-Format Graphics,2350,Repeat/Account,Rep C - Priya,Yes
+SO-01284,2026-09-05,C0305,Silverline Logistics (sample),Transportation,Dubai,3D Signs,21250,Repeat/Account,Rep C - Priya,Yes
+SO-01285,2026-09-05,C0057,Bluewave Bank (sample),Banking,Dubai,Large-Format Graphics,5300,Referral,Rep A - Aisha,No
+SO-01286,2026-09-07,C0175,Emerald Consultancy (sample),Offices,Dubai,Digital Signs,49350,Referral,Rep A - Aisha,Yes
+SO-01287,2026-09-07,C0254,Crescent Cafe (sample),F&B,Dubai,Large-Format Graphics,2950,Repeat/Account,Rep D - Daniel,Yes
+SO-01288,2026-09-07,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,27200,Repeat/Account,Rep B - Omar,Yes
+SO-01289,2026-09-07,C0153,Marina Institute (sample),Education,Abu Dhabi,Wayfinding,52600,Repeat/Account,Rep C - Priya,Yes
+SO-01290,2026-09-07,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,70150,Repeat/Account,Rep B - Omar,Yes
+SO-01291,2026-09-08,C0196,Horizon Academy (sample),Education,Abu Dhabi,3D Signs,26450,Repeat/Account,Rep D - Daniel,Yes
+SO-01292,2026-09-08,C0221,Pearl Boutique (sample),Retail,Dubai,Wayfinding,11350,Repeat/Account,Rep A - Aisha,Yes
+SO-01293,2026-09-08,C0084,Cedar Boutique (sample),Retail,Dubai,Large-Format Graphics,5800,Website,Rep D - Daniel,Yes
+SO-01294,2026-09-09,C0254,Crescent Cafe (sample),F&B,Dubai,3D Signs,5800,Exhibition,Rep D - Daniel,Yes
+SO-01295,2026-09-09,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,4800,Repeat/Account,Rep B - Omar,Yes
+SO-01296,2026-09-09,C0131,Al Noor Clinic (sample),Healthcare,Dubai,3D Signs,8850,Referral,Rep A - Aisha,Yes
+SO-01297,2026-09-10,C0261,Nakheel View Bank (sample),Banking,Abu Dhabi,Lightboxes,19950,Repeat/Account,Rep A - Aisha,Yes
+SO-01298,2026-09-11,C0254,Crescent Cafe (sample),F&B,Dubai,Digital Signs,15350,Repeat/Account,Rep D - Daniel,Yes
+SO-01299,2026-09-12,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,6600,Referral,Rep B - Omar,Yes
+SO-01300,2026-09-12,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,27700,Referral,Rep B - Omar,Yes
+SO-01301,2026-09-12,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,4400,Repeat/Account,Rep B - Omar,Yes
+SO-01302,2026-09-13,C0246,Dune Suites (sample),Hospitality,Dubai,Wayfinding,40750,Referral,Rep B - Omar,Yes
+SO-01303,2026-09-13,C0134,Saffron Bakery (sample),F&B,Dubai,Lightboxes,6700,LinkedIn,Rep D - Daniel,Yes
+SO-01304,2026-09-14,C0016,Coral Finance (sample),Banking,Abu Dhabi,Large-Format Graphics,8700,Repeat/Account,Rep D - Daniel,Yes
+SO-01305,2026-09-14,C0241,Coral Shopping Centre (sample),Malls,Sharjah,Wayfinding,82150,Repeat/Account,Rep E - Fatima,Yes
+SO-01306,2026-09-15,C0302,Zenith Fleet Services (sample),Transportation,Dubai,3D Signs,16150,LinkedIn,Rep E - Fatima,Yes
+SO-01307,2026-09-16,C0285,Nakheel View Cafe (sample),F&B,Sharjah,Digital Signs,34550,Referral,Rep A - Aisha,Yes
+SO-01308,2026-09-16,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,21450,Repeat/Account,Rep B - Omar,Yes
+SO-01309,2026-09-16,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,11000,Repeat/Account,Rep B - Omar,Yes
+SO-01310,2026-09-16,C0146,Nakheel View Suites (sample),Hospitality,Abu Dhabi,Large-Format Graphics,5900,Website,Rep E - Fatima,No
+SO-01311,2026-09-16,C0016,Coral Finance (sample),Banking,Abu Dhabi,Lightboxes,57300,Website,Rep D - Daniel,Yes
+SO-01312,2026-09-17,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,6250,Repeat/Account,Rep B - Omar,Yes
+SO-01313,2026-09-18,C0084,Cedar Boutique (sample),Retail,Dubai,Exhibition Stands,59900,Website,Rep D - Daniel,Yes
+SO-01314,2026-09-18,C0254,Crescent Cafe (sample),F&B,Dubai,Wayfinding,22350,Exhibition,Rep D - Daniel,Yes
+SO-01315,2026-09-18,C0196,Horizon Academy (sample),Education,Abu Dhabi,3D Signs,10050,Repeat/Account,Rep D - Daniel,Yes
+SO-01316,2026-09-18,C0278,Crescent Finance (sample),Banking,Dubai,Digital Signs,46700,Referral,Rep A - Aisha,No
+SO-01317,2026-09-18,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Large-Format Graphics,5300,Repeat/Account,Rep D - Daniel,Yes
+SO-01318,2026-09-19,C0227,Marina Boutique (sample),Retail,Dubai,3D Signs,26550,Exhibition,Rep B - Omar,No
+SO-01319,2026-09-19,C0124,Azure Stores (sample),Retail,Sharjah,Large-Format Graphics,2050,Exhibition,Rep B - Omar,Yes
+SO-01320,2026-09-20,C0268,Nakheel View Boutique (sample),Retail,Dubai,Lightboxes,5450,Repeat/Account,Rep E - Fatima,Yes
+SO-01321,2026-09-22,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Lightboxes,15000,Google Ads,Rep D - Daniel,Yes
+SO-01322,2026-09-22,C0084,Cedar Boutique (sample),Retail,Dubai,Large-Format Graphics,5750,Repeat/Account,Rep D - Daniel,Yes
+SO-01323,2026-09-22,C0148,Cedar Resorts (sample),Hospitality,Sharjah,Wayfinding,47700,Repeat/Account,Rep B - Omar,Yes
+SO-01324,2026-09-22,C0254,Crescent Cafe (sample),F&B,Dubai,Exhibition Stands,26400,Exhibition,Rep D - Daniel,Yes
+SO-01325,2026-09-23,C0122,Amber Cafe (sample),F&B,Sharjah,Digital Signs,28700,Repeat/Account,Rep B - Omar,Yes
+SO-01326,2026-09-23,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Vehicle Graphics,13750,Repeat/Account,Rep D - Daniel,Yes
+SO-01327,2026-09-24,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,3D Signs,17200,Repeat/Account,Rep D - Daniel,Yes
+SO-01328,2026-09-25,C0002,Emerald Suites (sample),Hospitality,Abu Dhabi,Lightboxes,26750,Repeat/Account,Rep A - Aisha,Yes
+SO-01329,2026-09-25,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,3500,Referral,Rep B - Omar,Yes
+SO-01330,2026-09-25,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,59000,Referral,Rep B - Omar,Yes
+SO-01331,2026-09-26,C0196,Horizon Academy (sample),Education,Abu Dhabi,Vehicle Graphics,2650,Repeat/Account,Rep D - Daniel,Yes
+SO-01332,2026-09-26,C0208,Skyline Shopping Centre (sample),Malls,Dubai,Lightboxes,3850,Repeat/Account,Rep B - Omar,Yes
+SO-01333,2026-09-26,C0268,Nakheel View Boutique (sample),Retail,Dubai,Lightboxes,7600,Repeat/Account,Rep E - Fatima,Yes
+SO-01334,2026-09-26,C0286,Gulf School (sample),Education,Dubai,Large-Format Graphics,3300,LinkedIn,Rep C - Priya,Yes
+SO-01335,2026-09-27,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,22450,Repeat/Account,Rep B - Omar,Yes
+SO-01336,2026-09-27,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Large-Format Graphics,4250,Repeat/Account,Rep D - Daniel,Yes
+SO-01337,2026-09-27,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,35800,Repeat/Account,Rep B - Omar,Yes
+SO-01338,2026-09-29,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,62200,Repeat/Account,Rep B - Omar,Yes
+SO-01339,2026-09-29,C0072,Silverline Suites (sample),Hospitality,Sharjah,Large-Format Graphics,4650,Repeat/Account,Rep E - Fatima,Yes
+SO-01340,2026-09-30,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,51100,Repeat/Account,Rep B - Omar,Yes
+SO-01341,2026-09-30,C0033,Pearl Shopping Centre (sample),Malls,Abu Dhabi,Vehicle Graphics,4250,Exhibition,Rep A - Aisha,No
+SO-01342,2026-09-30,C0177,Amber Institute (sample),Education,Dubai,Large-Format Graphics,3550,Repeat/Account,Rep D - Daniel,Yes
+SO-01343,2026-09-30,C0134,Saffron Bakery (sample),F&B,Dubai,Wayfinding,22900,Repeat/Account,Rep D - Daniel,Yes
+SO-01344,2026-10-01,C0094,Emerald Cafe (sample),F&B,Dubai,Vehicle Graphics,2600,Repeat/Account,Rep D - Daniel,Yes
+SO-01345,2026-10-01,C0084,Cedar Boutique (sample),Retail,Dubai,Vehicle Graphics,3400,Repeat/Account,Rep D - Daniel,Yes
+SO-01346,2026-10-01,C0055,Desert Rose Boutique (sample),Retail,Abu Dhabi,Digital Signs,51850,Repeat/Account,Rep B - Omar,Yes
+SO-01347,2026-10-03,C0084,Cedar Boutique (sample),Retail,Dubai,Vehicle Graphics,4600,Repeat/Account,Rep D - Daniel,Yes
+SO-01348,2026-10-03,C0084,Cedar Boutique (sample),Retail,Dubai,Digital Signs,59000,Repeat/Account,Rep D - Daniel,Yes
+SO-01349,2026-10-04,C0134,Saffron Bakery (sample),F&B,Dubai,Wayfinding,17050,LinkedIn,Rep D - Daniel,Yes
+SO-01350,2026-10-04,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,6750,Repeat/Account,Rep B - Omar,Yes
+SO-01351,2026-10-05,C0052,Pearl Resorts (sample),Hospitality,Abu Dhabi,Large-Format Graphics,7450,Repeat/Account,Rep B - Omar,Yes
+SO-01352,2026-10-05,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,25600,Referral,Rep B - Omar,Yes
+SO-01353,2026-10-05,C0016,Coral Finance (sample),Banking,Abu Dhabi,Lightboxes,21550,Repeat/Account,Rep D - Daniel,Yes
+SO-01354,2026-10-06,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,24150,Repeat/Account,Rep B - Omar,Yes
+SO-01355,2026-10-07,C0140,Coral Bakery (sample),F&B,Abu Dhabi,Wayfinding,32300,Repeat/Account,Rep B - Omar,Yes
+SO-01356,2026-10-07,C0143,Al Noor Trading (sample),Retail,Dubai,3D Signs,25900,Repeat/Account,Rep C - Priya,Yes
+SO-01357,2026-10-07,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,5650,Repeat/Account,Rep B - Omar,Yes
+SO-01358,2026-10-08,C0312,Nakheel View Medical Centre (sample),Healthcare,Dubai,Wayfinding,13550,Repeat/Account,Rep C - Priya,Yes
+SO-01359,2026-10-09,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,2300,Referral,Rep B - Omar,Yes
+SO-01360,2026-10-09,C0023,Amber Shopping Centre (sample),Malls,Dubai,Lightboxes,9350,Repeat/Account,Rep D - Daniel,Yes
+SO-01361,2026-10-09,C0065,Dune Properties (sample),Offices,Dubai,Vehicle Graphics,4500,Exhibition,Rep A - Aisha,No
+SO-01362,2026-10-11,C0225,Sandstone Transport (sample),Transportation,Abu Dhabi,Vehicle Graphics,5350,Cold Call,Rep B - Omar,No
+SO-01363,2026-10-11,C0226,Saffron Transport (sample),Transportation,Abu Dhabi,Exhibition Stands,35450,Repeat/Account,Rep A - Aisha,Yes
+SO-01364,2026-10-11,C0233,Emerald Institute (sample),Education,Sharjah,Lightboxes,8000,LinkedIn,Rep E - Fatima,No
+SO-01365,2026-10-11,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,10100,Repeat/Account,Rep B - Omar,Yes
+SO-01366,2026-10-11,C0242,Al Noor Resorts (sample),Hospitality,Abu Dhabi,Large-Format Graphics,8300,Repeat/Account,Rep A - Aisha,Yes
+SO-01367,2026-10-11,C0084,Cedar Boutique (sample),Retail,Dubai,3D Signs,11450,Repeat/Account,Rep D - Daniel,Yes
+SO-01368,2026-10-12,C0091,Marina Restaurant (sample),F&B,Sharjah,Lightboxes,12250,Repeat/Account,Rep B - Omar,Yes
+SO-01369,2026-10-14,C0068,Cedar Hospital (sample),Healthcare,Sharjah,3D Signs,11900,Website,Rep A - Aisha,No
+SO-01370,2026-10-14,C0199,Cedar Logistics (sample),Transportation,Dubai,3D Signs,18400,Website,Rep C - Priya,Yes
+SO-01371,2026-10-15,C0002,Emerald Suites (sample),Hospitality,Abu Dhabi,3D Signs,12300,Repeat/Account,Rep A - Aisha,Yes
+SO-01372,2026-10-15,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,35950,Repeat/Account,Rep B - Omar,Yes
+SO-01373,2026-10-16,C0199,Cedar Logistics (sample),Transportation,Dubai,Vehicle Graphics,5050,Website,Rep C - Priya,Yes
+SO-01374,2026-10-16,C0312,Nakheel View Medical Centre (sample),Healthcare,Dubai,Lightboxes,8950,Repeat/Account,Rep C - Priya,Yes
+SO-01375,2026-10-16,C0094,Emerald Cafe (sample),F&B,Dubai,Large-Format Graphics,3200,Repeat/Account,Rep D - Daniel,Yes
+SO-01376,2026-10-17,C0221,Pearl Boutique (sample),Retail,Dubai,Lightboxes,10250,Repeat/Account,Rep A - Aisha,Yes
+SO-01377,2026-10-17,C0236,Marina Hospital (sample),Healthcare,Sharjah,Digital Signs,44400,Repeat/Account,Rep A - Aisha,Yes
+SO-01378,2026-10-17,C0084,Cedar Boutique (sample),Retail,Dubai,Vehicle Graphics,6250,Repeat/Account,Rep D - Daniel,Yes
+SO-01379,2026-10-17,C0190,Falcon Properties (sample),Offices,Dubai,Exhibition Stands,46800,Repeat/Account,Rep E - Fatima,Yes
+SO-01380,2026-10-18,C0199,Cedar Logistics (sample),Transportation,Dubai,Large-Format Graphics,5050,Website,Rep C - Priya,Yes
+SO-01381,2026-10-18,C0072,Silverline Suites (sample),Hospitality,Sharjah,Lightboxes,13100,Repeat/Account,Rep E - Fatima,Yes
+SO-01382,2026-10-19,C0157,Horizon Properties (sample),Offices,Dubai,3D Signs,34200,Repeat/Account,Rep C - Priya,Yes
+SO-01383,2026-10-19,C0122,Amber Cafe (sample),F&B,Sharjah,Digital Signs,23450,Repeat/Account,Rep B - Omar,Yes
+SO-01384,2026-10-19,C0246,Dune Suites (sample),Hospitality,Dubai,Wayfinding,25400,Repeat/Account,Rep B - Omar,Yes
+SO-01385,2026-10-19,C0051,Marina Hotel (sample),Hospitality,Dubai,Wayfinding,34800,Referral,Rep A - Aisha,Yes
+SO-01386,2026-10-20,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,12000,Referral,Rep B - Omar,Yes
+SO-01387,2026-10-20,C0268,Nakheel View Boutique (sample),Retail,Dubai,Lightboxes,2600,Repeat/Account,Rep E - Fatima,Yes
+SO-01388,2026-10-20,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Lightboxes,22150,Repeat/Account,Rep D - Daniel,Yes
+SO-01389,2026-10-20,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,29250,Referral,Rep B - Omar,Yes
+SO-01390,2026-10-20,C0275,Dune Academy (sample),Education,Dubai,Exhibition Stands,66750,Exhibition,Rep C - Priya,No
+SO-01391,2026-10-21,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,4350,Repeat/Account,Rep B - Omar,Yes
+SO-01392,2026-10-21,C0071,Palm Suites (sample),Hospitality,Dubai,Large-Format Graphics,6600,Repeat/Account,Rep A - Aisha,Yes
+SO-01393,2026-10-21,C0067,Azure Institute (sample),Education,Dubai,3D Signs,15650,Repeat/Account,Rep B - Omar,Yes
+SO-01394,2026-10-21,C0016,Coral Finance (sample),Banking,Abu Dhabi,Vehicle Graphics,4100,Website,Rep D - Daniel,Yes
+SO-01395,2026-10-21,C0254,Crescent Cafe (sample),F&B,Dubai,Wayfinding,40450,Exhibition,Rep D - Daniel,Yes
+SO-01396,2026-10-21,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Lightboxes,30000,Google Ads,Rep D - Daniel,Yes
+SO-01397,2026-10-21,C0224,Emerald Trading (sample),Retail,Abu Dhabi,Wayfinding,21100,Repeat/Account,Rep E - Fatima,Yes
+SO-01398,2026-10-22,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,4950,Referral,Rep B - Omar,Yes
+SO-01399,2026-10-22,C0199,Cedar Logistics (sample),Transportation,Dubai,Wayfinding,27050,Website,Rep C - Priya,Yes
+SO-01400,2026-10-22,C0019,Al Noor Properties (sample),Offices,Dubai,Large-Format Graphics,3600,Repeat/Account,Rep A - Aisha,Yes
+SO-01401,2026-10-22,C0157,Horizon Properties (sample),Offices,Dubai,3D Signs,17900,Cold Call,Rep C - Priya,Yes
+SO-01402,2026-10-24,C0084,Cedar Boutique (sample),Retail,Dubai,Vehicle Graphics,2250,Repeat/Account,Rep D - Daniel,Yes
+SO-01403,2026-10-25,C0078,Majestic Clinic (sample),Healthcare,Dubai,Large-Format Graphics,6300,Repeat/Account,Rep E - Fatima,Yes
+SO-01404,2026-10-25,C0252,Oasis Hospital (sample),Healthcare,Dubai,Large-Format Graphics,4000,Cold Call,Rep A - Aisha,Yes
+SO-01405,2026-10-25,C0157,Horizon Properties (sample),Offices,Dubai,3D Signs,15050,Repeat/Account,Rep C - Priya,Yes
+SO-01406,2026-10-26,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,20450,Referral,Rep B - Omar,Yes
+SO-01407,2026-10-26,C0117,Emerald Finance (sample),Banking,Dubai,3D Signs,13050,Repeat/Account,Rep E - Fatima,Yes
+SO-01408,2026-10-26,C0256,Crescent Stores (sample),Retail,Dubai,Large-Format Graphics,6250,Repeat/Account,Rep D - Daniel,Yes
+SO-01409,2026-10-27,C0038,Al Noor Bakery (sample),F&B,Dubai,Large-Format Graphics,3650,Repeat/Account,Rep C - Priya,Yes
+SO-01410,2026-10-27,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,28500,Referral,Rep B - Omar,Yes
+SO-01411,2026-10-27,C0016,Coral Finance (sample),Banking,Abu Dhabi,Lightboxes,12850,Repeat/Account,Rep D - Daniel,Yes
+SO-01412,2026-10-28,C0084,Cedar Boutique (sample),Retail,Dubai,Large-Format Graphics,10100,Website,Rep D - Daniel,Yes
+SO-01413,2026-10-28,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,4500,Repeat/Account,Rep B - Omar,Yes
+SO-01414,2026-10-28,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,5200,Referral,Rep B - Omar,Yes
+SO-01415,2026-10-29,C0196,Horizon Academy (sample),Education,Abu Dhabi,Vehicle Graphics,11200,Repeat/Account,Rep D - Daniel,Yes
+SO-01416,2026-10-29,C0058,Marina Transport (sample),Transportation,Sharjah,Lightboxes,8800,Repeat/Account,Rep C - Priya,Yes
+SO-01417,2026-10-29,C0084,Cedar Boutique (sample),Retail,Dubai,3D Signs,13200,Website,Rep D - Daniel,Yes
+SO-01418,2026-10-29,C0143,Al Noor Trading (sample),Retail,Dubai,Wayfinding,38000,Repeat/Account,Rep C - Priya,Yes
+SO-01419,2026-10-29,C0253,Bluewave Stores (sample),Retail,Dubai,Large-Format Graphics,2050,Repeat/Account,Rep A - Aisha,Yes
+SO-01420,2026-10-31,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,36200,Repeat/Account,Rep B - Omar,Yes
+SO-01421,2026-10-31,C0122,Amber Cafe (sample),F&B,Sharjah,Large-Format Graphics,2550,Referral,Rep B - Omar,Yes
+SO-01422,2026-10-31,C0216,Horizon Shopping Centre (sample),Malls,Dubai,Large-Format Graphics,16800,Repeat/Account,Rep E - Fatima,Yes
+SO-01423,2026-10-31,C0143,Al Noor Trading (sample),Retail,Dubai,Large-Format Graphics,3200,Website,Rep C - Priya,Yes
+SO-01424,2026-11-01,C0291,Zenith Hospital (sample),Healthcare,Dubai,Lightboxes,3950,Repeat/Account,Rep E - Fatima,Yes
+SO-01425,2026-11-01,C0127,Saffron Mall (sample),Malls,Sharjah,3D Signs,48750,Referral,Rep E - Fatima,Yes
+SO-01426,2026-11-01,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,3D Signs,21450,Repeat/Account,Rep D - Daniel,Yes
+SO-01427,2026-11-01,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,3D Signs,30450,Repeat/Account,Rep D - Daniel,Yes
+SO-01428,2026-11-01,C0221,Pearl Boutique (sample),Retail,Dubai,Vehicle Graphics,2000,Repeat/Account,Rep A - Aisha,Yes
+SO-01429,2026-11-02,C0199,Cedar Logistics (sample),Transportation,Dubai,Large-Format Graphics,8950,Repeat/Account,Rep C - Priya,Yes
+SO-01430,2026-11-03,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,5300,Repeat/Account,Rep B - Omar,Yes
+SO-01431,2026-11-03,C0149,Zenith Shopping Centre (sample),Malls,Dubai,Digital Signs,82250,Repeat/Account,Rep D - Daniel,Yes
+SO-01432,2026-11-05,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,10800,Referral,Rep B - Omar,Yes
+SO-01433,2026-11-05,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,8300,Repeat/Account,Rep B - Omar,Yes
+SO-01434,2026-11-06,C0140,Coral Bakery (sample),F&B,Abu Dhabi,Wayfinding,10250,Referral,Rep B - Omar,Yes
+SO-01435,2026-11-06,C0157,Horizon Properties (sample),Offices,Dubai,Exhibition Stands,37050,Repeat/Account,Rep C - Priya,Yes
+SO-01436,2026-11-06,C0033,Pearl Shopping Centre (sample),Malls,Abu Dhabi,3D Signs,30950,Exhibition,Rep A - Aisha,Yes
+SO-01437,2026-11-06,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,11200,Repeat/Account,Rep B - Omar,Yes
+SO-01438,2026-11-07,C0254,Crescent Cafe (sample),F&B,Dubai,Large-Format Graphics,1300,Repeat/Account,Rep D - Daniel,Yes
+SO-01439,2026-11-07,C0303,Palm Trading (sample),Retail,Dubai,3D Signs,15500,Referral,Rep A - Aisha,Yes
+SO-01440,2026-11-08,C0084,Cedar Boutique (sample),Retail,Dubai,3D Signs,3250,Repeat/Account,Rep D - Daniel,Yes
+SO-01441,2026-11-10,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Exhibition Stands,151700,Google Ads,Rep D - Daniel,Yes
+SO-01442,2026-11-11,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,69200,Repeat/Account,Rep B - Omar,Yes
+SO-01443,2026-11-11,C0016,Coral Finance (sample),Banking,Abu Dhabi,3D Signs,53850,Repeat/Account,Rep D - Daniel,Yes
+SO-01444,2026-11-12,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,3950,Repeat/Account,Rep B - Omar,Yes
+SO-01445,2026-11-13,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,24750,Referral,Rep B - Omar,Yes
+SO-01446,2026-11-13,C0254,Crescent Cafe (sample),F&B,Dubai,Digital Signs,21800,Exhibition,Rep D - Daniel,Yes
+SO-01447,2026-11-13,C0254,Crescent Cafe (sample),F&B,Dubai,Lightboxes,15200,Exhibition,Rep D - Daniel,Yes
+SO-01448,2026-11-13,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,3750,Referral,Rep B - Omar,Yes
+SO-01449,2026-11-13,C0254,Crescent Cafe (sample),F&B,Dubai,3D Signs,4750,Repeat/Account,Rep D - Daniel,Yes
+SO-01450,2026-11-13,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Lightboxes,8500,Repeat/Account,Rep D - Daniel,Yes
+SO-01451,2026-11-14,C0131,Al Noor Clinic (sample),Healthcare,Dubai,Wayfinding,36750,Repeat/Account,Rep A - Aisha,Yes
+SO-01452,2026-11-14,C0016,Coral Finance (sample),Banking,Abu Dhabi,3D Signs,23600,Repeat/Account,Rep D - Daniel,Yes
+SO-01453,2026-11-14,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,4350,Repeat/Account,Rep B - Omar,Yes
+SO-01454,2026-11-14,C0175,Emerald Consultancy (sample),Offices,Dubai,Wayfinding,30050,Repeat/Account,Rep A - Aisha,Yes
+SO-01455,2026-11-16,C0189,Falcon Logistics (sample),Transportation,Dubai,Wayfinding,46650,Referral,Rep B - Omar,Yes
+SO-01456,2026-11-16,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Digital Signs,11050,Repeat/Account,Rep D - Daniel,Yes
+SO-01457,2026-11-17,C0254,Crescent Cafe (sample),F&B,Dubai,Exhibition Stands,46450,Repeat/Account,Rep D - Daniel,Yes
+SO-01458,2026-11-18,C0238,Zenith Stores (sample),Retail,Sharjah,3D Signs,6600,Repeat/Account,Rep B - Omar,Yes
+SO-01459,2026-11-18,C0189,Falcon Logistics (sample),Transportation,Dubai,Digital Signs,26300,Repeat/Account,Rep B - Omar,Yes
+SO-01460,2026-11-19,C0140,Coral Bakery (sample),F&B,Abu Dhabi,Digital Signs,13400,Referral,Rep B - Omar,Yes
+SO-01461,2026-11-19,C0063,Creekside Shopping Centre (sample),Malls,Abu Dhabi,Exhibition Stands,156950,Referral,Rep A - Aisha,No
+SO-01462,2026-11-19,C0140,Coral Bakery (sample),F&B,Abu Dhabi,Large-Format Graphics,7400,Repeat/Account,Rep B - Omar,Yes
+SO-01463,2026-11-20,C0091,Marina Restaurant (sample),F&B,Sharjah,3D Signs,6100,Repeat/Account,Rep B - Omar,Yes
+SO-01464,2026-11-21,C0254,Crescent Cafe (sample),F&B,Dubai,Large-Format Graphics,2150,Repeat/Account,Rep D - Daniel,Yes
+SO-01465,2026-11-21,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,12350,Repeat/Account,Rep B - Omar,Yes
+SO-01466,2026-11-22,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,6050,Repeat/Account,Rep B - Omar,Yes
+SO-01467,2026-11-22,C0298,Bluewave Consultancy (sample),Offices,Dubai,Lightboxes,7350,Repeat/Account,Rep A - Aisha,Yes
+SO-01468,2026-11-22,C0199,Cedar Logistics (sample),Transportation,Dubai,Vehicle Graphics,6600,Repeat/Account,Rep C - Priya,Yes
+SO-01469,2026-11-22,C0188,Coral Consultancy (sample),Offices,Abu Dhabi,Exhibition Stands,50800,Referral,Rep C - Priya,Yes
+SO-01470,2026-11-23,C0148,Cedar Resorts (sample),Hospitality,Sharjah,Large-Format Graphics,3250,Repeat/Account,Rep B - Omar,Yes
+SO-01471,2026-11-23,C0254,Crescent Cafe (sample),F&B,Dubai,3D Signs,18700,Repeat/Account,Rep D - Daniel,Yes
+SO-01472,2026-11-23,C0254,Crescent Cafe (sample),F&B,Dubai,Digital Signs,38700,Exhibition,Rep D - Daniel,Yes
+SO-01473,2026-11-23,C0143,Al Noor Trading (sample),Retail,Dubai,Exhibition Stands,86050,Repeat/Account,Rep C - Priya,Yes
+SO-01474,2026-11-23,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,9600,Repeat/Account,Rep B - Omar,Yes
+SO-01475,2026-11-23,C0204,Dune Logistics (sample),Transportation,Dubai,Large-Format Graphics,10800,Referral,Rep D - Daniel,No
+SO-01476,2026-11-23,C0191,Palm Hospital (sample),Healthcare,Abu Dhabi,Large-Format Graphics,5500,Repeat/Account,Rep C - Priya,Yes
+SO-01477,2026-11-23,C0078,Majestic Clinic (sample),Healthcare,Dubai,Large-Format Graphics,8950,Repeat/Account,Rep E - Fatima,Yes
+SO-01478,2026-11-24,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,52450,Repeat/Account,Rep B - Omar,Yes
+SO-01479,2026-11-24,C0189,Falcon Logistics (sample),Transportation,Dubai,Lightboxes,22700,Repeat/Account,Rep B - Omar,Yes
+SO-01480,2026-11-25,C0143,Al Noor Trading (sample),Retail,Dubai,Large-Format Graphics,8150,Repeat/Account,Rep C - Priya,Yes
+SO-01481,2026-11-25,C0287,Oasis Medical Centre (sample),Healthcare,Sharjah,Large-Format Graphics,1600,Repeat/Account,Rep D - Daniel,Yes
+SO-01482,2026-11-25,C0175,Emerald Consultancy (sample),Offices,Dubai,Lightboxes,16550,Repeat/Account,Rep A - Aisha,Yes
+SO-01483,2026-11-25,C0189,Falcon Logistics (sample),Transportation,Dubai,Large-Format Graphics,8750,Repeat/Account,Rep B - Omar,Yes
+SO-01484,2026-11-25,C0058,Marina Transport (sample),Transportation,Sharjah,3D Signs,38250,Repeat/Account,Rep C - Priya,Yes
+SO-01485,2026-11-25,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,26400,Referral,Rep B - Omar,Yes
+SO-01486,2026-11-26,C0315,Skyline Stores (sample),Retail,Dubai,Large-Format Graphics,7650,Referral,Rep B - Omar,Yes
+SO-01487,2026-11-26,C0016,Coral Finance (sample),Banking,Abu Dhabi,Large-Format Graphics,4150,Repeat/Account,Rep D - Daniel,Yes
+SO-01488,2026-11-27,C0307,Coral Academy (sample),Education,Dubai,Vehicle Graphics,1700,LinkedIn,Rep B - Omar,Yes
+SO-01489,2026-11-27,C0189,Falcon Logistics (sample),Transportation,Dubai,Vehicle Graphics,5400,Repeat/Account,Rep B - Omar,Yes
+SO-01490,2026-11-27,C0131,Al Noor Clinic (sample),Healthcare,Dubai,Large-Format Graphics,6100,Repeat/Account,Rep A - Aisha,Yes
+SO-01491,2026-11-27,C0078,Majestic Clinic (sample),Healthcare,Dubai,Large-Format Graphics,11150,Repeat/Account,Rep E - Fatima,Yes
+SO-01492,2026-11-28,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,11800,Repeat/Account,Rep B - Omar,Yes
+SO-01493,2026-11-28,C0143,Al Noor Trading (sample),Retail,Dubai,3D Signs,31550,Repeat/Account,Rep C - Priya,Yes
+SO-01494,2026-11-29,C0175,Emerald Consultancy (sample),Offices,Dubai,Lightboxes,3350,Referral,Rep A - Aisha,Yes
+SO-01495,2026-11-29,C0153,Marina Institute (sample),Education,Abu Dhabi,3D Signs,7800,Repeat/Account,Rep C - Priya,Yes
+SO-01496,2026-11-29,C0214,Horizon Medical Centre (sample),Healthcare,Dubai,Wayfinding,112100,LinkedIn,Rep A - Aisha,No
+SO-01497,2026-11-30,C0084,Cedar Boutique (sample),Retail,Dubai,Wayfinding,7900,Repeat/Account,Rep D - Daniel,Yes
+SO-01498,2026-11-30,C0189,Falcon Logistics (sample),Transportation,Dubai,3D Signs,30950,Referral,Rep B - Omar,Yes
+SO-01499,2026-11-30,C0224,Emerald Trading (sample),Retail,Abu Dhabi,Vehicle Graphics,3350,Repeat/Account,Rep E - Fatima,Yes
+SO-01500,2026-11-30,C0242,Al Noor Resorts (sample),Hospitality,Abu Dhabi,Large-Format Graphics,7900,Repeat/Account,Rep A - Aisha,Yes
